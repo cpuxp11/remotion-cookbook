@@ -1,0 +1,32 @@
+{
+  "panel": "14.3년간 취준생_29살 공시 실패 인생 망했나요_004",
+  "width": 1920,
+  "height": 2400,
+  "detected_regions": 3,
+  "extracted_layers": [
+    {
+      "id": 0,
+      "name": "말풍선",
+      "filename": "00_말풍선.png",
+      "x": 154,
+      "y": 654,
+      "width": 452,
+      "height": 400,
+      "detected_text": "대학입학",
+      "confidence": 0.9988224506378174,
+      "display_only": false
+    },
+    {
+      "id": 1,
+      "name": "Age : 20 대학입학",
+      "filename": "01_Age_20_대학입학.png",
+      "x": 154,
+      "y": 654,
+      "width": 452,
+      "height": 400,
+      "detected_text": "대학입학",
+      "confidence": 0.9988224506378174,
+      "display_only": false
+    }
+  ]
+}

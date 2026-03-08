@@ -1,0 +1,38 @@
+{
+  "panel": "불합격후가장힘든순간_001",
+  "width": 1920,
+  "height": 2400,
+  "bubbles": [
+    {
+      "id": 2,
+      "name": "3년간 취준생 그게 제 직업이었습니다 (불합격 후 가장 힘든 순간)",
+      "filename": "02_3년간_취준생_그게_제_직업이었습니다__불합격_후_가장_힘든_순간_.png",
+      "x": 122,
+      "y": 400,
+      "width": 1675,
+      "height": 647,
+      "is_thumbnail": false
+    },
+    {
+      "id": 3,
+      "name": "아 이거 깨지네",
+      "filename": "03_아_이거_깨지네.png",
+      "x": 440,
+      "y": 2073,
+      "width": 1370,
+      "height": 163,
+      "is_thumbnail": false
+    },
+    {
+      "id": 1,
+      "name": "@noon.oji",
+      "filename": "01__noon_oji.png",
+      "x": 1386,
+      "y": 2253,
+      "width": 436,
+      "height": 95,
+      "is_thumbnail": false
+    }
+  ],
+  "bubble_count": 3
+}

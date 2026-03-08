@@ -1,0 +1,27 @@
+{
+  "panel": "4yea_출력psd_001",
+  "source": "4yea_출력psd_001.psd",
+  "width": 1920,
+  "height": 2400,
+  "bubbles": [
+    {
+      "id": 13,
+      "name": "3년 준비한 공공기관  1년 만에 퇴사     ",
+      "filename": "13_3년_준비한_공공기관_1년_만에_퇴사_.png",
+      "x": 166,
+      "y": 362,
+      "width": 1580,
+      "height": 889
+    },
+    {
+      "id": 17,
+      "name": "퇴사요",
+      "filename": "17_퇴사요.png",
+      "x": 1118,
+      "y": 1383,
+      "width": 620,
+      "height": 376
+    }
+  ],
+  "bubble_count": 2
+}

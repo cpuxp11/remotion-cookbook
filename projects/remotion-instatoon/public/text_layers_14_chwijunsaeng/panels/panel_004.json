@@ -1,0 +1,54 @@
+{
+  "panel": "14.3년간 취준생_29살 공시 실패 인생 망했나요_004",
+  "panel_num": 4,
+  "width": 1920,
+  "height": 2400,
+  "is_static": false,
+  "is_skipped": false,
+  "dialogues": [
+    {
+      "text": "내게 사회는 RPG 게임 같았다 특정 레벨(나이)에 퀘스트를 깨야 했기에",
+      "font": "SeoulNamsanCL",
+      "font_size": 96.0,
+      "x": 157,
+      "y": 138,
+      "width": 1412,
+      "height": 204,
+      "type": "narration",
+      "id": 0
+    },
+    {
+      "text": "나이 20 대학 입학",
+      "font": "KoPubWorldDotumBold",
+      "font_size": 83.0,
+      "x": 526,
+      "y": 505,
+      "width": 307,
+      "height": 175,
+      "type": "dialogue",
+      "id": 1
+    },
+    {
+      "text": "이 나이 때는 이거 해야지",
+      "font": "KoPubWorldDotumBold",
+      "font_size": 83.0,
+      "x": 246,
+      "y": 1610,
+      "width": 403,
+      "height": 174,
+      "type": "dialogue",
+      "id": 2
+    },
+    {
+      "text": "특정 레벨(나이)에 퀘스트를 깨야 한다",
+      "font": "SeoulNamsanCL",
+      "font_size": 96.0,
+      "x": 435,
+      "y": 2096,
+      "width": 1342,
+      "height": 89,
+      "type": "narration",
+      "id": 3
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "project": "test_comic",
+  "total_panels": 1,
+  "total_dialogues": 5,
+  "panels": [
+    {
+      "panel_id": "panel_003",
+      "is_static": false,
+      "is_skipped": false,
+      "dialogues": [
+        {
+          "id": 2,
+          "text": "마지막으로 딱 한 번 시험올 보기로 결정햇다",
+          "type": "dialogue"
+        },
+        {
+          "id": 1,
+          "text": "시험 안 보면 억울해 미치계다",
+          "type": "dialogue"
+        },
+        {
+          "id": 0,
+          "text": "조금만 하면 합격할 것 같다",
+          "type": "dialogue"
+        },
+        {
+          "id": 4,
+          "text": "물론 이 선택올 어리석다 욕하는 이들도 있을 것이다",
+          "type": "dialogue"
+        },
+        {
+          "id": 3,
+          "text": "@nooDojj",
+          "type": "narration"
+        }
+      ]
+    }
+  ]
+}

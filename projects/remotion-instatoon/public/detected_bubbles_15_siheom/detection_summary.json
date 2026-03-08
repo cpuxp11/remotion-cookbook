@@ -1,0 +1,589 @@
+{
+  "total_panels": 10,
+  "panels": [
+    {
+      "panel": "15.시험문제가 어려울 때 대비하는 법_001",
+      "width": 1920,
+      "height": 2400,
+      "detected_regions": 6,
+      "extracted_layers": [
+        {
+          "id": 0,
+          "name": "빠직",
+          "filename": "00_빠직.png",
+          "x": 1233,
+          "y": 1357,
+          "width": 199,
+          "height": 107,
+          "detected_text": "빠직",
+          "confidence": 0.8993906156191289,
+          "display_only": false
+        },
+        {
+          "id": 1,
+          "name": "3년간 취준생 그게 제 직업이었습니다 (시험 멘탈 터질 때 회복법)",
+          "filename": "01_3년간_취준생_그게_제_직업이었습니다_(시험_멘탈_터질_때_회복법).png",
+          "x": 124,
+          "y": 386,
+          "width": 1675,
+          "height": 641,
+          "detected_text": "3년간 취준생",
+          "confidence": 0.9559987876177278,
+          "display_only": false
+        }
+      ]
+    },
+    {
+      "panel": "15.시험문제가 어려울 때 대비하는 법_002",
+      "width": 1920,
+      "height": 2400,
+      "detected_regions": 7,
+      "extracted_layers": [
+        {
+          "id": 0,
+          "name": "말풍선",
+          "filename": "00_말풍선.png",
+          "x": 1156,
+          "y": 436,
+          "width": 637,
+          "height": 389,
+          "detected_text": "문제 푸서도",
+          "confidence": 0.9985239904178177,
+          "display_only": false
+        },
+        {
+          "id": 1,
+          "name": "이제부터 문제 푸셔도 됩니다",
+          "filename": "01_이제부터_문제_푸셔도_됩니다.png",
+          "x": 1156,
+          "y": 436,
+          "width": 637,
+          "height": 389,
+          "detected_text": "문제 푸서도",
+          "confidence": 0.9985239904178177,
+          "display_only": false
+        },
+        {
+          "id": 2,
+          "name": "말풍선",
+          "filename": "02_말풍선.png",
+          "x": 617,
+          "y": 1980,
+          "width": 1206,
+          "height": 278,
+          "detected_text": "그래서인지 시험올 보는",
+          "confidence": 0.7753776374175834,
+          "display_only": false
+        },
+        {
+          "id": 3,
+          "name": "그래서인지 시험을 보는 마음가짐이 다를 수 밖에 없었다",
+          "filename": "03_그래서인지_시험을_보는_마음가짐이_다를_수_밖에_없었다.png",
+          "x": 617,
+          "y": 1980,
+          "width": 1206,
+          "height": 278,
+          "detected_text": "그래서인지 시험올 보는",
+          "confidence": 0.7753776374175834,
+          "display_only": false
+        },
+        {
+          "id": 4,
+          "name": "말풍선",
+          "filename": "04_말풍선.png",
+          "x": 81,
+          "y": 105,
+          "width": 1547,
+          "height": 281,
+          "detected_text": "공시 3년차, 공시 결과와 상관 없이",
+          "confidence": 0.5878222946810995,
+          "display_only": false
+        },
+        {
+          "id": 5,
+          "name": "공시 3년차, 공시 결과와 상관 없이 이번 시험을 마지막으로 보기로 결심했다",
+          "filename": "05_공시_3년차,_공시_결과와_상관_없이_이번_시험을_마지막으로_보기로_결심했다.png",
+          "x": 81,
+          "y": 105,
+          "width": 1547,
+          "height": 281,
+          "detected_text": "공시 3년차, 공시 결과와 상관 없이",
+          "confidence": 0.5878222946810995,
+          "display_only": false
+        }
+      ]
+    },
+    {
+      "panel": "15.시험문제가 어려울 때 대비하는 법_003",
+      "width": 1920,
+      "height": 2400,
+      "detected_regions": 4,
+      "extracted_layers": [
+        {
+          "id": 0,
+          "name": "말풍선",
+          "filename": "00_말풍선.png",
+          "x": 836,
+          "y": 1944,
+          "width": 1002,
+          "height": 300,
+          "detected_text": "여기서 떨어지면",
+          "confidence": 0.7589183268864814,
+          "display_only": false
+        },
+        {
+          "id": 1,
+          "name": "여기서 떨어지면 다음 기회는 없기 때문에",
+          "filename": "01_여기서_떨어지면_다음_기회는_없기_때문에.png",
+          "x": 836,
+          "y": 1944,
+          "width": 1002,
+          "height": 300,
+          "detected_text": "여기서 떨어지면",
+          "confidence": 0.7589183268864814,
+          "display_only": false
+        },
+        {
+          "id": 2,
+          "name": "말풍선",
+          "filename": "02_말풍선.png",
+          "x": 96,
+          "y": 101,
+          "width": 1423,
+          "height": 283,
+          "detected_text": "시험지틀 펼쳐올 때",
+          "confidence": 0.5389217444426606,
+          "display_only": false
+        },
+        {
+          "id": 3,
+          "name": "시험지를 펼쳤을 때 처음 시험을 봤을 때처럼 몸이 떨렸다",
+          "filename": "03_시험지를_펼쳤을_때_처음_시험을_봤을_때처럼_몸이_떨렸다.png",
+          "x": 96,
+          "y": 101,
+          "width": 1423,
+          "height": 283,
+          "detected_text": "시험지틀 펼쳐올 때",
+          "confidence": 0.5389217444426606,
+          "display_only": false
+        }
+      ]
+    },
+    {
+      "panel": "15.시험문제가 어려울 때 대비하는 법_004",
+      "width": 1920,
+      "height": 2400,
+      "detected_regions": 5,
+      "extracted_layers": [
+        {
+          "id": 0,
+          "name": "그림자용",
+          "filename": "00_그림자용.png",
+          "x": 510,
+          "y": 562,
+          "width": 768,
+          "height": 2380,
+          "detected_text": "06",
+          "confidence": 0.3627074753134951,
+          "display_only": false
+        },
+        {
+          "id": 1,
+          "name": "말풍선",
+          "filename": "01_말풍선.png",
+          "x": 104,
+          "y": 1207,
+          "width": 450,
+          "height": 341,
+          "detected_text": "풀라고?",
+          "confidence": 0.9941579709513364,
+          "display_only": false
+        },
+        {
+          "id": 2,
+          "name": "이걸 풀라고?",
+          "filename": "02_이걸_풀라고_.png",
+          "x": 104,
+          "y": 1207,
+          "width": 450,
+          "height": 341,
+          "detected_text": "풀라고?",
+          "confidence": 0.9941579709513364,
+          "display_only": false
+        },
+        {
+          "id": 3,
+          "name": "말풍선",
+          "filename": "03_말풍선.png",
+          "x": 622,
+          "y": 2073,
+          "width": 1188,
+          "height": 163,
+          "detected_text": "시험 문제 난이도가 극앉이없다",
+          "confidence": 0.5039198868053011,
+          "display_only": false
+        },
+        {
+          "id": 4,
+          "name": "시험 문제 난이도가 극악이었다",
+          "filename": "04_시험_문제_난이도가_극악이었다.png",
+          "x": 622,
+          "y": 2073,
+          "width": 1188,
+          "height": 163,
+          "detected_text": "시험 문제 난이도가 극앉이없다",
+          "confidence": 0.5039198868053011,
+          "display_only": false
+        },
+        {
+          "id": 5,
+          "name": "말풍선",
+          "filename": "05_말풍선.png",
+          "x": 124,
+          "y": 121,
+          "width": 904,
+          "height": 182,
+          "detected_text": "그런데 문제가 생겪다",
+          "confidence": 0.7587031432404074,
+          "display_only": false
+        },
+        {
+          "id": 6,
+          "name": "그런데 문제가 생겼다",
+          "filename": "06_그런데_문제가_생겼다.png",
+          "x": 124,
+          "y": 121,
+          "width": 904,
+          "height": 182,
+          "detected_text": "그런데 문제가 생겪다",
+          "confidence": 0.7587031432404074,
+          "display_only": false
+        }
+      ]
+    },
+    {
+      "panel": "15.시험문제가 어려울 때 대비하는 법_005",
+      "width": 1920,
+      "height": 2400,
+      "detected_regions": 6,
+      "extracted_layers": [
+        {
+          "id": 0,
+          "name": "말풍선",
+          "filename": "00_말풍선.png",
+          "x": 716,
+          "y": 1933,
+          "width": 1094,
+          "height": 303,
+          "detected_text": "그러자 온전히 시험 문제틀",
+          "confidence": 0.39746781508960133,
+          "display_only": false
+        },
+        {
+          "id": 1,
+          "name": "그러자 온전히 시험 문제를 푸는게 가능해졌다",
+          "filename": "01_그러자_온전히_시험_문제를_푸는게_가능해졌다.png",
+          "x": 716,
+          "y": 1933,
+          "width": 1094,
+          "height": 303,
+          "detected_text": "그러자 온전히 시험 문제틀",
+          "confidence": 0.39746781508960133,
+          "display_only": false
+        },
+        {
+          "id": 2,
+          "name": "말풍선",
+          "filename": "02_말풍선.png",
+          "x": 97,
+          "y": 104,
+          "width": 1154,
+          "height": 284,
+          "detected_text": "흔들리면 불안이 잠잠해지자",
+          "confidence": 0.7855300772534078,
+          "display_only": false
+        },
+        {
+          "id": 3,
+          "name": "흔들리던 불안이 잠잠해지자 그 빈자리에 집중이 들어섰다",
+          "filename": "03_흔들리던_불안이_잠잠해지자_그_빈자리에_집중이_들어섰다.png",
+          "x": 97,
+          "y": 104,
+          "width": 1154,
+          "height": 284,
+          "detected_text": "흔들리면 불안이 잠잠해지자",
+          "confidence": 0.7855300772534078,
+          "display_only": false
+        }
+      ]
+    },
+    {
+      "panel": "15.시험문제가 어려울 때 대비하는 법_006",
+      "width": 1920,
+      "height": 2400,
+      "detected_regions": 7,
+      "extracted_layers": [
+        {
+          "id": 0,
+          "name": "말풍선",
+          "filename": "00_말풍선.png",
+          "x": 1190,
+          "y": 434,
+          "width": 483,
+          "height": 405,
+          "detected_text": "시험 떨어지면",
+          "confidence": 0.8068018421188187,
+          "display_only": false
+        },
+        {
+          "id": 1,
+          "name": "말풍선",
+          "filename": "01_말풍선.png",
+          "x": 79,
+          "y": 97,
+          "width": 1220,
+          "height": 291,
+          "detected_text": "그래서 시험 문제록 풀기 전부터",
+          "confidence": 0.6089318202180444,
+          "display_only": false
+        },
+        {
+          "id": 2,
+          "name": "그래서 시험 문제를 풀기 전부터 멘탈이 터져버렸다",
+          "filename": "02_그래서_시험_문제를_풀기_전부터_멘탈이_터져버렸다.png",
+          "x": 79,
+          "y": 97,
+          "width": 1220,
+          "height": 291,
+          "detected_text": "그래서 시험 문제록 풀기 전부터",
+          "confidence": 0.6089318202180444,
+          "display_only": false
+        }
+      ]
+    },
+    {
+      "panel": "15.시험문제가 어려울 때 대비하는 법_007",
+      "width": 1920,
+      "height": 2400,
+      "detected_regions": 5,
+      "extracted_layers": [
+        {
+          "id": 0,
+          "name": "말풍선",
+          "filename": "00_말풍선.png",
+          "x": 291,
+          "y": 1962,
+          "width": 1522,
+          "height": 274,
+          "detected_text": "종이 넘기는 소리마저 잘 들리면 교실이라",
+          "confidence": 0.31424721950894124,
+          "display_only": false
+        },
+        {
+          "id": 1,
+          "name": "종이 넘기는 소리마저 잘 들리던 교실이라 저 단어가 또렷하게 귀에 박혔다 ",
+          "filename": "01_종이_넘기는_소리마저_잘_들리던_교실이라_저_단어가_또렷하게_귀에_박혔다_.png",
+          "x": 291,
+          "y": 1962,
+          "width": 1522,
+          "height": 274,
+          "detected_text": "종이 넘기는 소리마저 잘 들리면 교실이라",
+          "confidence": 0.31424721950894124,
+          "display_only": false
+        }
+      ]
+    },
+    {
+      "panel": "15.시험문제가 어려울 때 대비하는 법_008",
+      "width": 1920,
+      "height": 2400,
+      "detected_regions": 13,
+      "extracted_layers": [
+        {
+          "id": 0,
+          "name": "말풍선",
+          "filename": "00_말풍선.png",
+          "x": 852,
+          "y": 1942,
+          "width": 1003,
+          "height": 299,
+          "detected_text": "중간에 감독관이 와서",
+          "confidence": 0.9633233415637774,
+          "display_only": false
+        },
+        {
+          "id": 1,
+          "name": "중간에 감독관이 와서 수험생을 제지할 정도였음",
+          "filename": "01_중간에_감독관이_와서_수험생을_제지할_정도였음.png",
+          "x": 852,
+          "y": 1942,
+          "width": 1003,
+          "height": 299,
+          "detected_text": "중간에 감독관이 와서",
+          "confidence": 0.9633233415637774,
+          "display_only": false
+        },
+        {
+          "id": 2,
+          "name": "말풍선",
+          "filename": "02_말풍선.png",
+          "x": 81,
+          "y": 91,
+          "width": 1353,
+          "height": 311,
+          "detected_text": "먼달이 박살난 수험생이",
+          "confidence": 0.581942565375225,
+          "display_only": false
+        },
+        {
+          "id": 3,
+          "name": "멘탈이 박살난 수험생이    시험 난이도에 대해 극찬한 것이었다",
+          "filename": "03_멘탈이_박살난_수험생이_시험_난이도에_대해_극찬한_것이었다.png",
+          "x": 81,
+          "y": 91,
+          "width": 1353,
+          "height": 311,
+          "detected_text": "먼달이 박살난 수험생이",
+          "confidence": 0.581942565375225,
+          "display_only": false
+        }
+      ]
+    },
+    {
+      "panel": "15.시험문제가 어려울 때 대비하는 법_009",
+      "width": 1920,
+      "height": 2400,
+      "detected_regions": 9,
+      "extracted_layers": [
+        {
+          "id": 0,
+          "name": "말풍선",
+          "filename": "00_말풍선.png",
+          "x": 1190,
+          "y": 434,
+          "width": 483,
+          "height": 405,
+          "detected_text": "내가 어려우면",
+          "confidence": 0.8078962391071524,
+          "display_only": false
+        },
+        {
+          "id": 1,
+          "name": "말풍선",
+          "filename": "01_말풍선.png",
+          "x": 804,
+          "y": 2018,
+          "width": 1012,
+          "height": 195,
+          "detected_text": "그러니 마음이 안정 되있다",
+          "confidence": 0.6795091928270043,
+          "display_only": false
+        },
+        {
+          "id": 2,
+          "name": "그러니 마음이 안정 되었다",
+          "filename": "02_그러니_마음이_안정_되었다.png",
+          "x": 804,
+          "y": 2018,
+          "width": 1012,
+          "height": 195,
+          "detected_text": "그러니 마음이 안정 되있다",
+          "confidence": 0.6795091928270043,
+          "display_only": false
+        },
+        {
+          "id": 3,
+          "name": "말풍선",
+          "filename": "03_말풍선.png",
+          "x": 81,
+          "y": 105,
+          "width": 1525,
+          "height": 277,
+          "detected_text": "이때 나는 잠깐 눈올 감고 심호흡올 햇다",
+          "confidence": 0.3342798428472715,
+          "display_only": false
+        },
+        {
+          "id": 4,
+          "name": "이때 나는 잠깐 눈을 감고 심호흡을 했다 그리고 이렇게 생각했다",
+          "filename": "04_이때_나는_잠깐_눈을_감고_심호흡을_했다_그리고_이렇게_생각했다.png",
+          "x": 81,
+          "y": 105,
+          "width": 1525,
+          "height": 277,
+          "detected_text": "이때 나는 잠깐 눈올 감고 심호흡올 햇다",
+          "confidence": 0.3342798428472715,
+          "display_only": false
+        }
+      ]
+    },
+    {
+      "panel": "15.시험문제가 어려울 때 대비하는 법_010",
+      "width": 1920,
+      "height": 2400,
+      "detected_regions": 7,
+      "extracted_layers": [
+        {
+          "id": 0,
+          "name": "하얗게 불태웠어",
+          "filename": "00_하얗게_불태웠어.png",
+          "x": 240,
+          "y": 639,
+          "width": 490,
+          "height": 279,
+          "detected_text": "하음게",
+          "confidence": 0.5797674095848082,
+          "display_only": false
+        },
+        {
+          "id": 1,
+          "name": "말풍선",
+          "filename": "01_말풍선.png",
+          "x": 758,
+          "y": 1977,
+          "width": 1062,
+          "height": 272,
+          "detected_text": "이제 필기 결과틀",
+          "confidence": 0.5669695830928079,
+          "display_only": false
+        },
+        {
+          "id": 2,
+          "name": "이제 필기 결과를  기다리는 일만 남았다(계속)",
+          "filename": "02_이제_필기_결과를_기다리는_일만_남았다(계속).png",
+          "x": 758,
+          "y": 1977,
+          "width": 1062,
+          "height": 272,
+          "detected_text": "이제 필기 결과틀",
+          "confidence": 0.5669695830928079,
+          "display_only": false
+        },
+        {
+          "id": 3,
+          "name": "말풍선",
+          "filename": "03_말풍선.png",
+          "x": 81,
+          "y": 105,
+          "width": 1327,
+          "height": 262,
+          "detected_text": "그렇게 내 마지막 필기 시험은",
+          "confidence": 0.7267510198602489,
+          "display_only": false
+        },
+        {
+          "id": 4,
+          "name": "그렇게 내 마지막 필기 시험은 모든 것을 불태우고 마무리 되었다",
+          "filename": "04_그렇게_내_마지막_필기_시험은_모든_것을_불태우고_마무리_되었다.png",
+          "x": 81,
+          "y": 105,
+          "width": 1327,
+          "height": 262,
+          "detected_text": "그렇게 내 마지막 필기 시험은",
+          "confidence": 0.7267510198602489,
+          "display_only": false
+        }
+      ]
+    }
+  ]
+}

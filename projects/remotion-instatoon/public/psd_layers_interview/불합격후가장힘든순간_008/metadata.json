@@ -1,0 +1,35 @@
+{
+  "panel": "불합격후가장힘든순간_008",
+  "width": 1920,
+  "height": 2400,
+  "bubbles": [
+    {
+      "id": 23,
+      "name": "미안할게  뭐가 있어 ",
+      "filename": "23_미안할게__뭐가_있어_.png",
+      "x": 201,
+      "y": 272,
+      "width": 724,
+      "height": 547
+    },
+    {
+      "id": 24,
+      "name": "시험 보느라 많이 힘들었지?",
+      "filename": "24_시험_보느라_많이_힘들었지_.png",
+      "x": 830,
+      "y": 875,
+      "width": 804,
+      "height": 525
+    },
+    {
+      "id": 10,
+      "name": "@noon.oji",
+      "filename": "10_@noon.oji.png",
+      "x": 1386,
+      "y": 2253,
+      "width": 436,
+      "height": 95
+    }
+  ],
+  "bubble_count": 3
+}

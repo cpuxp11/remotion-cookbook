@@ -1,0 +1,54 @@
+{
+  "panel": "경험어필하기_010",
+  "panel_num": 10,
+  "width": 1920,
+  "height": 2400,
+  "is_static": false,
+  "is_skipped": false,
+  "dialogues": [
+    {
+      "text": "내가 이 문제를 가장 잘 해결할  사람임을 증명해야 하기 때문입니다",
+      "font": "SeoulNamsanCL",
+      "font_size": 96.0,
+      "x": 163,
+      "y": 179,
+      "width": 1235,
+      "height": 206,
+      "type": "narration",
+      "id": 0
+    },
+    {
+      "text": "그래서 문제를 해결한 내 경험을 제시해야 하는데요",
+      "font": "KoPubWorldDotumBold",
+      "font_size": 83.0,
+      "x": 916,
+      "y": 658,
+      "width": 698,
+      "height": 274,
+      "type": "dialogue",
+      "id": 1
+    },
+    {
+      "text": "그런데 경험이 없다고요?",
+      "font": "KoPubWorldDotumBold",
+      "font_size": 83.0,
+      "x": 240,
+      "y": 1937,
+      "width": 564,
+      "height": 176,
+      "type": "dialogue",
+      "id": 2
+    },
+    {
+      "text": "아래 나레이션",
+      "font": "SeoulNamsanCL",
+      "font_size": 96.0,
+      "x": 838,
+      "y": 2106,
+      "width": 479,
+      "height": 89,
+      "type": "narration",
+      "id": 3
+    }
+  ]
+}

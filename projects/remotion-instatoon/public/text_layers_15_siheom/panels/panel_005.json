@@ -1,0 +1,43 @@
+{
+  "panel": "15.시험문제가 어려울 때 대비하는 법_005",
+  "panel_num": 5,
+  "width": 1920,
+  "height": 2400,
+  "is_static": false,
+  "is_skipped": false,
+  "dialogues": [
+    {
+      "text": "흔들리던 불안이 잠잠해지자 그 빈자리에 집중이 들어섰다",
+      "font": "SeoulNamsanCL",
+      "font_size": 96.0,
+      "x": 171,
+      "y": 151,
+      "width": 994,
+      "height": 204,
+      "type": "narration",
+      "id": 0
+    },
+    {
+      "text": "내가 어려우면 다른 사람도 어렵다",
+      "font": "KoPubWorldDotumBold",
+      "font_size": 83.0,
+      "x": 1155,
+      "y": 456,
+      "width": 620,
+      "height": 174,
+      "type": "dialogue",
+      "id": 1
+    },
+    {
+      "text": "그러자 온전히 시험 문제를 푸는게 가능해졌다",
+      "font": "SeoulNamsanCL",
+      "font_size": 96.0,
+      "x": 792,
+      "y": 1979,
+      "width": 916,
+      "height": 204,
+      "type": "narration",
+      "id": 2
+    }
+  ]
+}

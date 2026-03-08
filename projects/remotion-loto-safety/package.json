@@ -1,0 +1,28 @@
+{
+  "name": "remotion-loto-safety",
+  "version": "1.0.0",
+  "description": "LOTO 안전교육 모션그래픽 영상",
+  "scripts": {
+    "start": "remotion studio",
+    "build": "remotion render LotoSafety out/loto-safety.mp4",
+    "still": "remotion still LotoSafety out/still.png",
+    "render:hq": "remotion render LotoSafety out/loto-safety-hq.mp4 --crf=14 --x264-preset=veryslow --muted"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.250",
+    "@remotion/layout-utils": "^4.0.427",
+    "@remotion/motion-blur": "^4.0.427",
+    "@remotion/noise": "^4.0.427",
+    "@remotion/paths": "^4.0.427",
+    "@remotion/shapes": "^4.0.427",
+    "@remotion/transitions": "^4.0.427",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.250"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "typescript": "^5.5.3"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "panel": "13.3년간 취준생_공시 포기를 못한 이유_007",
+  "width": 1920,
+  "height": 2400,
+  "detected_regions": 9,
+  "extracted_layers": [
+    {
+      "id": 0,
+      "name": "곧 있으면 3년차잖아",
+      "filename": "00_곧_있으면_3년차잖아.png",
+      "x": 163,
+      "y": 1004,
+      "width": 589,
+      "height": 324,
+      "detected_text": "곧 있으면",
+      "confidence": 0.9179152645469216,
+      "display_only": false
+    },
+    {
+      "id": 1,
+      "name": "왜 벌써 2년 지나가 있지?",
+      "filename": "01_왜_벌써_2년_지나가_있지_.png",
+      "x": 1111,
+      "y": 452,
+      "width": 652,
+      "height": 450,
+      "detected_text": "2년 지나가 있지?",
+      "confidence": 0.6564850362753112,
+      "display_only": false
+    },
+    {
+      "id": 2,
+      "name": "공시 준비하는 시간도 순식간에 지나가 어느순간 장수생이 되어 있다",
+      "filename": "02_공시_준비하는_시간도_순식간에_지나가_어느순간_장수생이_되어_있다.png",
+      "x": 81,
+      "y": 105,
+      "width": 1405,
+      "height": 276,
+      "detected_text": "공시 준비하는 시간도 순식간에 지나가",
+      "confidence": 0.7824146021119933,
+      "display_only": false
+    }
+  ]
+}

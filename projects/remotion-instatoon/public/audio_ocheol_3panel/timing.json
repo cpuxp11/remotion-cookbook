@@ -1,0 +1,68 @@
+{
+  "panels": [
+    {
+      "panel": "panel_008",
+      "bubbles": [
+        {
+          "id": 2,
+          "text": "하지만 막상 상추를 키우다보니 상추들과 정이 들고 말았죠",
+          "audio_file": "panel_008_02.mp3",
+          "duration_seconds": 3.239183673469388,
+          "duration_frames": 97
+        },
+        {
+          "id": 0,
+          "text": "내 월급은 멈춰 있는데 상추 너네는 쑥쑥 자라는 구나",
+          "audio_file": "panel_008_00.mp3",
+          "duration_seconds": 3.657142857142857,
+          "duration_frames": 109
+        }
+      ]
+    },
+    {
+      "panel": "panel_028",
+      "bubbles": [
+        {
+          "id": 2,
+          "text": "차를 가져간 범인은 금방 밝혀졌죠",
+          "audio_file": "panel_028_02.mp3",
+          "duration_seconds": 2.1681632653061222,
+          "duration_frames": 65
+        },
+        {
+          "id": 0,
+          "text": "지사장님이 출장 간다고",
+          "audio_file": "panel_028_00.mp3",
+          "duration_seconds": 1.436734693877551,
+          "duration_frames": 43
+        },
+        {
+          "id": 1,
+          "text": "팀장님 차를 끌고 갔어요",
+          "audio_file": "panel_028_01.mp3",
+          "duration_seconds": 1.4889795918367348,
+          "duration_frames": 44
+        }
+      ]
+    },
+    {
+      "panel": "panel_030",
+      "bubbles": [
+        {
+          "id": 0,
+          "text": "레드휘슬이라는 제도가 있어도 곰팀장님은 참을 수 밖에 없었죠",
+          "audio_file": "panel_030_00.mp3",
+          "duration_seconds": 3.7616326530612243,
+          "duration_frames": 112
+        },
+        {
+          "id": 2,
+          "text": "그 이유는 다음화에 공개 됩니다",
+          "audio_file": "panel_030_02.mp3",
+          "duration_seconds": 1.6979591836734693,
+          "duration_frames": 50
+        }
+      ]
+    }
+  ]
+}

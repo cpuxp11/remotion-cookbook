@@ -1,0 +1,43 @@
+{
+  "panel": "경험어필하기_009",
+  "panel_num": 9,
+  "width": 1920,
+  "height": 2400,
+  "is_static": false,
+  "is_skipped": false,
+  "dialogues": [
+    {
+      "text": "그리고 개선할 점을 제시했었죠",
+      "font": "SeoulNamsanCL",
+      "font_size": 96.0,
+      "x": 184,
+      "y": 163,
+      "width": 1075,
+      "height": 90,
+      "type": "narration",
+      "id": 0
+    },
+    {
+      "text": "그러면 카드뉴스나 텍스트로 요약하면 어떨까?",
+      "font": "KoPubWorldDotumBold",
+      "font_size": 83.0,
+      "x": 739,
+      "y": 576,
+      "width": 875,
+      "height": 175,
+      "type": "dialogue",
+      "id": 1
+    },
+    {
+      "text": "그런데 여기서 중요한 점이 하나 있습니다",
+      "font": "SeoulNamsanCL",
+      "font_size": 96.0,
+      "x": 311,
+      "y": 2106,
+      "width": 1433,
+      "height": 91,
+      "type": "narration",
+      "id": 2
+    }
+  ]
+}

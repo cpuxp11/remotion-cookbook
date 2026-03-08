@@ -1,0 +1,104 @@
+{
+  "panel": "14.3년간 취준생_29살 공시 실패 인생 망했나요_003",
+  "width": 1920,
+  "height": 2400,
+  "detected_regions": 8,
+  "extracted_layers": [
+    {
+      "id": 0,
+      "name": "말풍선",
+      "filename": "00_말풍선.png",
+      "x": 132,
+      "y": 724,
+      "width": 629,
+      "height": 452,
+      "detected_text": "합격할 것 같다",
+      "confidence": 0.9472905456335332,
+      "display_only": false
+    },
+    {
+      "id": 1,
+      "name": "조금만 하면 합격할 것 같다",
+      "filename": "01_조금만_하면_합격할_것_같다.png",
+      "x": 132,
+      "y": 724,
+      "width": 629,
+      "height": 452,
+      "detected_text": "합격할 것 같다",
+      "confidence": 0.9472905456335332,
+      "display_only": false
+    },
+    {
+      "id": 2,
+      "name": "말풍선",
+      "filename": "02_말풍선.png",
+      "x": 1142,
+      "y": 365,
+      "width": 649,
+      "height": 450,
+      "detected_text": "억울해 미치계다",
+      "confidence": 0.3544632450710612,
+      "display_only": false
+    },
+    {
+      "id": 3,
+      "name": "시험 안 보면 억울해 미치겠다",
+      "filename": "03_시험_안_보면_억울해_미치겠다.png",
+      "x": 1142,
+      "y": 365,
+      "width": 649,
+      "height": 450,
+      "detected_text": "억울해 미치계다",
+      "confidence": 0.3544632450710612,
+      "display_only": false
+    },
+    {
+      "id": 4,
+      "name": "말풍선",
+      "filename": "04_말풍선.png",
+      "x": 507,
+      "y": 1948,
+      "width": 1326,
+      "height": 291,
+      "detected_text": "물론 이 선택올",
+      "confidence": 0.7056874039924922,
+      "display_only": false
+    },
+    {
+      "id": 5,
+      "name": "물론 이 선택을  어리석다 욕하는 이들도 있을 것이다",
+      "filename": "05_물론_이_선택을_어리석다_욕하는_이들도_있을_것이다.png",
+      "x": 507,
+      "y": 1948,
+      "width": 1326,
+      "height": 291,
+      "detected_text": "물론 이 선택올",
+      "confidence": 0.7056874039924922,
+      "display_only": false
+    },
+    {
+      "id": 6,
+      "name": "말풍선",
+      "filename": "06_말풍선.png",
+      "x": 81,
+      "y": 105,
+      "width": 933,
+      "height": 269,
+      "detected_text": "마지막으로 딱 한 번",
+      "confidence": 0.8564163180216338,
+      "display_only": false
+    },
+    {
+      "id": 7,
+      "name": "마지막으로 딱 한 번 시험을 보기로 결정했다",
+      "filename": "07_마지막으로_딱_한_번_시험을_보기로_결정했다.png",
+      "x": 81,
+      "y": 105,
+      "width": 933,
+      "height": 269,
+      "detected_text": "마지막으로 딱 한 번",
+      "confidence": 0.8564163180216338,
+      "display_only": false
+    }
+  ]
+}

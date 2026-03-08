@@ -1,0 +1,56 @@
+{
+  "panel": "15.시험문제가 어려울 때 대비하는 법_005",
+  "width": 1920,
+  "height": 2400,
+  "detected_regions": 6,
+  "extracted_layers": [
+    {
+      "id": 0,
+      "name": "말풍선",
+      "filename": "00_말풍선.png",
+      "x": 716,
+      "y": 1933,
+      "width": 1094,
+      "height": 303,
+      "detected_text": "그러자 온전히 시험 문제틀",
+      "confidence": 0.39746781508960133,
+      "display_only": false
+    },
+    {
+      "id": 1,
+      "name": "그러자 온전히 시험 문제를 푸는게 가능해졌다",
+      "filename": "01_그러자_온전히_시험_문제를_푸는게_가능해졌다.png",
+      "x": 716,
+      "y": 1933,
+      "width": 1094,
+      "height": 303,
+      "detected_text": "그러자 온전히 시험 문제틀",
+      "confidence": 0.39746781508960133,
+      "display_only": false
+    },
+    {
+      "id": 2,
+      "name": "말풍선",
+      "filename": "02_말풍선.png",
+      "x": 97,
+      "y": 104,
+      "width": 1154,
+      "height": 284,
+      "detected_text": "흔들리면 불안이 잠잠해지자",
+      "confidence": 0.7855300772534078,
+      "display_only": false
+    },
+    {
+      "id": 3,
+      "name": "흔들리던 불안이 잠잠해지자 그 빈자리에 집중이 들어섰다",
+      "filename": "03_흔들리던_불안이_잠잠해지자_그_빈자리에_집중이_들어섰다.png",
+      "x": 97,
+      "y": 104,
+      "width": 1154,
+      "height": 284,
+      "detected_text": "흔들리면 불안이 잠잠해지자",
+      "confidence": 0.7855300772534078,
+      "display_only": false
+    }
+  ]
+}

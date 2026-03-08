@@ -1,0 +1,54 @@
+{
+  "panel": "15.시험문제가 어려울 때 대비하는 법_008",
+  "panel_num": 8,
+  "width": 1920,
+  "height": 2400,
+  "is_static": false,
+  "is_skipped": false,
+  "dialogues": [
+    {
+      "text": "멘탈이 박살난 수험생이    시험 난이도에 대해 극찬한 것이었다",
+      "font": "SeoulNamsanCL",
+      "font_size": 96.0,
+      "x": 128,
+      "y": 137,
+      "width": 1260,
+      "height": 204,
+      "type": "narration",
+      "id": 0
+    },
+    {
+      "text": "아니 시험 이거 어떻게 풀라는거야",
+      "font": "KoPubWorldDotumBold",
+      "font_size": 83.0,
+      "x": 1036,
+      "y": 608,
+      "width": 375,
+      "height": 274,
+      "type": "dialogue",
+      "id": 1
+    },
+    {
+      "text": "시험장에서 조용히 합니다",
+      "font": "KoPubWorldDotumBold",
+      "font_size": 83.0,
+      "x": 145,
+      "y": 1121,
+      "width": 456,
+      "height": 177,
+      "type": "dialogue",
+      "id": 2
+    },
+    {
+      "text": "중간에 감독관이 와서 수험생을 제지할 정도였음",
+      "font": "SeoulNamsanCL",
+      "font_size": 96.0,
+      "x": 887,
+      "y": 1994,
+      "width": 892,
+      "height": 204,
+      "type": "narration",
+      "id": 3
+    }
+  ]
+}

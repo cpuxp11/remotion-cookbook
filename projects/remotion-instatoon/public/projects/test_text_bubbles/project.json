@@ -1,0 +1,171 @@
+{
+  "project": "test_text_bubbles",
+  "created_at": "2026-02-12T04:31:04.193684",
+  "psd_source": null,
+  "text_input": true,
+  "total_panels": 3,
+  "total_bubbles": 8,
+  "panels": [
+    {
+      "panel_id": "001",
+      "panel_num": 1,
+      "width": 1920,
+      "height": 2400,
+      "is_static": true,
+      "is_skipped": false,
+      "background": null,
+      "bubbles": [
+        {
+          "id": 0,
+          "text": "4년 무경력도 합격하는 역제안 전략",
+          "type": "emphasis",
+          "font": "Cafe24Ssurround",
+          "font_size": 155.0,
+          "x": 150,
+          "y": 300,
+          "width": 1528,
+          "height": 713,
+          "image": null,
+          "audio": null,
+          "audio_duration": null,
+          "tail_direction": "none",
+          "bubble_style": "normal"
+        }
+      ]
+    },
+    {
+      "panel_id": "002",
+      "panel_num": 2,
+      "width": 1920,
+      "height": 2400,
+      "is_static": false,
+      "is_skipped": false,
+      "background": null,
+      "bubbles": [
+        {
+          "id": 0,
+          "text": "공공기관 퇴사 후 사기업 취업 도전 저는 뼈저리는 현실과 마주치게 되었죠",
+          "type": "narration",
+          "font": "SeoulNamsanCL",
+          "font_size": 96.0,
+          "x": 90,
+          "y": 100,
+          "width": 1464,
+          "height": 585,
+          "image": null,
+          "audio": null,
+          "audio_duration": null,
+          "tail_direction": "none",
+          "bubble_style": "normal"
+        },
+        {
+          "id": 1,
+          "text": "졸업 후 4년 공백 인턴 경험 0회",
+          "type": "dialogue",
+          "font": "KoPubWorldDotumBold",
+          "font_size": 83.0,
+          "x": 900,
+          "y": 450,
+          "width": 873,
+          "height": 381,
+          "image": null,
+          "audio": null,
+          "audio_duration": null,
+          "tail_direction": "bottom-left",
+          "bubble_style": "normal"
+        },
+        {
+          "id": 2,
+          "text": "물경력 같은 무경력이 되어 버렸죠",
+          "type": "dialogue",
+          "font": "KoPubWorldDotumBold",
+          "font_size": 83.0,
+          "x": 100,
+          "y": 1600,
+          "width": 851,
+          "height": 381,
+          "image": null,
+          "audio": null,
+          "audio_duration": null,
+          "tail_direction": "bottom-right",
+          "bubble_style": "normal"
+        }
+      ]
+    },
+    {
+      "panel_id": "003",
+      "panel_num": 3,
+      "width": 1920,
+      "height": 2400,
+      "is_static": false,
+      "is_skipped": false,
+      "background": null,
+      "bubbles": [
+        {
+          "id": 0,
+          "text": "이때 저는 역제안 방법을 알게 됩니다",
+          "type": "narration",
+          "font": "SeoulNamsanCL",
+          "font_size": 96.0,
+          "x": 90,
+          "y": 100,
+          "width": 1464,
+          "height": 441,
+          "image": null,
+          "audio": null,
+          "audio_duration": null,
+          "tail_direction": "none",
+          "bubble_style": "normal"
+        },
+        {
+          "id": 1,
+          "text": "이제부터 면접을 봅시다",
+          "type": "dialogue",
+          "font": "KoPubWorldDotumBold",
+          "font_size": 83.0,
+          "x": 900,
+          "y": 450,
+          "width": 851,
+          "height": 381,
+          "image": null,
+          "audio": null,
+          "audio_duration": null,
+          "tail_direction": "bottom-left",
+          "bubble_style": "normal"
+        },
+        {
+          "id": 2,
+          "text": "그 전에 제가 준비한 걸 보여드려도 될까요?",
+          "type": "dialogue",
+          "font": "KoPubWorldDotumBold",
+          "font_size": 83.0,
+          "x": 100,
+          "y": 1600,
+          "width": 878,
+          "height": 506,
+          "image": null,
+          "audio": null,
+          "audio_duration": null,
+          "tail_direction": "bottom-right",
+          "bubble_style": "normal"
+        },
+        {
+          "id": 3,
+          "text": "그런데 여기서 중요한 점이 하나 있습니다",
+          "type": "narration",
+          "font": "SeoulNamsanCL",
+          "font_size": 96.0,
+          "x": 250,
+          "y": 1859,
+          "width": 1432,
+          "height": 441,
+          "image": null,
+          "audio": null,
+          "audio_duration": null,
+          "tail_direction": "none",
+          "bubble_style": "normal"
+        }
+      ]
+    }
+  ]
+}

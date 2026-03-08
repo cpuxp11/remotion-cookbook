@@ -1,0 +1,56 @@
+{
+  "panel": "15.시험문제가 어려울 때 대비하는 법_003",
+  "width": 1920,
+  "height": 2400,
+  "detected_regions": 4,
+  "extracted_layers": [
+    {
+      "id": 0,
+      "name": "말풍선",
+      "filename": "00_말풍선.png",
+      "x": 836,
+      "y": 1944,
+      "width": 1002,
+      "height": 300,
+      "detected_text": "여기서 떨어지면",
+      "confidence": 0.7589183268864814,
+      "display_only": false
+    },
+    {
+      "id": 1,
+      "name": "여기서 떨어지면 다음 기회는 없기 때문에",
+      "filename": "01_여기서_떨어지면_다음_기회는_없기_때문에.png",
+      "x": 836,
+      "y": 1944,
+      "width": 1002,
+      "height": 300,
+      "detected_text": "여기서 떨어지면",
+      "confidence": 0.7589183268864814,
+      "display_only": false
+    },
+    {
+      "id": 2,
+      "name": "말풍선",
+      "filename": "02_말풍선.png",
+      "x": 96,
+      "y": 101,
+      "width": 1423,
+      "height": 283,
+      "detected_text": "시험지틀 펼쳐올 때",
+      "confidence": 0.5389217444426606,
+      "display_only": false
+    },
+    {
+      "id": 3,
+      "name": "시험지를 펼쳤을 때 처음 시험을 봤을 때처럼 몸이 떨렸다",
+      "filename": "03_시험지를_펼쳤을_때_처음_시험을_봤을_때처럼_몸이_떨렸다.png",
+      "x": 96,
+      "y": 101,
+      "width": 1423,
+      "height": 283,
+      "detected_text": "시험지틀 펼쳐올 때",
+      "confidence": 0.5389217444426606,
+      "display_only": false
+    }
+  ]
+}

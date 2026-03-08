@@ -1,0 +1,113 @@
+{
+  "total_panels": 3,
+  "panels": [
+    {
+      "panel": "panel_008",
+      "width": 1920,
+      "height": 2400,
+      "detected_regions": 2,
+      "extracted_layers": [
+        {
+          "id": 0,
+          "name": "내 월급은 멈춰 있는데 상추 너네는 쑥쑥 자라는 구나",
+          "filename": "bubble_0_dialogue.png",
+          "x": 76,
+          "y": 415,
+          "width": 832,
+          "height": 444,
+          "confidence": 0.832,
+          "detected_text": "내 월급은 멈춰 있는데 상추 너네는 쑥쑥 자라는 구나",
+          "display_only": false
+        },
+        {
+          "id": 2,
+          "name": "하지만 막상 상추를 키우다보니 상추들과 정이 들고 말았죠",
+          "filename": "bubble_2_dialogue.png",
+          "x": 100,
+          "y": 108,
+          "width": 1282,
+          "height": 274,
+          "confidence": 0.799,
+          "detected_text": "하지만 막상 상추를 키우다보니 상추들과 정이 들고 말았죠",
+          "display_only": false
+        }
+      ]
+    },
+    {
+      "panel": "panel_028",
+      "width": 1920,
+      "height": 2400,
+      "detected_regions": 3,
+      "extracted_layers": [
+        {
+          "id": 0,
+          "name": "지사장님이 출장 간다고",
+          "filename": "bubble_0_dialogue.png",
+          "x": 1147,
+          "y": 296,
+          "width": 598,
+          "height": 374,
+          "confidence": 0.816,
+          "detected_text": "지사장님이 출장 간다고",
+          "display_only": false
+        },
+        {
+          "id": 1,
+          "name": "팀장님 차를 끌고 갔어요",
+          "filename": "bubble_1_dialogue.png",
+          "x": 341,
+          "y": 955,
+          "width": 594,
+          "height": 334,
+          "confidence": 0.801,
+          "detected_text": "팀장님 차를 끌고 갔어요",
+          "display_only": false
+        },
+        {
+          "id": 2,
+          "name": "차를 가져간 범인은 금방 밝혀졌죠",
+          "filename": "bubble_2_dialogue.png",
+          "x": 80,
+          "y": 82,
+          "width": 1263,
+          "height": 185,
+          "confidence": 0.9,
+          "detected_text": "차를 가져간 범인은 금방 밝혀졌죠",
+          "display_only": false
+        }
+      ]
+    },
+    {
+      "panel": "panel_030",
+      "width": 1920,
+      "height": 2400,
+      "detected_regions": 2,
+      "extracted_layers": [
+        {
+          "id": 0,
+          "name": "레드휘슬이라는 제도가 있어도 곰팀장님은 참을 수 밖에 없었죠",
+          "filename": "bubble_0_dialogue.png",
+          "x": 75,
+          "y": 109,
+          "width": 1311,
+          "height": 257,
+          "confidence": 0.9,
+          "detected_text": "레드휘슬이라는 제도가 있어도 곰팀장님은 참을 수 밖에 없었죠",
+          "display_only": false
+        },
+        {
+          "id": 2,
+          "name": "그 이유는 다음화에 공개 됩니다",
+          "filename": "bubble_2_dialogue.png",
+          "x": 580,
+          "y": 1845,
+          "width": 1222,
+          "height": 149,
+          "confidence": 0.9,
+          "detected_text": "그 이유는 다음화에 공개 됩니다",
+          "display_only": false
+        }
+      ]
+    }
+  ]
+}

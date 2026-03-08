@@ -1,0 +1,38 @@
+{
+  "panel": "불합격후가장힘든순간_005",
+  "width": 1920,
+  "height": 2400,
+  "bubbles": [
+    {
+      "id": 3,
+      "name": "산책은 여러번 불합격을 하면서 습득한 나만의 스트레스 관리법이었다",
+      "filename": "03_산책은_여러번_불합격을_하면서_습득한_나만의_스트레스_관리법이었다.png",
+      "x": 81,
+      "y": 105,
+      "width": 1412,
+      "height": 289,
+      "is_thumbnail": false
+    },
+    {
+      "id": 2,
+      "name": "썸네일 문구",
+      "filename": "02_썸네일_문구.png",
+      "x": 131,
+      "y": 397,
+      "width": 1677,
+      "height": 656,
+      "is_thumbnail": true
+    },
+    {
+      "id": 1,
+      "name": "@noon.oji",
+      "filename": "01__noon_oji.png",
+      "x": 1383,
+      "y": 2250,
+      "width": 442,
+      "height": 101,
+      "is_thumbnail": false
+    }
+  ],
+  "bubble_count": 3
+}

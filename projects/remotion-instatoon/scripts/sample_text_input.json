@@ -1,0 +1,26 @@
+{
+  "project": "test_text_bubbles",
+  "panels": [
+    {
+      "static": true,
+      "bubbles": [
+        {"text": "4년 무경력도 합격하는 역제안 전략", "pos": "center"}
+      ]
+    },
+    {
+      "bubbles": [
+        {"text": "공공기관 퇴사 후 사기업 취업 도전 저는 뼈저리는 현실과 마주치게 되었죠", "pos": "top"},
+        {"text": "졸업 후 4년 공백 인턴 경험 0회", "pos": "top-right"},
+        {"text": "물경력 같은 무경력이 되어 버렸죠", "pos": "bottom-left"}
+      ]
+    },
+    {
+      "bubbles": [
+        {"text": "이때 저는 역제안 방법을 알게 됩니다", "pos": "top"},
+        {"text": "이제부터 면접을 봅시다", "pos": "top-right"},
+        {"text": "그 전에 제가 준비한 걸 보여드려도 될까요?", "pos": "bottom-left"},
+        {"text": "그런데 여기서 중요한 점이 하나 있습니다", "pos": "bottom"}
+      ]
+    }
+  ]
+}

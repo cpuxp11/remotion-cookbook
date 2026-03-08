@@ -1,0 +1,214 @@
+{
+  "panels": [
+    {
+      "panel": "13.3년간 취준생_공시 포기를 못한 이유_001",
+      "bubbles": []
+    },
+    {
+      "panel": "13.3년간 취준생_공시 포기를 못한 이유_002",
+      "bubbles": [
+        {
+          "id": 24,
+          "text": "공시에 지친 나는 사기업 면접을 본 적이 있었다",
+          "audio_file": "gongsi_002_24.mp3",
+          "duration_seconds": 2.53,
+          "duration_frames": 76
+        },
+        {
+          "id": 21,
+          "text": "공백기가 2년이 되네요?",
+          "audio_file": "gongsi_002_21.mp3",
+          "duration_seconds": 1.28,
+          "duration_frames": 38
+        },
+        {
+          "id": 20,
+          "text": "그동안 뭐하셨는지 말해 주시겠어요?",
+          "audio_file": "gongsi_002_20.mp3",
+          "duration_seconds": 2.04,
+          "duration_frames": 61
+        }
+      ]
+    },
+    {
+      "panel": "13.3년간 취준생_공시 포기를 못한 이유_003",
+      "bubbles": [
+        {
+          "id": 25,
+          "text": "이때 나는 공백기 동안 헛되게 시간을 쓰지 않았음을 증명해야 했다",
+          "audio_file": "gongsi_003_25.mp3",
+          "duration_seconds": 3.66,
+          "duration_frames": 109
+        },
+        {
+          "id": 22,
+          "text": "공공기관 시험 준비를 오랫동안 했었습니다",
+          "audio_file": "gongsi_003_22.mp3",
+          "duration_seconds": 2.35,
+          "duration_frames": 70
+        },
+        {
+          "id": 20,
+          "text": "매일같이 계획을 세우고 10시간 이상 공부를 했습니다",
+          "audio_file": "gongsi_003_20.mp3",
+          "duration_seconds": 2.77,
+          "duration_frames": 83
+        },
+        {
+          "id": 21,
+          "text": "이를 통해 목표 설정 역량을 키울 수 있었습니다",
+          "audio_file": "gongsi_003_21.mp3",
+          "duration_seconds": 2.82,
+          "duration_frames": 84
+        }
+      ]
+    },
+    {
+      "panel": "13.3년간 취준생_공시 포기를 못한 이유_004",
+      "bubbles": [
+        {
+          "id": 25,
+          "text": "하지만 공백기를 증명하기란 쉽지 않았다",
+          "audio_file": "gongsi_004_25.mp3",
+          "duration_seconds": 2.17,
+          "duration_frames": 65
+        },
+        {
+          "id": 22,
+          "text": "3년이면 시험 합격하기에 충분하지 않나요?",
+          "audio_file": "gongsi_004_22.mp3",
+          "duration_seconds": 2.4,
+          "duration_frames": 72
+        }
+      ]
+    },
+    {
+      "panel": "13.3년간 취준생_공시 포기를 못한 이유_005",
+      "bubbles": [
+        {
+          "id": 24,
+          "text": "그렇게 안그래도 없던 자존감이 더 바닥을 기게 되었다",
+          "audio_file": "gongsi_005_24.mp3",
+          "duration_seconds": 2.87,
+          "duration_frames": 86
+        },
+        {
+          "id": 21,
+          "text": "나는 밥만 축내는 벌레입니다",
+          "audio_file": "gongsi_005_21.mp3",
+          "duration_seconds": 1.8,
+          "duration_frames": 54
+        },
+        {
+          "id": 23,
+          "text": "실제로 밥만 축내는 놈이라고 나 자신을 비하하기도 했다",
+          "audio_file": "gongsi_005_23.mp3",
+          "duration_seconds": 2.93,
+          "duration_frames": 87
+        }
+      ]
+    },
+    {
+      "panel": "13.3년간 취준생_공시 포기를 못한 이유_006",
+      "bubbles": [
+        {
+          "id": 20,
+          "text": "공시는 시험을 위한 시험이라 공부 자체로 남는게 부족하다",
+          "audio_file": "gongsi_006_20.mp3",
+          "duration_seconds": 3.06,
+          "duration_frames": 91
+        },
+        {
+          "id": 17,
+          "text": "공시 준비를 열심히 했을 뿐인데",
+          "audio_file": "gongsi_006_17.mp3",
+          "duration_seconds": 1.91,
+          "duration_frames": 57
+        },
+        {
+          "id": 16,
+          "text": "사기업 자소서에 쓸 내용이 없게 됩니다",
+          "audio_file": "gongsi_006_16.mp3",
+          "duration_seconds": 2.09,
+          "duration_frames": 62
+        }
+      ]
+    },
+    {
+      "panel": "13.3년간 취준생_공시 포기를 못한 이유_007",
+      "bubbles": [
+        {
+          "id": 21,
+          "text": "공시 준비하는 시간도 순식간에 지나가 어느순간 장수생이 되어 있다",
+          "audio_file": "gongsi_007_21.mp3",
+          "duration_seconds": 3.6,
+          "duration_frames": 108
+        },
+        {
+          "id": 18,
+          "text": "왜 벌써 2년 지나가 있지?",
+          "audio_file": "gongsi_007_18.mp3",
+          "duration_seconds": 1.49,
+          "duration_frames": 44
+        },
+        {
+          "id": 17,
+          "text": "곧 있으면 3년차잖아",
+          "audio_file": "gongsi_007_17.mp3",
+          "duration_seconds": 1.28,
+          "duration_frames": 38
+        }
+      ]
+    },
+    {
+      "panel": "13.3년간 취준생_공시 포기를 못한 이유_008",
+      "bubbles": [
+        {
+          "id": 22,
+          "text": "또 조금만 더 하면 점수가 합격권이기에 시험에 더욱 미련이 남을 수 밖에 없다",
+          "audio_file": "gongsi_008_22.mp3",
+          "duration_seconds": 4.36,
+          "duration_frames": 130
+        }
+      ]
+    },
+    {
+      "panel": "13.3년간 취준생_공시 포기를 못한 이유_009",
+      "bubbles": [
+        {
+          "id": 24,
+          "text": "공시 2년차때 나는 선택해야만 했다",
+          "audio_file": "gongsi_009_24.mp3",
+          "duration_seconds": 2.32,
+          "duration_frames": 69
+        }
+      ]
+    },
+    {
+      "panel": "13.3년간 취준생_공시 포기를 못한 이유_010",
+      "bubbles": [
+        {
+          "id": 23,
+          "text": "시험을 포기할 것인지, 혹은 계속 볼 것인지...",
+          "audio_file": "gongsi_010_23.mp3",
+          "duration_seconds": 2.87,
+          "duration_frames": 86
+        },
+        {
+          "id": 19,
+          "text": "지옥같은 공시 생활을 청산 대신 처음부터 취준 시작 공백기를 증명해야 함 대신 취준 성공 시 경력을 쌓을 수 있음",
+          "audio_file": "gongsi_010_19.mp3",
+          "duration_seconds": 7.18,
+          "duration_frames": 215
+        },
+        {
+          "id": 18,
+          "text": "성공하면 워라밸 가능 그리고 정년 보장 하지만 매일 10시간씩 도서관에 가서 같은 책과 문제를 풀고 외워야 하며 실패시 잃는게 많음",
+          "audio_file": "gongsi_010_18.mp3",
+          "duration_seconds": 8.86,
+          "duration_frames": 265
+        }
+      ]
+    }
+  ]
+}

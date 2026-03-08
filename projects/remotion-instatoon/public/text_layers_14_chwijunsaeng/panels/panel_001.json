@@ -1,0 +1,43 @@
+{
+  "panel": "14.3년간 취준생_29살 공시 실패 인생 망했나요_001",
+  "panel_num": 1,
+  "width": 1920,
+  "height": 2400,
+  "is_static": true,
+  "is_skipped": false,
+  "dialogues": [
+    {
+      "text": "그런데 적정 레벨에 퀘스트를 깨지 못한다? 바로 망캐 취급 당하는 줄 알았다",
+      "font": "SeoulNamsanCL",
+      "font_size": 96.0,
+      "x": 123,
+      "y": 149,
+      "width": 1492,
+      "height": 204,
+      "type": "narration",
+      "id": 0
+    },
+    {
+      "text": "그 나이 먹고 아직도 취직을 못해?",
+      "font": "KoPubWorldDotumBold",
+      "font_size": 83.0,
+      "x": 1105,
+      "y": 566,
+      "width": 660,
+      "height": 175,
+      "type": "dialogue",
+      "id": 1
+    },
+    {
+      "text": "저거 망했네",
+      "font": "KoPubWorldDotumBold",
+      "font_size": 83.0,
+      "x": 285,
+      "y": 1543,
+      "width": 205,
+      "height": 176,
+      "type": "dialogue",
+      "id": 2
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "panels": [
+    {
+      "panel": "panel_002",
+      "bubbles": [
+        {
+          "id": 2,
+          "text": "공공기관 최고 장점은 정년이 보장 된다는 점 그래서 직장에서 잘길 걱정이 적다",
+          "audio_file": "panel_002_02.mp3",
+          "duration_seconds": 5.250612244897959,
+          "duration_frames": 157
+        },
+        {
+          "id": 3,
+          "text": "공공기고 그르",
+          "audio_file": "panel_002_03.mp3",
+          "duration_seconds": 0.966530612244898,
+          "duration_frames": 28
+        },
+        {
+          "id": 0,
+          "text": "대기업은 성과흘 못내거나 진누가 계속되면 위험하다고",
+          "audio_file": "panel_002_00.mp3",
+          "duration_seconds": 3.1085714285714285,
+          "duration_frames": 93
+        },
+        {
+          "id": 1,
+          "text": "친구 1 S성 직업 특징 탈모",
+          "audio_file": "panel_002_01.mp3",
+          "duration_seconds": 1.933061224489796,
+          "duration_frames": 57
+        }
+      ]
+    }
+  ]
+}

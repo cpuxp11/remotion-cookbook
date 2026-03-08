@@ -1,0 +1,32 @@
+{
+  "panel": "15.시험문제가 어려울 때 대비하는 법_003",
+  "panel_num": 3,
+  "width": 1920,
+  "height": 2400,
+  "is_static": false,
+  "is_skipped": false,
+  "dialogues": [
+    {
+      "text": "시험지를 펼쳤을 때 처음 시험을 봤을 때처럼 몸이 떨렸다",
+      "font": "SeoulNamsanCL",
+      "font_size": 96.0,
+      "x": 154,
+      "y": 154,
+      "width": 1280,
+      "height": 203,
+      "type": "narration",
+      "id": 0
+    },
+    {
+      "text": "여기서 떨어지면 다음 기회는 없기 때문에",
+      "font": "SeoulNamsanCL",
+      "font_size": 96.0,
+      "x": 911,
+      "y": 1984,
+      "width": 838,
+      "height": 203,
+      "type": "narration",
+      "id": 1
+    }
+  ]
+}

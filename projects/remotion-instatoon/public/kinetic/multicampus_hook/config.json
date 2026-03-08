@@ -1,0 +1,96 @@
+{
+  "name": "multicampus_hook",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "theme": {
+    "bg": "#0F0F0F",
+    "fg": "#FFFFFF",
+    "accent": "#FFD43B"
+  },
+  "font": {
+    "family": "Paperozi",
+    "weight": 700,
+    "url": "https://cdn.jsdelivr.net/gh/projectnoonnu/2408-3@1.0/Paperlogy-7Bold.woff2"
+  },
+  "gap": 0.15,
+  "scenes": [
+    {
+      "text": "3년 준비한 시험",
+      "duration": 1.5,
+      "animation": "slideUp",
+      "fontSize": 100,
+      "color": "fg"
+    },
+    {
+      "text": "포기하기로\n했습니다",
+      "duration": 1.8,
+      "animation": "slam",
+      "fontSize": 110,
+      "color": "accent"
+    },
+    {
+      "text": "저만 뒤처지는 것\n같았습니다",
+      "duration": 1.8,
+      "animation": "fadeIn",
+      "fontSize": 90,
+      "color": "fg"
+    },
+    {
+      "text": "기준을\n세웠습니다",
+      "duration": 1.5,
+      "animation": "scalePop",
+      "fontSize": 110,
+      "color": "accent"
+    },
+    {
+      "text": "검증된 교육기관인가",
+      "duration": 1.3,
+      "animation": "slideUp",
+      "fontSize": 80,
+      "color": "fg"
+    },
+    {
+      "text": "끝나고 뭐가 남는가",
+      "duration": 1.3,
+      "animation": "slideUp",
+      "fontSize": 80,
+      "color": "fg"
+    },
+    {
+      "text": "취업까지\n연결되는가",
+      "duration": 1.3,
+      "animation": "slideUp",
+      "fontSize": 80,
+      "color": "fg"
+    },
+    {
+      "text": "100대 기업 90%를\n교육해온 곳",
+      "duration": 2.0,
+      "animation": "scaleDown",
+      "fontSize": 90,
+      "color": "accent"
+    },
+    {
+      "text": "내 돈이 거의\n안 든다고...?",
+      "duration": 1.8,
+      "animation": "slam",
+      "fontSize": 100,
+      "color": "accent"
+    },
+    {
+      "text": "6개월은\n안 날리겠다\n싶었습니다",
+      "duration": 2.0,
+      "animation": "fadeIn",
+      "fontSize": 90,
+      "color": "fg"
+    },
+    {
+      "text": "프로필 링크\n확인해보세요!",
+      "duration": 1.5,
+      "animation": "scalePop",
+      "fontSize": 85,
+      "color": "accent"
+    }
+  ]
+}

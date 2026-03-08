@@ -1,0 +1,34 @@
+{
+  "project": "ocheol_test",
+  "total_panels": 1,
+  "total_dialogues": 4,
+  "panels": [
+    {
+      "panel_id": "panel_002",
+      "is_static": false,
+      "is_skipped": false,
+      "dialogues": [
+        {
+          "id": 2,
+          "text": "공공기관 최고 장점은 정년이 보장 된다는 점 그래서 직장에서 잘길 걱정이 적다",
+          "type": "dialogue"
+        },
+        {
+          "id": 3,
+          "text": "공공기고 그르",
+          "type": "dialogue"
+        },
+        {
+          "id": 0,
+          "text": "대기업은 성과흘 못내거나 진누가 계속되면 위험하다고",
+          "type": "dialogue"
+        },
+        {
+          "id": 1,
+          "text": "친구 1 S성 직업 특징 탈모",
+          "type": "dialogue"
+        }
+      ]
+    }
+  ]
+}

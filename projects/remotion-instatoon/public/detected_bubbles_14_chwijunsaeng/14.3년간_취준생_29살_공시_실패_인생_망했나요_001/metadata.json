@@ -1,0 +1,56 @@
+{
+  "panel": "14.3년간 취준생_29살 공시 실패 인생 망했나요_001",
+  "width": 1920,
+  "height": 2400,
+  "detected_regions": 6,
+  "extracted_layers": [
+    {
+      "id": 0,
+      "name": "3년간 취준생 무경력 29살 제 인생 망한 걸까요?",
+      "filename": "00_3년간_취준생_무경력_29살_제_인생_망한_걸까요_.png",
+      "x": 124,
+      "y": 398,
+      "width": 1707,
+      "height": 720,
+      "detected_text": "3년간 취준생",
+      "confidence": 0.9696885736953906,
+      "display_only": false
+    },
+    {
+      "id": 1,
+      "name": "말풍선",
+      "filename": "01_말풍선.png",
+      "x": 77,
+      "y": 1498,
+      "width": 545,
+      "height": 273,
+      "detected_text": "망햇네",
+      "confidence": 0.573199430916962,
+      "display_only": false
+    },
+    {
+      "id": 2,
+      "name": "저거 망했네",
+      "filename": "02_저거_망했네.png",
+      "x": 77,
+      "y": 1498,
+      "width": 545,
+      "height": 273,
+      "detected_text": "망햇네",
+      "confidence": 0.573199430916962,
+      "display_only": false
+    },
+    {
+      "id": 3,
+      "name": "말풍선",
+      "filename": "03_말풍선.png",
+      "x": 1018,
+      "y": 488,
+      "width": 822,
+      "height": 420,
+      "detected_text": "3년간 취준생",
+      "confidence": 0.9696885736953906,
+      "display_only": false
+    }
+  ]
+}

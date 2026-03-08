@@ -1,0 +1,65 @@
+{
+  "panel": "14.3년간 취준생_29살 공시 실패 인생 망했나요_007",
+  "panel_num": 7,
+  "width": 1920,
+  "height": 2400,
+  "is_static": false,
+  "is_skipped": false,
+  "dialogues": [
+    {
+      "text": "먼저 공공기관, 공무원 합격자 중  나이 많은 분들 찾기는 어렵지 않다",
+      "font": "SeoulNamsanCL",
+      "font_size": 96.0,
+      "x": 141,
+      "y": 142,
+      "width": 1204,
+      "height": 205,
+      "type": "narration",
+      "id": 0
+    },
+    {
+      "text": "사기업에서 공공기관으로 온 경우도 존재",
+      "font": "KoPubWorldDotumBold",
+      "font_size": 83.0,
+      "x": 259,
+      "y": 1259,
+      "width": 476,
+      "height": 275,
+      "type": "dialogue",
+      "id": 1
+    },
+    {
+      "text": "5년 이상 장수생",
+      "font": "Cafe24Ssurround",
+      "font_size": 96.0,
+      "x": 347,
+      "y": 1585,
+      "width": 367,
+      "height": 200,
+      "type": "emphasis",
+      "id": 2
+    },
+    {
+      "text": "사기업에서 공공기관 이직",
+      "font": "Cafe24Ssurround",
+      "font_size": 96.0,
+      "x": 1113,
+      "y": 1598,
+      "width": 563,
+      "height": 200,
+      "type": "emphasis",
+      "id": 3
+    },
+    {
+      "text": "장수생, 이직 등 여러 사유로 다양한 나이대 합격자들 존재함",
+      "font": "SeoulNamsanCL",
+      "font_size": 96.0,
+      "x": 661,
+      "y": 1990,
+      "width": 1080,
+      "height": 204,
+      "type": "narration",
+      "id": 4
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "panels": [
+    {
+      "panel": "panel_003",
+      "bubbles": [
+        {
+          "id": 2,
+          "text": "마지막으로 딱 한 번 시험올 보기로 결정햇다",
+          "audio_file": "panel_003_02.mp3",
+          "duration_seconds": 2.403265306122449,
+          "duration_frames": 72
+        },
+        {
+          "id": 1,
+          "text": "시험 안 보면 억울해 미치계다",
+          "audio_file": "panel_003_01.mp3",
+          "duration_seconds": 1.8024489795918368,
+          "duration_frames": 54
+        },
+        {
+          "id": 0,
+          "text": "조금만 하면 합격할 것 같다",
+          "audio_file": "panel_003_00.mp3",
+          "duration_seconds": 1.6979591836734693,
+          "duration_frames": 50
+        },
+        {
+          "id": 4,
+          "text": "물론 이 선택올 어리석다 욕하는 이들도 있을 것이다",
+          "audio_file": "panel_003_04.mp3",
+          "duration_seconds": 2.6383673469387756,
+          "duration_frames": 79
+        },
+        {
+          "id": 3,
+          "text": "@nooDojj",
+          "audio_file": "panel_003_03.mp3",
+          "duration_seconds": 0.7836734693877551,
+          "duration_frames": 23
+        }
+      ]
+    }
+  ]
+}

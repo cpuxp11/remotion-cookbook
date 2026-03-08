@@ -1,0 +1,44 @@
+{
+  "panel": "불합격후가장힘든순간_007",
+  "width": 1920,
+  "height": 2400,
+  "bubbles": [
+    {
+      "id": 22,
+      "name": "바로 부모님께 불합격 소식을 전하는 일이다",
+      "filename": "22_바로_부모님께_불합격_소식을_전하는_일이다.png",
+      "x": 81,
+      "y": 105,
+      "width": 1583,
+      "height": 182
+    },
+    {
+      "id": 19,
+      "name": "엄마 미안…",
+      "filename": "19_엄마_미안….png",
+      "x": 1110,
+      "y": 354,
+      "width": 574,
+      "height": 412
+    },
+    {
+      "id": 18,
+      "name": "나 또 떨어졌어",
+      "filename": "18_나_또_떨어졌어.png",
+      "x": 298,
+      "y": 1408,
+      "width": 521,
+      "height": 371
+    },
+    {
+      "id": 11,
+      "name": "@noon.oji",
+      "filename": "11_@noon.oji.png",
+      "x": 1386,
+      "y": 2253,
+      "width": 436,
+      "height": 95
+    }
+  ],
+  "bubble_count": 4
+}

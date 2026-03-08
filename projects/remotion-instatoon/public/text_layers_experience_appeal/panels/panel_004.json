@@ -1,0 +1,54 @@
+{
+  "panel": "경험어필하기_004",
+  "panel_num": 4,
+  "width": 1920,
+  "height": 2400,
+  "is_static": false,
+  "is_skipped": false,
+  "dialogues": [
+    {
+      "text": "역제안 내용에는 먼저 상대방의 비즈니스 문제가 적혀 있다",
+      "font": "SeoulNamsanCL",
+      "font_size": 96.0,
+      "x": 155,
+      "y": 186,
+      "width": 1258,
+      "height": 206,
+      "type": "narration",
+      "id": 0
+    },
+    {
+      "text": "제가 미리  회사 홈페이지를 보았는데요?",
+      "font": "KoPubWorldDotumBold",
+      "font_size": 83.0,
+      "x": 1128,
+      "y": 537,
+      "width": 524,
+      "height": 274,
+      "type": "dialogue",
+      "id": 1
+    },
+    {
+      "text": "구매 전환율이 다소 낮더라고요?",
+      "font": "KoPubWorldDotumBold",
+      "font_size": 83.0,
+      "x": 307,
+      "y": 1888,
+      "width": 561,
+      "height": 175,
+      "type": "dialogue",
+      "id": 2
+    },
+    {
+      "text": "이때 2가지 관점이 필요합니다",
+      "font": "SeoulNamsanCL",
+      "font_size": 96.0,
+      "x": 687,
+      "y": 2106,
+      "width": 1044,
+      "height": 90,
+      "type": "narration",
+      "id": 3
+    }
+  ]
+}

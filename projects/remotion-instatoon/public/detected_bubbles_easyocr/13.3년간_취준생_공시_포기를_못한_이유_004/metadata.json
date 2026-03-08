@@ -1,0 +1,32 @@
+{
+  "panel": "13.3년간 취준생_공시 포기를 못한 이유_004",
+  "width": 1920,
+  "height": 2400,
+  "detected_regions": 5,
+  "extracted_layers": [
+    {
+      "id": 0,
+      "name": "*실제 면접에서 받은 질문",
+      "filename": "00__실제_면접에서_받은_질문.png",
+      "x": 818,
+      "y": 2073,
+      "width": 992,
+      "height": 163,
+      "detected_text": "'실제 면접에서 받은 질문",
+      "confidence": 0.8790605675210956,
+      "display_only": true
+    },
+    {
+      "id": 1,
+      "name": "하지만 공백기를 증명하기란 쉽지 않았다",
+      "filename": "01_하지만_공백기를_증명하기란_쉽지_않았다.png",
+      "x": 81,
+      "y": 105,
+      "width": 1475,
+      "height": 182,
+      "detected_text": "하지만 공백기틀 증명하기란 쉽지 않앉다",
+      "confidence": 0.36554579271957166,
+      "display_only": false
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "panel": "14.3년간 취준생_29살 공시 실패 인생 망했나요_006",
+  "width": 1920,
+  "height": 2400,
+  "detected_regions": 9,
+  "extracted_layers": [
+    {
+      "id": 0,
+      "name": "말풍선",
+      "filename": "00_말풍선.png",
+      "x": 97,
+      "y": 104,
+      "width": 1255,
+      "height": 284,
+      "detected_text": "그러면 아름수까지 공시만 보고",
+      "confidence": 0.33743107858952753,
+      "display_only": false
+    },
+    {
+      "id": 1,
+      "name": "그러면 아홉수까지 공시만 보고 취준도 못한 저는 망캐인걸까요?",
+      "filename": "01_그러면_아홉수까지_공시만_보고_취준도_못한_저는_망캐인걸까요_.png",
+      "x": 97,
+      "y": 104,
+      "width": 1255,
+      "height": 284,
+      "detected_text": "그러면 아름수까지 공시만 보고",
+      "confidence": 0.33743107858952753,
+      "display_only": false
+    }
+  ]
+}

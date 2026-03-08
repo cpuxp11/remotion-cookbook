@@ -1,0 +1,80 @@
+{
+  "panel": "15.시험문제가 어려울 때 대비하는 법_002",
+  "width": 1920,
+  "height": 2400,
+  "detected_regions": 7,
+  "extracted_layers": [
+    {
+      "id": 0,
+      "name": "말풍선",
+      "filename": "00_말풍선.png",
+      "x": 1156,
+      "y": 436,
+      "width": 637,
+      "height": 389,
+      "detected_text": "문제 푸서도",
+      "confidence": 0.9985239904178177,
+      "display_only": false
+    },
+    {
+      "id": 1,
+      "name": "이제부터 문제 푸셔도 됩니다",
+      "filename": "01_이제부터_문제_푸셔도_됩니다.png",
+      "x": 1156,
+      "y": 436,
+      "width": 637,
+      "height": 389,
+      "detected_text": "문제 푸서도",
+      "confidence": 0.9985239904178177,
+      "display_only": false
+    },
+    {
+      "id": 2,
+      "name": "말풍선",
+      "filename": "02_말풍선.png",
+      "x": 617,
+      "y": 1980,
+      "width": 1206,
+      "height": 278,
+      "detected_text": "그래서인지 시험올 보는",
+      "confidence": 0.7753776374175834,
+      "display_only": false
+    },
+    {
+      "id": 3,
+      "name": "그래서인지 시험을 보는 마음가짐이 다를 수 밖에 없었다",
+      "filename": "03_그래서인지_시험을_보는_마음가짐이_다를_수_밖에_없었다.png",
+      "x": 617,
+      "y": 1980,
+      "width": 1206,
+      "height": 278,
+      "detected_text": "그래서인지 시험올 보는",
+      "confidence": 0.7753776374175834,
+      "display_only": false
+    },
+    {
+      "id": 4,
+      "name": "말풍선",
+      "filename": "04_말풍선.png",
+      "x": 81,
+      "y": 105,
+      "width": 1547,
+      "height": 281,
+      "detected_text": "공시 3년차, 공시 결과와 상관 없이",
+      "confidence": 0.5878222946810995,
+      "display_only": false
+    },
+    {
+      "id": 5,
+      "name": "공시 3년차, 공시 결과와 상관 없이 이번 시험을 마지막으로 보기로 결심했다",
+      "filename": "05_공시_3년차,_공시_결과와_상관_없이_이번_시험을_마지막으로_보기로_결심했다.png",
+      "x": 81,
+      "y": 105,
+      "width": 1547,
+      "height": 281,
+      "detected_text": "공시 3년차, 공시 결과와 상관 없이",
+      "confidence": 0.5878222946810995,
+      "display_only": false
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "panel": "15.시험문제가 어려울 때 대비하는 법_009",
+  "width": 1920,
+  "height": 2400,
+  "detected_regions": 9,
+  "extracted_layers": [
+    {
+      "id": 0,
+      "name": "말풍선",
+      "filename": "00_말풍선.png",
+      "x": 1190,
+      "y": 434,
+      "width": 483,
+      "height": 405,
+      "detected_text": "내가 어려우면",
+      "confidence": 0.8078962391071524,
+      "display_only": false
+    },
+    {
+      "id": 1,
+      "name": "말풍선",
+      "filename": "01_말풍선.png",
+      "x": 804,
+      "y": 2018,
+      "width": 1012,
+      "height": 195,
+      "detected_text": "그러니 마음이 안정 되있다",
+      "confidence": 0.6795091928270043,
+      "display_only": false
+    },
+    {
+      "id": 2,
+      "name": "그러니 마음이 안정 되었다",
+      "filename": "02_그러니_마음이_안정_되었다.png",
+      "x": 804,
+      "y": 2018,
+      "width": 1012,
+      "height": 195,
+      "detected_text": "그러니 마음이 안정 되있다",
+      "confidence": 0.6795091928270043,
+      "display_only": false
+    },
+    {
+      "id": 3,
+      "name": "말풍선",
+      "filename": "03_말풍선.png",
+      "x": 81,
+      "y": 105,
+      "width": 1525,
+      "height": 277,
+      "detected_text": "이때 나는 잠깐 눈올 감고 심호흡올 햇다",
+      "confidence": 0.3342798428472715,
+      "display_only": false
+    },
+    {
+      "id": 4,
+      "name": "이때 나는 잠깐 눈을 감고 심호흡을 했다 그리고 이렇게 생각했다",
+      "filename": "04_이때_나는_잠깐_눈을_감고_심호흡을_했다_그리고_이렇게_생각했다.png",
+      "x": 81,
+      "y": 105,
+      "width": 1525,
+      "height": 277,
+      "detected_text": "이때 나는 잠깐 눈올 감고 심호흡올 햇다",
+      "confidence": 0.3342798428472715,
+      "display_only": false
+    }
+  ]
+}

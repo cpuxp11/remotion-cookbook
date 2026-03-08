@@ -1,0 +1,65 @@
+{
+  "panel": "15.시험문제가 어려울 때 대비하는 법_009",
+  "panel_num": 9,
+  "width": 1920,
+  "height": 2400,
+  "is_static": false,
+  "is_skipped": false,
+  "dialogues": [
+    {
+      "text": "이때 나는 잠깐 눈을 감고 심호흡을 했다 그리고 이렇게 생각했다",
+      "font": "SeoulNamsanCL",
+      "font_size": 96.0,
+      "x": 134,
+      "y": 147,
+      "width": 1406,
+      "height": 206,
+      "type": "narration",
+      "id": 0
+    },
+    {
+      "text": "내가 어려우면 다른 사람도 어렵다",
+      "font": "KoPubWorldDotumBold",
+      "font_size": 83.0,
+      "x": 1137,
+      "y": 496,
+      "width": 620,
+      "height": 174,
+      "type": "dialogue",
+      "id": 1
+    },
+    {
+      "text": "맞출 문제만 맞추면  합격이다",
+      "font": "KoPubWorldDotumBold",
+      "font_size": 83.0,
+      "x": 268,
+      "y": 1292,
+      "width": 380,
+      "height": 275,
+      "type": "dialogue",
+      "id": 2
+    },
+    {
+      "text": "맞힐 문제만 맞히면 합격이다",
+      "font": "KoPubWorldDotumBold",
+      "font_size": 83.0,
+      "x": 246,
+      "y": 1675,
+      "width": 381,
+      "height": 275,
+      "type": "dialogue",
+      "id": 3
+    },
+    {
+      "text": "그러니 마음이 안정 되었다",
+      "font": "SeoulNamsanCL",
+      "font_size": 96.0,
+      "x": 846,
+      "y": 2066,
+      "width": 915,
+      "height": 89,
+      "type": "narration",
+      "id": 4
+    }
+  ]
+}

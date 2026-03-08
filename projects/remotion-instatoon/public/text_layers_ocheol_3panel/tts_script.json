@@ -1,0 +1,63 @@
+{
+  "project": "ocheol_3panel",
+  "total_panels": 3,
+  "total_dialogues": 7,
+  "panels": [
+    {
+      "panel_id": "panel_008",
+      "is_static": false,
+      "is_skipped": false,
+      "dialogues": [
+        {
+          "id": 2,
+          "text": "하지만 막상 상추를 키우다보니 상추들과 정이 들고 말았죠",
+          "type": "narration"
+        },
+        {
+          "id": 0,
+          "text": "내 월급은 멈춰 있는데 상추 너네는 쑥쑥 자라는 구나",
+          "type": "dialogue"
+        }
+      ]
+    },
+    {
+      "panel_id": "panel_028",
+      "is_static": false,
+      "is_skipped": false,
+      "dialogues": [
+        {
+          "id": 2,
+          "text": "차를 가져간 범인은 금방 밝혀졌죠",
+          "type": "narration"
+        },
+        {
+          "id": 0,
+          "text": "지사장님이 출장 간다고",
+          "type": "dialogue"
+        },
+        {
+          "id": 1,
+          "text": "팀장님 차를 끌고 갔어요",
+          "type": "dialogue"
+        }
+      ]
+    },
+    {
+      "panel_id": "panel_030",
+      "is_static": false,
+      "is_skipped": false,
+      "dialogues": [
+        {
+          "id": 0,
+          "text": "레드휘슬이라는 제도가 있어도 곰팀장님은 참을 수 밖에 없었죠",
+          "type": "narration"
+        },
+        {
+          "id": 2,
+          "text": "그 이유는 다음화에 공개 됩니다",
+          "type": "narration"
+        }
+      ]
+    }
+  ]
+}

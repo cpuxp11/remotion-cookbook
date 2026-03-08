@@ -1,0 +1,48 @@
+{
+  "panel": "불합격후가장힘든순간_004",
+  "width": 1920,
+  "height": 2400,
+  "bubbles": [
+    {
+      "id": 4,
+      "name": "나는 불합격을 선고 받을 때 마다 주변을 산책했다",
+      "filename": "04_나는_불합격을_선고_받을_때_마다_주변을_산책했다.png",
+      "x": 93,
+      "y": 105,
+      "width": 1199,
+      "height": 267,
+      "is_thumbnail": false
+    },
+    {
+      "id": 3,
+      "name": "썸네일 문구",
+      "filename": "03_썸네일_문구.png",
+      "x": 131,
+      "y": 397,
+      "width": 1677,
+      "height": 656,
+      "is_thumbnail": true
+    },
+    {
+      "id": 2,
+      "name": "굴다리 위 가드레일",
+      "filename": "02_굴다리_위_가드레일.png",
+      "x": 10,
+      "y": 489,
+      "width": 1423,
+      "height": 580,
+      "is_thumbnail": false
+    },
+    {
+      "id": 1,
+      "name": "@noon.oji",
+      "filename": "01__noon_oji.png",
+      "x": 1386,
+      "y": 2253,
+      "width": 436,
+      "height": 95,
+      "is_thumbnail": false
+    }
+  ],
+  "bubble_count": 4
+}

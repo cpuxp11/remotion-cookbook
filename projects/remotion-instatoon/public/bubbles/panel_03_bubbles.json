@@ -1,0 +1,23 @@
+{
+  "panel": "panel_03",
+  "image_width": 1920,
+  "image_height": 2400,
+  "bubbles": [
+    {
+      "id": 1,
+      "filename": "panel_03_bubble_1.png",
+      "x": 857,
+      "y": 207,
+      "width": 912,
+      "height": 584
+    },
+    {
+      "id": 2,
+      "filename": "panel_03_bubble_2.png",
+      "x": 55,
+      "y": 842,
+      "width": 1801,
+      "height": 1507
+    }
+  ]
+}

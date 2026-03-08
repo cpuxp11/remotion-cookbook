@@ -1,0 +1,41 @@
+{
+  "panel": "14.3년간 취준생_29살 공시 실패 인생 망했나요_001",
+  "width": 1920,
+  "height": 2400,
+  "detected_regions": 3,
+  "extracted_layers": [
+    {
+      "id": 0,
+      "filename": "00_bubble.png",
+      "x": 165,
+      "y": 315,
+      "width": 1680,
+      "height": 901,
+      "confidence": 0.58,
+      "class": "text_free",
+      "display_only": false
+    },
+    {
+      "id": 1,
+      "filename": "01_bubble.png",
+      "x": 26,
+      "y": 320,
+      "width": 1852,
+      "height": 1332,
+      "confidence": 0.309,
+      "class": "text_free",
+      "display_only": false
+    },
+    {
+      "id": 2,
+      "filename": "02_bubble.png",
+      "x": 164,
+      "y": 1489,
+      "width": 459,
+      "height": 289,
+      "confidence": 0.918,
+      "class": "text_bubble",
+      "display_only": false
+    }
+  ]
+}

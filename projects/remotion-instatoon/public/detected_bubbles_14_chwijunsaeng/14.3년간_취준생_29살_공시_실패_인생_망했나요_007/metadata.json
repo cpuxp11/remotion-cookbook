@@ -1,0 +1,104 @@
+{
+  "panel": "14.3년간 취준생_29살 공시 실패 인생 망했나요_007",
+  "width": 1920,
+  "height": 2400,
+  "detected_regions": 9,
+  "extracted_layers": [
+    {
+      "id": 0,
+      "name": "말풍선",
+      "filename": "00_말풍선.png",
+      "x": 240,
+      "y": 1530,
+      "width": 576,
+      "height": 311,
+      "detected_text": "5년 이상",
+      "confidence": 0.8739231836885742,
+      "display_only": false
+    },
+    {
+      "id": 1,
+      "name": "AGE : 3X",
+      "filename": "01_AGE_3X.png",
+      "x": 240,
+      "y": 1530,
+      "width": 576,
+      "height": 311,
+      "detected_text": "5년 이상",
+      "confidence": 0.8739231836885742,
+      "display_only": false
+    },
+    {
+      "id": 2,
+      "name": "말풍선",
+      "filename": "02_말풍선.png",
+      "x": 1046,
+      "y": 1534,
+      "width": 703,
+      "height": 331,
+      "detected_text": "사기업에서",
+      "confidence": 0.9722308532990526,
+      "display_only": false
+    },
+    {
+      "id": 3,
+      "name": "사기업에서 공공기관 이직",
+      "filename": "03_사기업에서_공공기관_이직.png",
+      "x": 1046,
+      "y": 1534,
+      "width": 703,
+      "height": 331,
+      "detected_text": "사기업에서",
+      "confidence": 0.9722308532990526,
+      "display_only": false
+    },
+    {
+      "id": 4,
+      "name": "말풍선",
+      "filename": "04_말풍선.png",
+      "x": 612,
+      "y": 1955,
+      "width": 1198,
+      "height": 281,
+      "detected_text": "장수생 이직 등 여러 사유로",
+      "confidence": 0.8837303055461674,
+      "display_only": false
+    },
+    {
+      "id": 5,
+      "name": "장수생, 이직 등 여러 사유로 다양한 나이대 합격자들 존재함",
+      "filename": "05_장수생,_이직_등_여러_사유로_다양한_나이대_합격자들_존재함.png",
+      "x": 612,
+      "y": 1955,
+      "width": 1198,
+      "height": 281,
+      "detected_text": "장수생 이직 등 여러 사유로",
+      "confidence": 0.8837303055461674,
+      "display_only": false
+    },
+    {
+      "id": 6,
+      "name": "말풍선",
+      "filename": "06_말풍선.png",
+      "x": 81,
+      "y": 105,
+      "width": 1333,
+      "height": 264,
+      "detected_text": "먼저 공공기관  공무원 합격자 중",
+      "confidence": 0.582083650119088,
+      "display_only": false
+    },
+    {
+      "id": 7,
+      "name": "먼저 공공기관, 공무원 합격자 중  나이 많은 분들 찾기는 어렵지 않다",
+      "filename": "07_먼저_공공기관,_공무원_합격자_중_나이_많은_분들_찾기는_어렵지_않다.png",
+      "x": 81,
+      "y": 105,
+      "width": 1333,
+      "height": 264,
+      "detected_text": "먼저 공공기관  공무원 합격자 중",
+      "confidence": 0.582083650119088,
+      "display_only": false
+    }
+  ]
+}

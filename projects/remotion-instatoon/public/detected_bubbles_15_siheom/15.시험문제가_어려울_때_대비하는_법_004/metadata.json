@@ -1,0 +1,92 @@
+{
+  "panel": "15.시험문제가 어려울 때 대비하는 법_004",
+  "width": 1920,
+  "height": 2400,
+  "detected_regions": 5,
+  "extracted_layers": [
+    {
+      "id": 0,
+      "name": "그림자용",
+      "filename": "00_그림자용.png",
+      "x": 510,
+      "y": 562,
+      "width": 768,
+      "height": 2380,
+      "detected_text": "06",
+      "confidence": 0.3627074753134951,
+      "display_only": false
+    },
+    {
+      "id": 1,
+      "name": "말풍선",
+      "filename": "01_말풍선.png",
+      "x": 104,
+      "y": 1207,
+      "width": 450,
+      "height": 341,
+      "detected_text": "풀라고?",
+      "confidence": 0.9941579709513364,
+      "display_only": false
+    },
+    {
+      "id": 2,
+      "name": "이걸 풀라고?",
+      "filename": "02_이걸_풀라고_.png",
+      "x": 104,
+      "y": 1207,
+      "width": 450,
+      "height": 341,
+      "detected_text": "풀라고?",
+      "confidence": 0.9941579709513364,
+      "display_only": false
+    },
+    {
+      "id": 3,
+      "name": "말풍선",
+      "filename": "03_말풍선.png",
+      "x": 622,
+      "y": 2073,
+      "width": 1188,
+      "height": 163,
+      "detected_text": "시험 문제 난이도가 극앉이없다",
+      "confidence": 0.5039198868053011,
+      "display_only": false
+    },
+    {
+      "id": 4,
+      "name": "시험 문제 난이도가 극악이었다",
+      "filename": "04_시험_문제_난이도가_극악이었다.png",
+      "x": 622,
+      "y": 2073,
+      "width": 1188,
+      "height": 163,
+      "detected_text": "시험 문제 난이도가 극앉이없다",
+      "confidence": 0.5039198868053011,
+      "display_only": false
+    },
+    {
+      "id": 5,
+      "name": "말풍선",
+      "filename": "05_말풍선.png",
+      "x": 124,
+      "y": 121,
+      "width": 904,
+      "height": 182,
+      "detected_text": "그런데 문제가 생겪다",
+      "confidence": 0.7587031432404074,
+      "display_only": false
+    },
+    {
+      "id": 6,
+      "name": "그런데 문제가 생겼다",
+      "filename": "06_그런데_문제가_생겼다.png",
+      "x": 124,
+      "y": 121,
+      "width": 904,
+      "height": 182,
+      "detected_text": "그런데 문제가 생겪다",
+      "confidence": 0.7587031432404074,
+      "display_only": false
+    }
+  ]
+}

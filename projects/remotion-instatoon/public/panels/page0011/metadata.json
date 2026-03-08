@@ -1,0 +1,25 @@
+{
+  "panel": "page0011",
+  "width": 1920,
+  "height": 2400,
+  "bubbles": [
+    {
+      "id": 9,
+      "name": "@noon.oji",
+      "filename": "09_@noon.oji.png",
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0
+    },
+    {
+      "id": 17,
+      "name": "3년간 취준생 그게 제 직업이었습니다 (3년간 공시 포기 못한 이유)",
+      "filename": "17_3년간_취준생_그게_제_직업이었습니다_(3년간_공시_포기_못한_이유).png",
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0
+    }
+  ]
+}

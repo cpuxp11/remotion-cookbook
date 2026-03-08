@@ -1,0 +1,43 @@
+{
+  "panel": "14.3년간 취준생_29살 공시 실패 인생 망했나요_006",
+  "panel_num": 6,
+  "width": 1920,
+  "height": 2400,
+  "is_static": false,
+  "is_skipped": false,
+  "dialogues": [
+    {
+      "text": "그러면 아홉수까지 공시만 보고 취준도 못한 저는 망캐인걸까요?",
+      "font": "SeoulNamsanCL",
+      "font_size": 96.0,
+      "x": 159,
+      "y": 150,
+      "width": 1117,
+      "height": 205,
+      "type": "narration",
+      "id": 0
+    },
+    {
+      "text": "저는 아니라고 생각합니다",
+      "font": "KoPubWorldDotumBold",
+      "font_size": 83.0,
+      "x": 1211,
+      "y": 579,
+      "width": 454,
+      "height": 176,
+      "type": "dialogue",
+      "id": 1
+    },
+    {
+      "text": "삶에는  각자만의 목표와 속도가 있기 때문이죠",
+      "font": "KoPubWorldDotumBold",
+      "font_size": 83.0,
+      "x": 198,
+      "y": 1754,
+      "width": 695,
+      "height": 274,
+      "type": "dialogue",
+      "id": 2
+    }
+  ]
+}

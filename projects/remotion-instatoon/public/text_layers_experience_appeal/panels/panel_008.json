@@ -1,0 +1,54 @@
+{
+  "panel": "경험어필하기_008",
+  "panel_num": 8,
+  "width": 1920,
+  "height": 2400,
+  "is_static": false,
+  "is_skipped": false,
+  "dialogues": [
+    {
+      "text": "그래서 먼저 제가 지원할  회사 서비스의 개선점을 파악했습니다",
+      "font": "SeoulNamsanCL",
+      "font_size": 96.0,
+      "x": 172,
+      "y": 158,
+      "width": 1304,
+      "height": 206,
+      "type": "narration",
+      "id": 0
+    },
+    {
+      "text": "팟캐스트는 너무 길어서 보기 어려워",
+      "font": "KoPubWorldDotumBold",
+      "font_size": 83.0,
+      "x": 755,
+      "y": 609,
+      "width": 762,
+      "height": 174,
+      "type": "dialogue",
+      "id": 1
+    },
+    {
+      "text": "요즘은 숏츠나 다들 요약 된 내용을 원하거든",
+      "font": "KoPubWorldDotumBold",
+      "font_size": 83.0,
+      "x": 461,
+      "y": 1851,
+      "width": 520,
+      "height": 276,
+      "type": "dialogue",
+      "id": 2
+    },
+    {
+      "text": "아래 나레이션",
+      "font": "SeoulNamsanCL",
+      "font_size": 96.0,
+      "x": 838,
+      "y": 2106,
+      "width": 479,
+      "height": 89,
+      "type": "narration",
+      "id": 3
+    }
+  ]
+}

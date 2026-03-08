@@ -1,0 +1,48 @@
+{
+  "panel": "불합격후가장힘든순간_003",
+  "width": 1920,
+  "height": 2400,
+  "bubbles": [
+    {
+      "id": 4,
+      "name": "특히나 최종 면접에서 떨어지면 충격이 배가 되는데",
+      "filename": "04_특히나_최종_면접에서_떨어지면_충격이_배가_되는데.png",
+      "x": 81,
+      "y": 105,
+      "width": 1232,
+      "height": 267,
+      "is_thumbnail": false
+    },
+    {
+      "id": 2,
+      "name": "썸네일 문구",
+      "filename": "02_썸네일_문구.png",
+      "x": 131,
+      "y": 397,
+      "width": 1677,
+      "height": 656,
+      "is_thumbnail": true
+    },
+    {
+      "id": 3,
+      "name": "합격을 눈 앞에서 놓쳐버려 다시 처음부터 준비해야 하기 때문이다",
+      "filename": "03_합격을_눈_앞에서_놓쳐버려_다시_처음부터_준비해야_하기_때문이다.png",
+      "x": 348,
+      "y": 1951,
+      "width": 1462,
+      "height": 285,
+      "is_thumbnail": false
+    },
+    {
+      "id": 1,
+      "name": "@noon.oji",
+      "filename": "01__noon_oji.png",
+      "x": 1386,
+      "y": 2257,
+      "width": 436,
+      "height": 95,
+      "is_thumbnail": false
+    }
+  ],
+  "bubble_count": 4
+}

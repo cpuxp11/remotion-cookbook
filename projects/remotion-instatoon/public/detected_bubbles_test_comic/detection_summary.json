@@ -1,0 +1,73 @@
+{
+  "total_panels": 1,
+  "panels": [
+    {
+      "panel": "panel_003",
+      "width": 1920,
+      "height": 2400,
+      "detected_regions": 5,
+      "extracted_layers": [
+        {
+          "id": 2,
+          "name": "마지막으로 딱 한 번 시험올 보기로 결정햇다",
+          "filename": "bubble_2_dialogue.png",
+          "x": 88,
+          "y": 113,
+          "width": 920,
+          "height": 254,
+          "confidence": 0.822,
+          "detected_text": "마지막으로 딱 한 번 시험올 보기로 결정햇다",
+          "display_only": false
+        },
+        {
+          "id": 1,
+          "name": "시험 안 보면 억울해 미치계다",
+          "filename": "bubble_1_dialogue.png",
+          "x": 1149,
+          "y": 372,
+          "width": 636,
+          "height": 386,
+          "confidence": 0.919,
+          "detected_text": "시험 안 보면 억울해 미치계다",
+          "display_only": false
+        },
+        {
+          "id": 0,
+          "name": "조금만 하면 합격할 것 같다",
+          "filename": "bubble_0_dialogue.png",
+          "x": 140,
+          "y": 731,
+          "width": 613,
+          "height": 391,
+          "confidence": 0.923,
+          "detected_text": "조금만 하면 합격할 것 같다",
+          "display_only": false
+        },
+        {
+          "id": 4,
+          "name": "물론 이 선택올 어리석다 욕하는 이들도 있을 것이다",
+          "filename": "bubble_4_dialogue.png",
+          "x": 514,
+          "y": 1954,
+          "width": 1313,
+          "height": 278,
+          "confidence": 0.547,
+          "detected_text": "물론 이 선택올 어리석다 욕하는 이들도 있을 것이다",
+          "display_only": false
+        },
+        {
+          "id": 3,
+          "name": "@nooDojj",
+          "filename": "bubble_3_narration.png",
+          "x": 1386,
+          "y": 2253,
+          "width": 437,
+          "height": 97,
+          "confidence": 0.657,
+          "detected_text": "@nooDojj",
+          "display_only": false
+        }
+      ]
+    }
+  ]
+}

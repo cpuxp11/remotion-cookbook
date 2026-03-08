@@ -1,0 +1,39 @@
+{
+  "panel": "panel_02",
+  "image_width": 1920,
+  "image_height": 2400,
+  "bubbles": [
+    {
+      "id": 1,
+      "filename": "panel_02_bubble_1.png",
+      "x": 1025,
+      "y": 535,
+      "width": 750,
+      "height": 626
+    },
+    {
+      "id": 2,
+      "filename": "panel_02_bubble_2.png",
+      "x": 736,
+      "y": 1192,
+      "width": 604,
+      "height": 555
+    },
+    {
+      "id": 3,
+      "filename": "panel_02_bubble_3.png",
+      "x": 53,
+      "y": 1379,
+      "width": 526,
+      "height": 320
+    },
+    {
+      "id": 4,
+      "filename": "panel_02_bubble_4.png",
+      "x": 147,
+      "y": 1787,
+      "width": 802,
+      "height": 460
+    }
+  ]
+}

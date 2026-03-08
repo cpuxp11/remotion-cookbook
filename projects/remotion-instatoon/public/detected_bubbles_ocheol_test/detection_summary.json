@@ -1,0 +1,61 @@
+{
+  "total_panels": 1,
+  "panels": [
+    {
+      "panel": "panel_002",
+      "width": 1920,
+      "height": 2400,
+      "detected_regions": 4,
+      "extracted_layers": [
+        {
+          "id": 2,
+          "name": "공공기관 최고 장점은 정년이 보장 된다는 점 그래서 직장에서 잘길 걱정이 적다",
+          "filename": "bubble_2_dialogue.png",
+          "x": 102,
+          "y": 107,
+          "width": 1658,
+          "height": 271,
+          "confidence": 0.771,
+          "detected_text": "공공기관 최고 장점은 정년이 보장 된다는 점 그래서 직장에서 잘길 걱정이 적다",
+          "display_only": false
+        },
+        {
+          "id": 3,
+          "name": "공공기고 그르",
+          "filename": "bubble_3_dialogue.png",
+          "x": 101,
+          "y": 109,
+          "width": 330,
+          "height": 267,
+          "confidence": 0.426,
+          "detected_text": "공공기고 그르",
+          "display_only": false
+        },
+        {
+          "id": 0,
+          "name": "대기업은 성과흘 못내거나 진누가 계속되면 위험하다고",
+          "filename": "bubble_0_dialogue.png",
+          "x": 69,
+          "y": 505,
+          "width": 1017,
+          "height": 993,
+          "confidence": 0.926,
+          "detected_text": "대기업은 성과흘 못내거나 진누가 계속되면 위험하다고",
+          "display_only": false
+        },
+        {
+          "id": 1,
+          "name": "친구 1 S성 직업 특징 탈모",
+          "filename": "bubble_1_dialogue.png",
+          "x": 490,
+          "y": 1903,
+          "width": 593,
+          "height": 419,
+          "confidence": 0.898,
+          "detected_text": "친구 1 S성 직업 특징 탈모",
+          "display_only": false
+        }
+      ]
+    }
+  ]
+}

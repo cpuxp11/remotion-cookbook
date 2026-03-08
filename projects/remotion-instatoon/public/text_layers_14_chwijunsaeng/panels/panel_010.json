@@ -1,0 +1,65 @@
+{
+  "panel": "14.3년간 취준생_29살 공시 실패 인생 망했나요_010",
+  "panel_num": 10,
+  "width": 1920,
+  "height": 2400,
+  "is_static": false,
+  "is_skipped": false,
+  "dialogues": [
+    {
+      "text": "대기만성이라는 말이 있으며 삶의 방향이 다른 사람이 많다",
+      "font": "SeoulNamsanCL",
+      "font_size": 96.0,
+      "x": 234,
+      "y": 148,
+      "width": 1033,
+      "height": 205,
+      "type": "narration",
+      "id": 0
+    },
+    {
+      "text": "공시를 그만 두고 다른 길을 가시거나",
+      "font": "KoPubWorldDotumBold",
+      "font_size": 83.0,
+      "x": 1140,
+      "y": 506,
+      "width": 620,
+      "height": 174,
+      "type": "dialogue",
+      "id": 1
+    },
+    {
+      "text": "장수 끝에  합격하신 분 들 계실 것 같은데요",
+      "font": "KoPubWorldDotumBold",
+      "font_size": 83.0,
+      "x": 167,
+      "y": 1416,
+      "width": 550,
+      "height": 273,
+      "type": "dialogue",
+      "id": 2
+    },
+    {
+      "text": "댓글 남겨주시면 독자들에게 큰 힘이 될 것 같습니다",
+      "font": "KoPubWorldDotumBold",
+      "font_size": 83.0,
+      "x": 1049,
+      "y": 1746,
+      "width": 745,
+      "height": 273,
+      "type": "dialogue",
+      "id": 3
+    },
+    {
+      "text": "그러니 공시",
+      "font": "SeoulNamsanCL",
+      "font_size": 96.0,
+      "x": 913,
+      "y": 2107,
+      "width": 394,
+      "height": 89,
+      "type": "narration",
+      "id": 4
+    }
+  ]
+}

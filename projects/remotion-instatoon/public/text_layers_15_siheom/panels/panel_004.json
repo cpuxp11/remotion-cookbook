@@ -1,0 +1,54 @@
+{
+  "panel": "15.시험문제가 어려울 때 대비하는 법_004",
+  "panel_num": 4,
+  "width": 1920,
+  "height": 2400,
+  "is_static": false,
+  "is_skipped": false,
+  "dialogues": [
+    {
+      "text": "그런데 문제가 생겼다",
+      "font": "SeoulNamsanCL",
+      "font_size": 96.0,
+      "x": 178,
+      "y": 165,
+      "width": 747,
+      "height": 89,
+      "type": "narration",
+      "id": 0
+    },
+    {
+      "text": "와...",
+      "font": "KoPubWorldDotumBold",
+      "font_size": 83.0,
+      "x": 1325,
+      "y": 401,
+      "width": 137,
+      "height": 74,
+      "type": "dialogue",
+      "id": 1
+    },
+    {
+      "text": "이걸 풀라고?",
+      "font": "KoPubWorldDotumBold",
+      "font_size": 83.0,
+      "x": 214,
+      "y": 1248,
+      "width": 252,
+      "height": 174,
+      "type": "dialogue",
+      "id": 2
+    },
+    {
+      "text": "시험 문제 난이도가 극악이었다",
+      "font": "SeoulNamsanCL",
+      "font_size": 96.0,
+      "x": 668,
+      "y": 2107,
+      "width": 1074,
+      "height": 89,
+      "type": "narration",
+      "id": 3
+    }
+  ]
+}

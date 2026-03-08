@@ -1,0 +1,65 @@
+{
+  "panel": "경험어필하기_001",
+  "panel_num": 1,
+  "width": 1920,
+  "height": 2400,
+  "is_static": true,
+  "is_skipped": false,
+  "dialogues": [
+    {
+      "text": "위에 나레이션1",
+      "font": "SeoulNamsanCL",
+      "font_size": 96.0,
+      "x": 431,
+      "y": 171,
+      "width": 515,
+      "height": 89,
+      "type": "narration",
+      "id": 0
+    },
+    {
+      "text": "4년 무경력도 합격하는 실리콘밸리 역제안 전략",
+      "font": "Cafe24Ssurround",
+      "font_size": 285.0,
+      "x": 152,
+      "y": 331,
+      "width": 1611,
+      "height": 1194,
+      "type": "emphasis",
+      "id": 1
+    },
+    {
+      "text": "대사1",
+      "font": "KoPubWorldDotumBold",
+      "font_size": 83.0,
+      "x": 1366,
+      "y": 528,
+      "width": 167,
+      "height": 74,
+      "type": "dialogue",
+      "id": 2
+    },
+    {
+      "text": "대사2",
+      "font": "KoPubWorldDotumBold",
+      "font_size": 83.0,
+      "x": 279,
+      "y": 1118,
+      "width": 180,
+      "height": 74,
+      "type": "dialogue",
+      "id": 3
+    },
+    {
+      "text": "아래 나레이션",
+      "font": "SeoulNamsanCL",
+      "font_size": 96.0,
+      "x": 838,
+      "y": 2106,
+      "width": 479,
+      "height": 89,
+      "type": "narration",
+      "id": 4
+    }
+  ]
+}

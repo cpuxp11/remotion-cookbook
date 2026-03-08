@@ -1,0 +1,54 @@
+{
+  "panel": "14.3년간 취준생_29살 공시 실패 인생 망했나요_003",
+  "panel_num": 3,
+  "width": 1920,
+  "height": 2400,
+  "is_static": false,
+  "is_skipped": false,
+  "dialogues": [
+    {
+      "text": "마지막으로 딱 한 번 시험을 보기로 결정했다",
+      "font": "SeoulNamsanCL",
+      "font_size": 96.0,
+      "x": 135,
+      "y": 144,
+      "width": 812,
+      "height": 204,
+      "type": "narration",
+      "id": 0
+    },
+    {
+      "text": "시험 안 보면 억울해 미치겠다",
+      "font": "KoPubWorldDotumBold",
+      "font_size": 83.0,
+      "x": 1217,
+      "y": 443,
+      "width": 526,
+      "height": 176,
+      "type": "dialogue",
+      "id": 1
+    },
+    {
+      "text": "조금만 하면 합격할 것 같다",
+      "font": "KoPubWorldDotumBold",
+      "font_size": 83.0,
+      "x": 221,
+      "y": 811,
+      "width": 478,
+      "height": 175,
+      "type": "dialogue",
+      "id": 2
+    },
+    {
+      "text": "물론 이 선택을  어리석다 욕하는 이들도 있을 것이다",
+      "font": "SeoulNamsanCL",
+      "font_size": 96.0,
+      "x": 535,
+      "y": 1988,
+      "width": 1249,
+      "height": 204,
+      "type": "narration",
+      "id": 3
+    }
+  ]
+}

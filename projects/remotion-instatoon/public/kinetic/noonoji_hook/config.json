@@ -1,0 +1,44 @@
+{
+  "name": "noonoji_hook",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "theme": {
+    "bg": "#1a1a2e",
+    "fg": "#FFFFFF",
+    "accent": "#e94560"
+  },
+  "font": {
+    "family": "Pretendard",
+    "weight": 900
+  },
+  "gap": 0.0,
+  "scenes": [
+    {
+      "text": "3년간",
+      "duration": 0.7,
+      "animation": "slideUp",
+      "fontSize": 140
+    },
+    {
+      "text": "취준생",
+      "duration": 0.5,
+      "animation": "scalePop",
+      "fontSize": 160
+    },
+    {
+      "text": "인생\n망했나요?",
+      "duration": 1.4,
+      "animation": "scaleDown",
+      "fontSize": 130,
+      "color": "accent"
+    },
+    {
+      "text": "눈오지",
+      "duration": 1.5,
+      "animation": "slam",
+      "fontSize": 180,
+      "invertBg": true
+    }
+  ]
+}

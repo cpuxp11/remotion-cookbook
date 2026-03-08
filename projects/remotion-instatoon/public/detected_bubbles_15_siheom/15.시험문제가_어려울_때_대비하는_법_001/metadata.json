@@ -1,0 +1,32 @@
+{
+  "panel": "15.시험문제가 어려울 때 대비하는 법_001",
+  "width": 1920,
+  "height": 2400,
+  "detected_regions": 6,
+  "extracted_layers": [
+    {
+      "id": 0,
+      "name": "빠직",
+      "filename": "00_빠직.png",
+      "x": 1233,
+      "y": 1357,
+      "width": 199,
+      "height": 107,
+      "detected_text": "빠직",
+      "confidence": 0.8993906156191289,
+      "display_only": false
+    },
+    {
+      "id": 1,
+      "name": "3년간 취준생 그게 제 직업이었습니다 (시험 멘탈 터질 때 회복법)",
+      "filename": "01_3년간_취준생_그게_제_직업이었습니다_(시험_멘탈_터질_때_회복법).png",
+      "x": 124,
+      "y": 386,
+      "width": 1675,
+      "height": 641,
+      "detected_text": "3년간 취준생",
+      "confidence": 0.9559987876177278,
+      "display_only": false
+    }
+  ]
+}

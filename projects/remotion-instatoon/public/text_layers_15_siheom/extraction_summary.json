@@ -1,0 +1,425 @@
+{
+  "total_panels": 10,
+  "total_dialogues": 29,
+  "panels": [
+    {
+      "panel": "15.시험문제가 어려울 때 대비하는 법_001",
+      "panel_num": 1,
+      "width": 1920,
+      "height": 2400,
+      "is_static": true,
+      "is_skipped": false,
+      "dialogues": [
+        {
+          "text": "하... X발",
+          "font": "KoPubWorldDotumBold",
+          "font_size": 158.0,
+          "x": 1116,
+          "y": 1660,
+          "width": 552,
+          "height": 141,
+          "type": "dialogue",
+          "id": 0
+        }
+      ]
+    },
+    {
+      "panel": "15.시험문제가 어려울 때 대비하는 법_002",
+      "panel_num": 2,
+      "width": 1920,
+      "height": 2400,
+      "is_static": false,
+      "is_skipped": false,
+      "dialogues": [
+        {
+          "text": "공시 3년차, 공시 결과와 상관 없이 이번 시험을 마지막으로 보기로 결심했다",
+          "font": "SeoulNamsanCL",
+          "font_size": 96.0,
+          "x": 156,
+          "y": 149,
+          "width": 1401,
+          "height": 204,
+          "type": "narration",
+          "id": 0
+        },
+        {
+          "text": "이제부터 문제 푸셔도 됩니다",
+          "font": "KoPubWorldDotumBold",
+          "font_size": 83.0,
+          "x": 1313,
+          "y": 486,
+          "width": 382,
+          "height": 273,
+          "type": "dialogue",
+          "id": 1
+        },
+        {
+          "text": "그래서인지 시험을 보는 마음가짐이 다를 수 밖에 없었다",
+          "font": "SeoulNamsanCL",
+          "font_size": 96.0,
+          "x": 673,
+          "y": 2021,
+          "width": 1104,
+          "height": 204,
+          "type": "narration",
+          "id": 2
+        }
+      ]
+    },
+    {
+      "panel": "15.시험문제가 어려울 때 대비하는 법_003",
+      "panel_num": 3,
+      "width": 1920,
+      "height": 2400,
+      "is_static": false,
+      "is_skipped": false,
+      "dialogues": [
+        {
+          "text": "시험지를 펼쳤을 때 처음 시험을 봤을 때처럼 몸이 떨렸다",
+          "font": "SeoulNamsanCL",
+          "font_size": 96.0,
+          "x": 154,
+          "y": 154,
+          "width": 1280,
+          "height": 203,
+          "type": "narration",
+          "id": 0
+        },
+        {
+          "text": "여기서 떨어지면 다음 기회는 없기 때문에",
+          "font": "SeoulNamsanCL",
+          "font_size": 96.0,
+          "x": 911,
+          "y": 1984,
+          "width": 838,
+          "height": 203,
+          "type": "narration",
+          "id": 1
+        }
+      ]
+    },
+    {
+      "panel": "15.시험문제가 어려울 때 대비하는 법_004",
+      "panel_num": 4,
+      "width": 1920,
+      "height": 2400,
+      "is_static": false,
+      "is_skipped": false,
+      "dialogues": [
+        {
+          "text": "그런데 문제가 생겼다",
+          "font": "SeoulNamsanCL",
+          "font_size": 96.0,
+          "x": 178,
+          "y": 165,
+          "width": 747,
+          "height": 89,
+          "type": "narration",
+          "id": 0
+        },
+        {
+          "text": "와...",
+          "font": "KoPubWorldDotumBold",
+          "font_size": 83.0,
+          "x": 1325,
+          "y": 401,
+          "width": 137,
+          "height": 74,
+          "type": "dialogue",
+          "id": 1
+        },
+        {
+          "text": "이걸 풀라고?",
+          "font": "KoPubWorldDotumBold",
+          "font_size": 83.0,
+          "x": 214,
+          "y": 1248,
+          "width": 252,
+          "height": 174,
+          "type": "dialogue",
+          "id": 2
+        },
+        {
+          "text": "시험 문제 난이도가 극악이었다",
+          "font": "SeoulNamsanCL",
+          "font_size": 96.0,
+          "x": 668,
+          "y": 2107,
+          "width": 1074,
+          "height": 89,
+          "type": "narration",
+          "id": 3
+        }
+      ]
+    },
+    {
+      "panel": "15.시험문제가 어려울 때 대비하는 법_005",
+      "panel_num": 5,
+      "width": 1920,
+      "height": 2400,
+      "is_static": false,
+      "is_skipped": false,
+      "dialogues": [
+        {
+          "text": "흔들리던 불안이 잠잠해지자 그 빈자리에 집중이 들어섰다",
+          "font": "SeoulNamsanCL",
+          "font_size": 96.0,
+          "x": 171,
+          "y": 151,
+          "width": 994,
+          "height": 204,
+          "type": "narration",
+          "id": 0
+        },
+        {
+          "text": "내가 어려우면 다른 사람도 어렵다",
+          "font": "KoPubWorldDotumBold",
+          "font_size": 83.0,
+          "x": 1155,
+          "y": 456,
+          "width": 620,
+          "height": 174,
+          "type": "dialogue",
+          "id": 1
+        },
+        {
+          "text": "그러자 온전히 시험 문제를 푸는게 가능해졌다",
+          "font": "SeoulNamsanCL",
+          "font_size": 96.0,
+          "x": 792,
+          "y": 1979,
+          "width": 916,
+          "height": 204,
+          "type": "narration",
+          "id": 2
+        }
+      ]
+    },
+    {
+      "panel": "15.시험문제가 어려울 때 대비하는 법_006",
+      "panel_num": 6,
+      "width": 1920,
+      "height": 2400,
+      "is_static": false,
+      "is_skipped": false,
+      "dialogues": [
+        {
+          "text": "그래서 시험 문제를 풀기 전부터 멘탈이 터져버렸다",
+          "font": "SeoulNamsanCL",
+          "font_size": 96.0,
+          "x": 126,
+          "y": 154,
+          "width": 1092,
+          "height": 203,
+          "type": "narration",
+          "id": 0
+        },
+        {
+          "text": "시험 떨어지면 곧 서른인데 무경력인데 다른 곳 취업은 어떻게 해야 하는거지",
+          "font": "KoPubWorldDotumBold",
+          "font_size": 83.0,
+          "x": 967,
+          "y": 605,
+          "width": 688,
+          "height": 475,
+          "type": "dialogue",
+          "id": 1
+        }
+      ]
+    },
+    {
+      "panel": "15.시험문제가 어려울 때 대비하는 법_007",
+      "panel_num": 7,
+      "width": 1920,
+      "height": 2400,
+      "is_static": false,
+      "is_skipped": false,
+      "dialogues": [
+        {
+          "text": "그때 내 귀에 ‘한 단어’가 들렸다",
+          "font": "SeoulNamsanCL",
+          "font_size": 96.0,
+          "x": 127,
+          "y": 165,
+          "width": 1109,
+          "height": 88,
+          "type": "narration",
+          "id": 0
+        },
+        {
+          "text": "하... X발",
+          "font": "KoPubWorldDotumBold",
+          "font_size": 158.0,
+          "x": 1108,
+          "y": 1049,
+          "width": 552,
+          "height": 141,
+          "type": "dialogue",
+          "id": 1
+        },
+        {
+          "text": "종이 넘기는 소리마저 잘 들리던 교실이라 저 단어가 또렷하게 귀에 박혔다",
+          "font": "SeoulNamsanCL",
+          "font_size": 96.0,
+          "x": 327,
+          "y": 1994,
+          "width": 1427,
+          "height": 204,
+          "type": "narration",
+          "id": 2
+        }
+      ]
+    },
+    {
+      "panel": "15.시험문제가 어려울 때 대비하는 법_008",
+      "panel_num": 8,
+      "width": 1920,
+      "height": 2400,
+      "is_static": false,
+      "is_skipped": false,
+      "dialogues": [
+        {
+          "text": "멘탈이 박살난 수험생이    시험 난이도에 대해 극찬한 것이었다",
+          "font": "SeoulNamsanCL",
+          "font_size": 96.0,
+          "x": 128,
+          "y": 137,
+          "width": 1260,
+          "height": 204,
+          "type": "narration",
+          "id": 0
+        },
+        {
+          "text": "아니 시험 이거 어떻게 풀라는거야",
+          "font": "KoPubWorldDotumBold",
+          "font_size": 83.0,
+          "x": 1036,
+          "y": 608,
+          "width": 375,
+          "height": 274,
+          "type": "dialogue",
+          "id": 1
+        },
+        {
+          "text": "시험장에서 조용히 합니다",
+          "font": "KoPubWorldDotumBold",
+          "font_size": 83.0,
+          "x": 145,
+          "y": 1121,
+          "width": 456,
+          "height": 177,
+          "type": "dialogue",
+          "id": 2
+        },
+        {
+          "text": "중간에 감독관이 와서 수험생을 제지할 정도였음",
+          "font": "SeoulNamsanCL",
+          "font_size": 96.0,
+          "x": 887,
+          "y": 1994,
+          "width": 892,
+          "height": 204,
+          "type": "narration",
+          "id": 3
+        }
+      ]
+    },
+    {
+      "panel": "15.시험문제가 어려울 때 대비하는 법_009",
+      "panel_num": 9,
+      "width": 1920,
+      "height": 2400,
+      "is_static": false,
+      "is_skipped": false,
+      "dialogues": [
+        {
+          "text": "이때 나는 잠깐 눈을 감고 심호흡을 했다 그리고 이렇게 생각했다",
+          "font": "SeoulNamsanCL",
+          "font_size": 96.0,
+          "x": 134,
+          "y": 147,
+          "width": 1406,
+          "height": 206,
+          "type": "narration",
+          "id": 0
+        },
+        {
+          "text": "내가 어려우면 다른 사람도 어렵다",
+          "font": "KoPubWorldDotumBold",
+          "font_size": 83.0,
+          "x": 1137,
+          "y": 496,
+          "width": 620,
+          "height": 174,
+          "type": "dialogue",
+          "id": 1
+        },
+        {
+          "text": "맞출 문제만 맞추면  합격이다",
+          "font": "KoPubWorldDotumBold",
+          "font_size": 83.0,
+          "x": 268,
+          "y": 1292,
+          "width": 380,
+          "height": 275,
+          "type": "dialogue",
+          "id": 2
+        },
+        {
+          "text": "맞힐 문제만 맞히면 합격이다",
+          "font": "KoPubWorldDotumBold",
+          "font_size": 83.0,
+          "x": 246,
+          "y": 1675,
+          "width": 381,
+          "height": 275,
+          "type": "dialogue",
+          "id": 3
+        },
+        {
+          "text": "그러니 마음이 안정 되었다",
+          "font": "SeoulNamsanCL",
+          "font_size": 96.0,
+          "x": 846,
+          "y": 2066,
+          "width": 915,
+          "height": 89,
+          "type": "narration",
+          "id": 4
+        }
+      ]
+    },
+    {
+      "panel": "15.시험문제가 어려울 때 대비하는 법_010",
+      "panel_num": 10,
+      "width": 1920,
+      "height": 2400,
+      "is_static": false,
+      "is_skipped": false,
+      "dialogues": [
+        {
+          "text": "그렇게 내 마지막 필기 시험은 모든 것을 불태우고 마무리 되었다",
+          "font": "SeoulNamsanCL",
+          "font_size": 96.0,
+          "x": 146,
+          "y": 141,
+          "width": 1184,
+          "height": 203,
+          "type": "narration",
+          "id": 0
+        },
+        {
+          "text": "이제 필기 결과를  기다리는 일만 남았다(계속)",
+          "font": "SeoulNamsanCL",
+          "font_size": 96.0,
+          "x": 799,
+          "y": 2008,
+          "width": 949,
+          "height": 204,
+          "type": "narration",
+          "id": 1
+        }
+      ]
+    }
+  ]
+}

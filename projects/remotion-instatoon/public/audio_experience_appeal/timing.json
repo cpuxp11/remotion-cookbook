@@ -1,0 +1,334 @@
+{
+  "panels": [
+    {
+      "panel": "002",
+      "bubbles": [
+        {
+          "id": 0,
+          "text": "공공기관 퇴사 후 사기업 취업 도전 저는 뼈저리는 현실과 마주치게 되었죠",
+          "audio_file": "002_00.mp3",
+          "duration_seconds": 4.0751020408163265,
+          "duration_frames": 122
+        },
+        {
+          "id": 1,
+          "text": "졸업 후 4년 공백 인턴 경험 0회",
+          "audio_file": "002_01.mp3",
+          "duration_seconds": 2.3248979591836734,
+          "duration_frames": 69
+        },
+        {
+          "id": 2,
+          "text": "물경력 같은 무경력이 되어 버렸죠",
+          "audio_file": "002_02.mp3",
+          "duration_seconds": 2.1681632653061222,
+          "duration_frames": 65
+        },
+        {
+          "id": 3,
+          "text": "이때 저는 역제안 방법을 알게 됩니다",
+          "audio_file": "002_03.mp3",
+          "duration_seconds": 2.115918367346939,
+          "duration_frames": 63
+        }
+      ]
+    },
+    {
+      "panel": "003",
+      "bubbles": [
+        {
+          "id": 0,
+          "text": "실리콘밸리의 라마미트 세티는 면접 때 역제안 방법을 제시한다",
+          "audio_file": "003_00.mp3",
+          "duration_seconds": 3.709387755102041,
+          "duration_frames": 111
+        },
+        {
+          "id": 1,
+          "text": "이제부터 면접을 봅시다",
+          "audio_file": "003_01.mp3",
+          "duration_seconds": 1.3322448979591837,
+          "duration_frames": 39
+        },
+        {
+          "id": 2,
+          "text": "그 전에 제가 준비한 걸 보여드려도 될까요?",
+          "audio_file": "003_02.mp3",
+          "duration_seconds": 1.9853061224489796,
+          "duration_frames": 59
+        },
+        {
+          "id": 3,
+          "text": "이때 2가지 관점이 필요합니다",
+          "audio_file": "003_03.mp3",
+          "duration_seconds": 1.8024489795918368,
+          "duration_frames": 54
+        }
+      ]
+    },
+    {
+      "panel": "004",
+      "bubbles": [
+        {
+          "id": 0,
+          "text": "역제안 내용에는 먼저 상대방의 비즈니스 문제가 적혀 있다",
+          "audio_file": "004_00.mp3",
+          "duration_seconds": 3.1608163265306124,
+          "duration_frames": 94
+        },
+        {
+          "id": 1,
+          "text": "제가 미리 회사 홈페이지를 보았는데요?",
+          "audio_file": "004_01.mp3",
+          "duration_seconds": 1.906938775510204,
+          "duration_frames": 57
+        },
+        {
+          "id": 2,
+          "text": "구매 전환율이 다소 낮더라고요?",
+          "audio_file": "004_02.mp3",
+          "duration_seconds": 1.750204081632653,
+          "duration_frames": 52
+        },
+        {
+          "id": 3,
+          "text": "이때 2가지 관점이 필요합니다",
+          "audio_file": "004_03.mp3",
+          "duration_seconds": 1.5673469387755101,
+          "duration_frames": 47
+        }
+      ]
+    },
+    {
+      "panel": "005",
+      "bubbles": [
+        {
+          "id": 0,
+          "text": "그리고 구체적인 해결책과 예상 기간을 제시한다",
+          "audio_file": "005_00.mp3",
+          "duration_seconds": 2.5861224489795918,
+          "duration_frames": 77
+        },
+        {
+          "id": 1,
+          "text": "이를 해결하려면 결제 페이지 디자인 수정이 필요하고요",
+          "audio_file": "005_01.mp3",
+          "duration_seconds": 2.8212244897959184,
+          "duration_frames": 84
+        },
+        {
+          "id": 2,
+          "text": "1개월 정도 시간이 걸릴 것 같네요",
+          "audio_file": "005_02.mp3",
+          "duration_seconds": 1.933061224489796,
+          "duration_frames": 57
+        },
+        {
+          "id": 3,
+          "text": "이러면 1개월정도 걸릴 것 같습니다",
+          "audio_file": "005_03.mp3",
+          "duration_seconds": 2.220408163265306,
+          "duration_frames": 66
+        },
+        {
+          "id": 4,
+          "text": "이때 2가지 관점이 필요합니다",
+          "audio_file": "005_04.mp3",
+          "duration_seconds": 1.906938775510204,
+          "duration_frames": 57
+        }
+      ]
+    },
+    {
+      "panel": "006",
+      "bubbles": [
+        {
+          "id": 0,
+          "text": "역제안을 통해 상대방은 당신이 이 문제를 해결할 적임자라 생각하게 됩니다",
+          "audio_file": "006_00.mp3",
+          "duration_seconds": 4.597551020408163,
+          "duration_frames": 137
+        },
+        {
+          "id": 1,
+          "text": "이를 해결하려면 A/B 테스트랑",
+          "audio_file": "006_01.mp3",
+          "duration_seconds": 2.1681632653061222,
+          "duration_frames": 65
+        },
+        {
+          "id": 2,
+          "text": "결제 페이지 디자인 수정이 필요해 보이는데요?",
+          "audio_file": "006_02.mp3",
+          "duration_seconds": 2.1681632653061222,
+          "duration_frames": 65
+        },
+        {
+          "id": 3,
+          "text": "저는 이를 보고 취준 방법을 찾았습니다",
+          "audio_file": "006_03.mp3",
+          "duration_seconds": 2.27265306122449,
+          "duration_frames": 68
+        }
+      ]
+    },
+    {
+      "panel": "007",
+      "bubbles": [
+        {
+          "id": 0,
+          "text": "그때 취업의 전략을 바꾸었습니다",
+          "audio_file": "007_00.mp3",
+          "duration_seconds": 1.6979591836734693,
+          "duration_frames": 50
+        },
+        {
+          "id": 1,
+          "text": "회사에서 개선할 점을 찾은 다음에",
+          "audio_file": "007_01.mp3",
+          "duration_seconds": 1.8546938775510204,
+          "duration_frames": 55
+        },
+        {
+          "id": 2,
+          "text": "해결 방안을 제시하면 되겠구나",
+          "audio_file": "007_02.mp3",
+          "duration_seconds": 1.6979591836734693,
+          "duration_frames": 50
+        },
+        {
+          "id": 3,
+          "text": "이때 2가지 관점이 필요합니다",
+          "audio_file": "007_03.mp3",
+          "duration_seconds": 1.8546938775510204,
+          "duration_frames": 55
+        }
+      ]
+    },
+    {
+      "panel": "008",
+      "bubbles": [
+        {
+          "id": 0,
+          "text": "그래서 먼저 제가 지원할 회사 서비스의 개선점을 파악했습니다",
+          "audio_file": "008_00.mp3",
+          "duration_seconds": 3.186938775510204,
+          "duration_frames": 95
+        },
+        {
+          "id": 1,
+          "text": "팟캐스트는 너무 길어서 보기 어려워",
+          "audio_file": "008_01.mp3",
+          "duration_seconds": 1.8024489795918368,
+          "duration_frames": 54
+        },
+        {
+          "id": 2,
+          "text": "요즘은 숏츠나 다들 요약 된 내용을 원하거든",
+          "audio_file": "008_02.mp3",
+          "duration_seconds": 2.5338775510204083,
+          "duration_frames": 76
+        },
+        {
+          "id": 3,
+          "text": "아래 나레이션",
+          "audio_file": "008_03.mp3",
+          "duration_seconds": 1.0710204081632653,
+          "duration_frames": 32
+        }
+      ]
+    },
+    {
+      "panel": "009",
+      "bubbles": [
+        {
+          "id": 0,
+          "text": "그리고 개선할 점을 제시했었죠",
+          "audio_file": "009_00.mp3",
+          "duration_seconds": 1.619591836734694,
+          "duration_frames": 48
+        },
+        {
+          "id": 1,
+          "text": "그러면 카드뉴스나 텍스트로 요약하면 어떨까?",
+          "audio_file": "009_01.mp3",
+          "duration_seconds": 2.507755102040816,
+          "duration_frames": 75
+        },
+        {
+          "id": 2,
+          "text": "그런데 여기서 중요한 점이 하나 있습니다",
+          "audio_file": "009_02.mp3",
+          "duration_seconds": 2.089795918367347,
+          "duration_frames": 62
+        }
+      ]
+    },
+    {
+      "panel": "010",
+      "bubbles": [
+        {
+          "id": 0,
+          "text": "내가 이 문제를 가장 잘 해결할 사람임을 증명해야 하기 때문입니다",
+          "audio_file": "010_00.mp3",
+          "duration_seconds": 3.474285714285714,
+          "duration_frames": 104
+        },
+        {
+          "id": 1,
+          "text": "그래서 문제를 해결한 내 경험을 제시해야 하는데요",
+          "audio_file": "010_01.mp3",
+          "duration_seconds": 3.422040816326531,
+          "duration_frames": 102
+        },
+        {
+          "id": 2,
+          "text": "그런데 경험이 없다고요?",
+          "audio_file": "010_02.mp3",
+          "duration_seconds": 1.5151020408163265,
+          "duration_frames": 45
+        },
+        {
+          "id": 3,
+          "text": "아래 나레이션",
+          "audio_file": "010_03.mp3",
+          "duration_seconds": 1.0187755102040816,
+          "duration_frames": 30
+        }
+      ]
+    },
+    {
+      "panel": "011",
+      "bubbles": [
+        {
+          "id": 0,
+          "text": "위에 나레이션1",
+          "audio_file": "011_00.mp3",
+          "duration_seconds": 1.2016326530612245,
+          "duration_frames": 36
+        },
+        {
+          "id": 1,
+          "text": "다음 시간에는 내 경험을 스펙으로 만드는 시간을 가져볼게요",
+          "audio_file": "011_01.mp3",
+          "duration_seconds": 3.2914285714285714,
+          "duration_frames": 98
+        },
+        {
+          "id": 2,
+          "text": "대사2",
+          "audio_file": "011_02.mp3",
+          "duration_seconds": 0.8359183673469388,
+          "duration_frames": 25
+        },
+        {
+          "id": 3,
+          "text": "재밌게 보았다면 구독 좋아요 눌러주시면 감사하겠습니다:)",
+          "audio_file": "011_03.mp3",
+          "duration_seconds": 3.1608163265306124,
+          "duration_frames": 94
+        }
+      ]
+    }
+  ]
+}

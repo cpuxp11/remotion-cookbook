@@ -1,0 +1,205 @@
+{
+  "total_panels": 3,
+  "panels": [
+    {
+      "panel": "14.3년간 취준생_29살 공시 실패 인생 망했나요_001",
+      "width": 1920,
+      "height": 2400,
+      "detected_regions": 3,
+      "extracted_layers": [
+        {
+          "id": 0,
+          "filename": "00_bubble.png",
+          "x": 165,
+          "y": 315,
+          "width": 1680,
+          "height": 901,
+          "confidence": 0.58,
+          "class": "text_free",
+          "display_only": false
+        },
+        {
+          "id": 1,
+          "filename": "01_bubble.png",
+          "x": 26,
+          "y": 320,
+          "width": 1852,
+          "height": 1332,
+          "confidence": 0.309,
+          "class": "text_free",
+          "display_only": false
+        },
+        {
+          "id": 2,
+          "filename": "02_bubble.png",
+          "x": 164,
+          "y": 1489,
+          "width": 459,
+          "height": 289,
+          "confidence": 0.918,
+          "class": "text_bubble",
+          "display_only": false
+        }
+      ]
+    },
+    {
+      "panel": "14.3년간 취준생_29살 공시 실패 인생 망했나요_002",
+      "width": 1920,
+      "height": 2400,
+      "detected_regions": 7,
+      "extracted_layers": [
+        {
+          "id": 0,
+          "filename": "00_bubble.png",
+          "x": 159,
+          "y": 99,
+          "width": 1360,
+          "height": 279,
+          "confidence": 0.792,
+          "class": "text_bubble",
+          "display_only": false
+        },
+        {
+          "id": 1,
+          "filename": "01_bubble.png",
+          "x": 257,
+          "y": 674,
+          "width": 557,
+          "height": 215,
+          "confidence": 0.736,
+          "class": "text_bubble",
+          "display_only": false
+        },
+        {
+          "id": 2,
+          "filename": "02_bubble.png",
+          "x": 1119,
+          "y": 681,
+          "width": 623,
+          "height": 214,
+          "confidence": 0.871,
+          "class": "text_bubble",
+          "display_only": false
+        },
+        {
+          "id": 3,
+          "filename": "03_bubble.png",
+          "x": 1032,
+          "y": 993,
+          "width": 808,
+          "height": 833,
+          "confidence": 0.921,
+          "class": "text_bubble",
+          "display_only": false
+        },
+        {
+          "id": 4,
+          "filename": "04_bubble.png",
+          "x": 121,
+          "y": 1020,
+          "width": 791,
+          "height": 838,
+          "confidence": 0.915,
+          "class": "text_bubble",
+          "display_only": false
+        },
+        {
+          "id": 5,
+          "filename": "05_bubble.png",
+          "x": 565,
+          "y": 2042,
+          "width": 1255,
+          "height": 194,
+          "confidence": 0.795,
+          "class": "text_bubble",
+          "display_only": false
+        },
+        {
+          "id": 6,
+          "filename": "06_bubble.png",
+          "x": 1372,
+          "y": 2250,
+          "width": 463,
+          "height": 102,
+          "confidence": 0.482,
+          "class": "text_free",
+          "display_only": false
+        }
+      ]
+    },
+    {
+      "panel": "14.3년간 취준생_29살 공시 실패 인생 망했나요_003",
+      "width": 1920,
+      "height": 2400,
+      "detected_regions": 6,
+      "extracted_layers": [
+        {
+          "id": 0,
+          "filename": "00_bubble.png",
+          "x": 79,
+          "y": 103,
+          "width": 937,
+          "height": 267,
+          "confidence": 0.822,
+          "class": "text_bubble",
+          "display_only": false
+        },
+        {
+          "id": 1,
+          "filename": "01_bubble.png",
+          "x": 1139,
+          "y": 361,
+          "width": 651,
+          "height": 362,
+          "confidence": 0.919,
+          "class": "text_bubble",
+          "display_only": false
+        },
+        {
+          "id": 2,
+          "filename": "02_bubble.png",
+          "x": 133,
+          "y": 716,
+          "width": 627,
+          "height": 376,
+          "confidence": 0.923,
+          "class": "text_bubble",
+          "display_only": false
+        },
+        {
+          "id": 3,
+          "filename": "03_bubble.png",
+          "x": 507,
+          "y": 1961,
+          "width": 1314,
+          "height": 257,
+          "confidence": 0.253,
+          "class": "text_free",
+          "display_only": false
+        },
+        {
+          "id": 4,
+          "filename": "04_bubble.png",
+          "x": 473,
+          "y": 1963,
+          "width": 1345,
+          "height": 253,
+          "confidence": 0.547,
+          "class": "text_bubble",
+          "display_only": false
+        },
+        {
+          "id": 5,
+          "filename": "05_bubble.png",
+          "x": 1362,
+          "y": 2244,
+          "width": 475,
+          "height": 109,
+          "confidence": 0.657,
+          "class": "text_free",
+          "display_only": false
+        }
+      ]
+    }
+  ]
+}

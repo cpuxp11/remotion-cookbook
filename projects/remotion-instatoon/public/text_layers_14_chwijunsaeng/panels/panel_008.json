@@ -1,0 +1,54 @@
+{
+  "panel": "14.3년간 취준생_29살 공시 실패 인생 망했나요_008",
+  "panel_num": 8,
+  "width": 1920,
+  "height": 2400,
+  "is_static": false,
+  "is_skipped": false,
+  "dialogues": [
+    {
+      "text": "반대로 공시를 포기하거나, 중간에 퇴사를 해서 새로운 길을 개척하는 경우도 있다",
+      "font": "SeoulNamsanCL",
+      "font_size": 96.0,
+      "x": 127,
+      "y": 152,
+      "width": 1613,
+      "height": 204,
+      "type": "narration",
+      "id": 0
+    },
+    {
+      "text": "저도 공공기관 합격 1년 뒤 퇴사하고",
+      "font": "KoPubWorldDotumBold",
+      "font_size": 83.0,
+      "x": 1236,
+      "y": 548,
+      "width": 456,
+      "height": 273,
+      "type": "dialogue",
+      "id": 1
+    },
+    {
+      "text": "전 직장과 무관한 사기업에  다니고 있습니다",
+      "font": "KoPubWorldDotumBold",
+      "font_size": 83.0,
+      "x": 233,
+      "y": 1456,
+      "width": 553,
+      "height": 275,
+      "type": "dialogue",
+      "id": 2
+    },
+    {
+      "text": "그래서 저는 취준이 무려 5년인 신입인셈이죠:) (취준 3년, 재직 1년, 재취준 1년)",
+      "font": "SeoulNamsanCL",
+      "font_size": 96.0,
+      "x": 165,
+      "y": 2002,
+      "width": 1603,
+      "height": 204,
+      "type": "narration",
+      "id": 3
+    }
+  ]
+}

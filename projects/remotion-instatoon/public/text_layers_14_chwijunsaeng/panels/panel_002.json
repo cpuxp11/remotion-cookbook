@@ -1,0 +1,87 @@
+{
+  "panel": "14.3년간 취준생_29살 공시 실패 인생 망했나요_002",
+  "panel_num": 2,
+  "width": 1920,
+  "height": 2400,
+  "is_static": false,
+  "is_skipped": false,
+  "dialogues": [
+    {
+      "text": "공시 2년차 최종 면접 탈락 후 나는 2가지 선택 중 하나를 해야 했다",
+      "font": "SeoulNamsanCL",
+      "font_size": 96.0,
+      "x": 149,
+      "y": 146,
+      "width": 1295,
+      "height": 204,
+      "type": "narration",
+      "id": 0
+    },
+    {
+      "text": "시험을 포기할 것인지, 혹은 계속 볼 것인지...",
+      "font": "SeoulNamsanCL",
+      "font_size": 96.0,
+      "x": 119,
+      "y": 149,
+      "width": 1537,
+      "height": 90,
+      "type": "narration",
+      "id": 1
+    },
+    {
+      "text": "공시 재도전",
+      "font": "Cafe24Ssurround",
+      "font_size": 96.0,
+      "x": 287,
+      "y": 748,
+      "width": 476,
+      "height": 83,
+      "type": "emphasis",
+      "id": 2
+    },
+    {
+      "text": "공시 포기",
+      "font": "Cafe24Ssurround",
+      "font_size": 96.0,
+      "x": 1226,
+      "y": 752,
+      "width": 381,
+      "height": 83,
+      "type": "emphasis",
+      "id": 3
+    },
+    {
+      "text": "어쨌든 여기서 선택을 해야 했었는데",
+      "font": "KoPubWorldDotumBold",
+      "font_size": 83.0,
+      "x": 1212,
+      "y": 1014,
+      "width": 453,
+      "height": 274,
+      "type": "dialogue",
+      "id": 4
+    },
+    {
+      "text": "남 잘 되는 모습을 봐야 하다니",
+      "font": "KoPubWorldDotumBold",
+      "font_size": 83.0,
+      "x": 238,
+      "y": 1619,
+      "width": 617,
+      "height": 174,
+      "type": "dialogue",
+      "id": 5
+    },
+    {
+      "text": "그리고 당시 내가 내린 선택은...",
+      "font": "SeoulNamsanCL",
+      "font_size": 96.0,
+      "x": 662,
+      "y": 2098,
+      "width": 1090,
+      "height": 89,
+      "type": "narration",
+      "id": 6
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "panel": "14.3년간 취준생_29살 공시 실패 인생 망했나요_011",
+  "width": 1920,
+  "height": 2400,
+  "detected_regions": 5,
+  "extracted_layers": [
+    {
+      "id": 0,
+      "name": "말풍선",
+      "filename": "00_말풍선.png",
+      "x": 75,
+      "y": 682,
+      "width": 774,
+      "height": 444,
+      "detected_text": "점심 먹고 싶으면",
+      "confidence": 0.5308474716636195,
+      "display_only": false
+    },
+    {
+      "id": 1,
+      "name": "점심 먹고 싶으면 12시까지 오고",
+      "filename": "01_점심_먹고_싶으면_12시까지_오고.png",
+      "x": 75,
+      "y": 682,
+      "width": 774,
+      "height": 444,
+      "detected_text": "점심 먹고 싶으면",
+      "confidence": 0.5308474716636195,
+      "display_only": false
+    },
+    {
+      "id": 2,
+      "name": "말풍선",
+      "filename": "02_말풍선.png",
+      "x": 1127,
+      "y": 417,
+      "width": 705,
+      "height": 460,
+      "detected_text": "전문가가 특강한다",
+      "confidence": 0.6761109799119901,
+      "display_only": false
+    },
+    {
+      "id": 3,
+      "name": "UI/UX  전문가가 특강한다",
+      "filename": "03_UI_UX_전문가가_특강한다.png",
+      "x": 1127,
+      "y": 417,
+      "width": 705,
+      "height": 460,
+      "detected_text": "전문가가 특강한다",
+      "confidence": 0.6761109799119901,
+      "display_only": false
+    },
+    {
+      "id": 4,
+      "name": "말풍선",
+      "filename": "04_말풍선.png",
+      "x": 385,
+      "y": 1948,
+      "width": 1448,
+      "height": 291,
+      "detected_text": "이번주 토요일 모집",
+      "confidence": 0.9985617185953374,
+      "display_only": false
+    },
+    {
+      "id": 5,
+      "name": "이번주 토요일 모집 6월 7일(토) 14시까지 강남으로 집합",
+      "filename": "05_이번주_토요일_모집_6월_7일(토)_14시까지_강남으로_집합.png",
+      "x": 385,
+      "y": 1948,
+      "width": 1448,
+      "height": 291,
+      "detected_text": "이번주 토요일 모집",
+      "confidence": 0.9985617185953374,
+      "display_only": false
+    }
+  ]
+}

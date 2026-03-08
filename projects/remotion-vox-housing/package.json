@@ -1,0 +1,40 @@
+{
+  "name": "remotion-vox-housing",
+  "version": "1.0.0",
+  "description": "Vox-style documentary: Why can't Korean youth buy homes?",
+  "scripts": {
+    "start": "remotion studio",
+    "build": "remotion render VoxHousing out/vox-housing.mp4",
+    "still": "remotion still VoxHousing out/still.png",
+    "render:remotino-vox-housing": "remotion render RemotinoVoxHousing out/remotino-vox-housing.mp4",
+    "render:remotino-vox-housing-final": "remotion render RemotinoVoxHousing out/remotino-vox-housing-final.mp4 --crf=12 --x264-preset=veryslow --pixel-format=yuv420p --muted",
+    "render:remotino-vox-housing-hq": "remotion render RemotinoVoxHousing out/remotino-vox-housing-hq.mp4 --crf=14 --x264-preset=veryslow --muted",
+    "render:remotino-vox-housing-master": "remotion render RemotinoVoxHousing out/remotino-vox-housing-master.mov --codec=prores --prores-profile=hq --muted"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.250",
+    "@remotion/layout-utils": "^4.0.427",
+    "@remotion/motion-blur": "^4.0.427",
+    "@remotion/noise": "^4.0.427",
+    "@remotion/paths": "^4.0.427",
+    "@remotion/shapes": "^4.0.427",
+    "@remotion/transitions": "^4.0.427",
+    "d3-geo": "^3.1.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "katex": "^0.16.11",
+    "react-katex": "^3.0.1",
+    "remotion": "^4.0.250",
+    "roughjs": "^4.6.6",
+    "topojson-client": "^3.1.0"
+  },
+  "devDependencies": {
+    "@types/katex": "^0.16.7",
+    "@types/d3-geo": "^3.1.0",
+    "@types/react": "^18.3.1",
+    "@types/react-dom": "^18.3.1",
+    "@types/topojson-client": "^3.1.5",
+    "@types/topojson-specification": "^1.0.5",
+    "typescript": "^5.5.3"
+  }
+}

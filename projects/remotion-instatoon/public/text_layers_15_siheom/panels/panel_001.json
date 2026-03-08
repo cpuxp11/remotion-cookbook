@@ -1,0 +1,21 @@
+{
+  "panel": "15.시험문제가 어려울 때 대비하는 법_001",
+  "panel_num": 1,
+  "width": 1920,
+  "height": 2400,
+  "is_static": true,
+  "is_skipped": false,
+  "dialogues": [
+    {
+      "text": "하... X발",
+      "font": "KoPubWorldDotumBold",
+      "font_size": 158.0,
+      "x": 1116,
+      "y": 1660,
+      "width": 552,
+      "height": 141,
+      "type": "dialogue",
+      "id": 0
+    }
+  ]
+}

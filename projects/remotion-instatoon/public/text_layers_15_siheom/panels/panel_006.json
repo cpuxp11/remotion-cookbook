@@ -1,0 +1,32 @@
+{
+  "panel": "15.시험문제가 어려울 때 대비하는 법_006",
+  "panel_num": 6,
+  "width": 1920,
+  "height": 2400,
+  "is_static": false,
+  "is_skipped": false,
+  "dialogues": [
+    {
+      "text": "그래서 시험 문제를 풀기 전부터 멘탈이 터져버렸다",
+      "font": "SeoulNamsanCL",
+      "font_size": 96.0,
+      "x": 126,
+      "y": 154,
+      "width": 1092,
+      "height": 203,
+      "type": "narration",
+      "id": 0
+    },
+    {
+      "text": "시험 떨어지면 곧 서른인데 무경력인데 다른 곳 취업은 어떻게 해야 하는거지",
+      "font": "KoPubWorldDotumBold",
+      "font_size": 83.0,
+      "x": 967,
+      "y": 605,
+      "width": 688,
+      "height": 475,
+      "type": "dialogue",
+      "id": 1
+    }
+  ]
+}

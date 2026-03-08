@@ -1,0 +1,25 @@
+{
+  "panel": "page0002",
+  "width": 1920,
+  "height": 2400,
+  "bubbles": [
+    {
+      "id": 9,
+      "name": "@noon.oji",
+      "filename": "09_@noon.oji.png",
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0
+    },
+    {
+      "id": 29,
+      "name": "공시에 지친 나는  사기업 면접을 본 적이 있었다",
+      "filename": "29_공시에_지친_나는_사기업_면접을_본_적이_있었다.png",
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0
+    }
+  ]
+}

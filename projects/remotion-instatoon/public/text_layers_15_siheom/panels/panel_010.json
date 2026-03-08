@@ -1,0 +1,32 @@
+{
+  "panel": "15.시험문제가 어려울 때 대비하는 법_010",
+  "panel_num": 10,
+  "width": 1920,
+  "height": 2400,
+  "is_static": false,
+  "is_skipped": false,
+  "dialogues": [
+    {
+      "text": "그렇게 내 마지막 필기 시험은 모든 것을 불태우고 마무리 되었다",
+      "font": "SeoulNamsanCL",
+      "font_size": 96.0,
+      "x": 146,
+      "y": 141,
+      "width": 1184,
+      "height": 203,
+      "type": "narration",
+      "id": 0
+    },
+    {
+      "text": "이제 필기 결과를  기다리는 일만 남았다(계속)",
+      "font": "SeoulNamsanCL",
+      "font_size": 96.0,
+      "x": 799,
+      "y": 2008,
+      "width": 949,
+      "height": 204,
+      "type": "narration",
+      "id": 1
+    }
+  ]
+}

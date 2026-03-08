@@ -1,0 +1,577 @@
+{
+  "total_panels": 11,
+  "total_dialogues": 42,
+  "panels": [
+    {
+      "panel": "14.3년간 취준생_29살 공시 실패 인생 망했나요_001",
+      "panel_num": 1,
+      "width": 1920,
+      "height": 2400,
+      "is_static": true,
+      "is_skipped": false,
+      "dialogues": [
+        {
+          "text": "그런데 적정 레벨에 퀘스트를 깨지 못한다? 바로 망캐 취급 당하는 줄 알았다",
+          "font": "SeoulNamsanCL",
+          "font_size": 96.0,
+          "x": 123,
+          "y": 149,
+          "width": 1492,
+          "height": 204,
+          "type": "narration",
+          "id": 0
+        },
+        {
+          "text": "그 나이 먹고 아직도 취직을 못해?",
+          "font": "KoPubWorldDotumBold",
+          "font_size": 83.0,
+          "x": 1105,
+          "y": 566,
+          "width": 660,
+          "height": 175,
+          "type": "dialogue",
+          "id": 1
+        },
+        {
+          "text": "저거 망했네",
+          "font": "KoPubWorldDotumBold",
+          "font_size": 83.0,
+          "x": 285,
+          "y": 1543,
+          "width": 205,
+          "height": 176,
+          "type": "dialogue",
+          "id": 2
+        }
+      ]
+    },
+    {
+      "panel": "14.3년간 취준생_29살 공시 실패 인생 망했나요_002",
+      "panel_num": 2,
+      "width": 1920,
+      "height": 2400,
+      "is_static": false,
+      "is_skipped": false,
+      "dialogues": [
+        {
+          "text": "공시 2년차 최종 면접 탈락 후 나는 2가지 선택 중 하나를 해야 했다",
+          "font": "SeoulNamsanCL",
+          "font_size": 96.0,
+          "x": 149,
+          "y": 146,
+          "width": 1295,
+          "height": 204,
+          "type": "narration",
+          "id": 0
+        },
+        {
+          "text": "시험을 포기할 것인지, 혹은 계속 볼 것인지...",
+          "font": "SeoulNamsanCL",
+          "font_size": 96.0,
+          "x": 119,
+          "y": 149,
+          "width": 1537,
+          "height": 90,
+          "type": "narration",
+          "id": 1
+        },
+        {
+          "text": "공시 재도전",
+          "font": "Cafe24Ssurround",
+          "font_size": 96.0,
+          "x": 287,
+          "y": 748,
+          "width": 476,
+          "height": 83,
+          "type": "emphasis",
+          "id": 2
+        },
+        {
+          "text": "공시 포기",
+          "font": "Cafe24Ssurround",
+          "font_size": 96.0,
+          "x": 1226,
+          "y": 752,
+          "width": 381,
+          "height": 83,
+          "type": "emphasis",
+          "id": 3
+        },
+        {
+          "text": "어쨌든 여기서 선택을 해야 했었는데",
+          "font": "KoPubWorldDotumBold",
+          "font_size": 83.0,
+          "x": 1212,
+          "y": 1014,
+          "width": 453,
+          "height": 274,
+          "type": "dialogue",
+          "id": 4
+        },
+        {
+          "text": "남 잘 되는 모습을 봐야 하다니",
+          "font": "KoPubWorldDotumBold",
+          "font_size": 83.0,
+          "x": 238,
+          "y": 1619,
+          "width": 617,
+          "height": 174,
+          "type": "dialogue",
+          "id": 5
+        },
+        {
+          "text": "그리고 당시 내가 내린 선택은...",
+          "font": "SeoulNamsanCL",
+          "font_size": 96.0,
+          "x": 662,
+          "y": 2098,
+          "width": 1090,
+          "height": 89,
+          "type": "narration",
+          "id": 6
+        }
+      ]
+    },
+    {
+      "panel": "14.3년간 취준생_29살 공시 실패 인생 망했나요_003",
+      "panel_num": 3,
+      "width": 1920,
+      "height": 2400,
+      "is_static": false,
+      "is_skipped": false,
+      "dialogues": [
+        {
+          "text": "마지막으로 딱 한 번 시험을 보기로 결정했다",
+          "font": "SeoulNamsanCL",
+          "font_size": 96.0,
+          "x": 135,
+          "y": 144,
+          "width": 812,
+          "height": 204,
+          "type": "narration",
+          "id": 0
+        },
+        {
+          "text": "시험 안 보면 억울해 미치겠다",
+          "font": "KoPubWorldDotumBold",
+          "font_size": 83.0,
+          "x": 1217,
+          "y": 443,
+          "width": 526,
+          "height": 176,
+          "type": "dialogue",
+          "id": 1
+        },
+        {
+          "text": "조금만 하면 합격할 것 같다",
+          "font": "KoPubWorldDotumBold",
+          "font_size": 83.0,
+          "x": 221,
+          "y": 811,
+          "width": 478,
+          "height": 175,
+          "type": "dialogue",
+          "id": 2
+        },
+        {
+          "text": "물론 이 선택을  어리석다 욕하는 이들도 있을 것이다",
+          "font": "SeoulNamsanCL",
+          "font_size": 96.0,
+          "x": 535,
+          "y": 1988,
+          "width": 1249,
+          "height": 204,
+          "type": "narration",
+          "id": 3
+        }
+      ]
+    },
+    {
+      "panel": "14.3년간 취준생_29살 공시 실패 인생 망했나요_004",
+      "panel_num": 4,
+      "width": 1920,
+      "height": 2400,
+      "is_static": false,
+      "is_skipped": false,
+      "dialogues": [
+        {
+          "text": "내게 사회는 RPG 게임 같았다 특정 레벨(나이)에 퀘스트를 깨야 했기에",
+          "font": "SeoulNamsanCL",
+          "font_size": 96.0,
+          "x": 157,
+          "y": 138,
+          "width": 1412,
+          "height": 204,
+          "type": "narration",
+          "id": 0
+        },
+        {
+          "text": "나이 20 대학 입학",
+          "font": "KoPubWorldDotumBold",
+          "font_size": 83.0,
+          "x": 526,
+          "y": 505,
+          "width": 307,
+          "height": 175,
+          "type": "dialogue",
+          "id": 1
+        },
+        {
+          "text": "이 나이 때는 이거 해야지",
+          "font": "KoPubWorldDotumBold",
+          "font_size": 83.0,
+          "x": 246,
+          "y": 1610,
+          "width": 403,
+          "height": 174,
+          "type": "dialogue",
+          "id": 2
+        },
+        {
+          "text": "특정 레벨(나이)에 퀘스트를 깨야 한다",
+          "font": "SeoulNamsanCL",
+          "font_size": 96.0,
+          "x": 435,
+          "y": 2096,
+          "width": 1342,
+          "height": 89,
+          "type": "narration",
+          "id": 3
+        }
+      ]
+    },
+    {
+      "panel": "14.3년간 취준생_29살 공시 실패 인생 망했나요_005",
+      "panel_num": 5,
+      "width": 1920,
+      "height": 2400,
+      "is_static": false,
+      "is_skipped": false,
+      "dialogues": [
+        {
+          "text": "그런데 적정 레벨에 퀘스트를 깨지 못한다? 바로 망캐 취급 당하는 줄 알았다",
+          "font": "SeoulNamsanCL",
+          "font_size": 96.0,
+          "x": 123,
+          "y": 149,
+          "width": 1492,
+          "height": 204,
+          "type": "narration",
+          "id": 0
+        },
+        {
+          "text": "그 나이 먹고 아직도 취직을 못해?",
+          "font": "KoPubWorldDotumBold",
+          "font_size": 83.0,
+          "x": 1105,
+          "y": 566,
+          "width": 660,
+          "height": 175,
+          "type": "dialogue",
+          "id": 1
+        },
+        {
+          "text": "저거 망했네",
+          "font": "KoPubWorldDotumBold",
+          "font_size": 83.0,
+          "x": 299,
+          "y": 1287,
+          "width": 205,
+          "height": 176,
+          "type": "dialogue",
+          "id": 2
+        }
+      ]
+    },
+    {
+      "panel": "14.3년간 취준생_29살 공시 실패 인생 망했나요_006",
+      "panel_num": 6,
+      "width": 1920,
+      "height": 2400,
+      "is_static": false,
+      "is_skipped": false,
+      "dialogues": [
+        {
+          "text": "그러면 아홉수까지 공시만 보고 취준도 못한 저는 망캐인걸까요?",
+          "font": "SeoulNamsanCL",
+          "font_size": 96.0,
+          "x": 159,
+          "y": 150,
+          "width": 1117,
+          "height": 205,
+          "type": "narration",
+          "id": 0
+        },
+        {
+          "text": "저는 아니라고 생각합니다",
+          "font": "KoPubWorldDotumBold",
+          "font_size": 83.0,
+          "x": 1211,
+          "y": 579,
+          "width": 454,
+          "height": 176,
+          "type": "dialogue",
+          "id": 1
+        },
+        {
+          "text": "삶에는  각자만의 목표와 속도가 있기 때문이죠",
+          "font": "KoPubWorldDotumBold",
+          "font_size": 83.0,
+          "x": 198,
+          "y": 1754,
+          "width": 695,
+          "height": 274,
+          "type": "dialogue",
+          "id": 2
+        }
+      ]
+    },
+    {
+      "panel": "14.3년간 취준생_29살 공시 실패 인생 망했나요_007",
+      "panel_num": 7,
+      "width": 1920,
+      "height": 2400,
+      "is_static": false,
+      "is_skipped": false,
+      "dialogues": [
+        {
+          "text": "먼저 공공기관, 공무원 합격자 중  나이 많은 분들 찾기는 어렵지 않다",
+          "font": "SeoulNamsanCL",
+          "font_size": 96.0,
+          "x": 141,
+          "y": 142,
+          "width": 1204,
+          "height": 205,
+          "type": "narration",
+          "id": 0
+        },
+        {
+          "text": "사기업에서 공공기관으로 온 경우도 존재",
+          "font": "KoPubWorldDotumBold",
+          "font_size": 83.0,
+          "x": 259,
+          "y": 1259,
+          "width": 476,
+          "height": 275,
+          "type": "dialogue",
+          "id": 1
+        },
+        {
+          "text": "5년 이상 장수생",
+          "font": "Cafe24Ssurround",
+          "font_size": 96.0,
+          "x": 347,
+          "y": 1585,
+          "width": 367,
+          "height": 200,
+          "type": "emphasis",
+          "id": 2
+        },
+        {
+          "text": "사기업에서 공공기관 이직",
+          "font": "Cafe24Ssurround",
+          "font_size": 96.0,
+          "x": 1113,
+          "y": 1598,
+          "width": 563,
+          "height": 200,
+          "type": "emphasis",
+          "id": 3
+        },
+        {
+          "text": "장수생, 이직 등 여러 사유로 다양한 나이대 합격자들 존재함",
+          "font": "SeoulNamsanCL",
+          "font_size": 96.0,
+          "x": 661,
+          "y": 1990,
+          "width": 1080,
+          "height": 204,
+          "type": "narration",
+          "id": 4
+        }
+      ]
+    },
+    {
+      "panel": "14.3년간 취준생_29살 공시 실패 인생 망했나요_008",
+      "panel_num": 8,
+      "width": 1920,
+      "height": 2400,
+      "is_static": false,
+      "is_skipped": false,
+      "dialogues": [
+        {
+          "text": "반대로 공시를 포기하거나, 중간에 퇴사를 해서 새로운 길을 개척하는 경우도 있다",
+          "font": "SeoulNamsanCL",
+          "font_size": 96.0,
+          "x": 127,
+          "y": 152,
+          "width": 1613,
+          "height": 204,
+          "type": "narration",
+          "id": 0
+        },
+        {
+          "text": "저도 공공기관 합격 1년 뒤 퇴사하고",
+          "font": "KoPubWorldDotumBold",
+          "font_size": 83.0,
+          "x": 1236,
+          "y": 548,
+          "width": 456,
+          "height": 273,
+          "type": "dialogue",
+          "id": 1
+        },
+        {
+          "text": "전 직장과 무관한 사기업에  다니고 있습니다",
+          "font": "KoPubWorldDotumBold",
+          "font_size": 83.0,
+          "x": 233,
+          "y": 1456,
+          "width": 553,
+          "height": 275,
+          "type": "dialogue",
+          "id": 2
+        },
+        {
+          "text": "그래서 저는 취준이 무려 5년인 신입인셈이죠:) (취준 3년, 재직 1년, 재취준 1년)",
+          "font": "SeoulNamsanCL",
+          "font_size": 96.0,
+          "x": 165,
+          "y": 2002,
+          "width": 1603,
+          "height": 204,
+          "type": "narration",
+          "id": 3
+        }
+      ]
+    },
+    {
+      "panel": "14.3년간 취준생_29살 공시 실패 인생 망했나요_009",
+      "panel_num": 9,
+      "width": 1920,
+      "height": 2400,
+      "is_static": false,
+      "is_skipped": false,
+      "dialogues": [
+        {
+          "text": "그러니 취준, 공시 실패로 남과 비교하고  자책하면서 나를 깎아내리지 않았으면 한다",
+          "font": "SeoulNamsanCL",
+          "font_size": 96.0,
+          "x": 122,
+          "y": 151,
+          "width": 1493,
+          "height": 205,
+          "type": "narration",
+          "id": 0
+        },
+        {
+          "text": "충분히 고생한거 알고 있으니까",
+          "font": "KoPubWorldDotumBold",
+          "font_size": 83.0,
+          "x": 1192,
+          "y": 542,
+          "width": 455,
+          "height": 275,
+          "type": "dialogue",
+          "id": 1
+        },
+        {
+          "text": "잘 해내고 있으니 힘 내라고!",
+          "font": "KoPubWorldDotumBold",
+          "font_size": 83.0,
+          "x": 1245,
+          "y": 648,
+          "width": 328,
+          "height": 273,
+          "type": "dialogue",
+          "id": 2
+        },
+        {
+          "text": "충분히 고생한 걸 알고 있으니 말이다",
+          "font": "SeoulNamsanCL",
+          "font_size": 96.0,
+          "x": 470,
+          "y": 2106,
+          "width": 1286,
+          "height": 90,
+          "type": "narration",
+          "id": 3
+        }
+      ]
+    },
+    {
+      "panel": "14.3년간 취준생_29살 공시 실패 인생 망했나요_010",
+      "panel_num": 10,
+      "width": 1920,
+      "height": 2400,
+      "is_static": false,
+      "is_skipped": false,
+      "dialogues": [
+        {
+          "text": "대기만성이라는 말이 있으며 삶의 방향이 다른 사람이 많다",
+          "font": "SeoulNamsanCL",
+          "font_size": 96.0,
+          "x": 234,
+          "y": 148,
+          "width": 1033,
+          "height": 205,
+          "type": "narration",
+          "id": 0
+        },
+        {
+          "text": "공시를 그만 두고 다른 길을 가시거나",
+          "font": "KoPubWorldDotumBold",
+          "font_size": 83.0,
+          "x": 1140,
+          "y": 506,
+          "width": 620,
+          "height": 174,
+          "type": "dialogue",
+          "id": 1
+        },
+        {
+          "text": "장수 끝에  합격하신 분 들 계실 것 같은데요",
+          "font": "KoPubWorldDotumBold",
+          "font_size": 83.0,
+          "x": 167,
+          "y": 1416,
+          "width": 550,
+          "height": 273,
+          "type": "dialogue",
+          "id": 2
+        },
+        {
+          "text": "댓글 남겨주시면 독자들에게 큰 힘이 될 것 같습니다",
+          "font": "KoPubWorldDotumBold",
+          "font_size": 83.0,
+          "x": 1049,
+          "y": 1746,
+          "width": 745,
+          "height": 273,
+          "type": "dialogue",
+          "id": 3
+        },
+        {
+          "text": "그러니 공시",
+          "font": "SeoulNamsanCL",
+          "font_size": 96.0,
+          "x": 913,
+          "y": 2107,
+          "width": 394,
+          "height": 89,
+          "type": "narration",
+          "id": 4
+        }
+      ]
+    },
+    {
+      "panel": "14.3년간 취준생_29살 공시 실패 인생 망했나요_011",
+      "panel_num": 11,
+      "width": 1920,
+      "height": 2400,
+      "is_static": false,
+      "is_skipped": true,
+      "dialogues": []
+    }
+  ]
+}

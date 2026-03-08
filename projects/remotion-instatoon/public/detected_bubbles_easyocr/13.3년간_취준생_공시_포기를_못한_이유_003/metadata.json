@@ -1,0 +1,32 @@
+{
+  "panel": "13.3년간 취준생_공시 포기를 못한 이유_003",
+  "width": 1920,
+  "height": 2400,
+  "detected_regions": 10,
+  "extracted_layers": [
+    {
+      "id": 0,
+      "name": "이를 통해 목표 설정 역량을 키울 수 있었습니다",
+      "filename": "00_이를_통해_목표_설정_역량을_키울_수_있었습니다.png",
+      "x": 1041,
+      "y": 1469,
+      "width": 793,
+      "height": 535,
+      "detected_text": "키울 수 있없습니다",
+      "confidence": 0.797428488355802,
+      "display_only": false
+    },
+    {
+      "id": 1,
+      "name": "이때 나는 공백기 동안 헛되게 시간을 쓰지 않았음을 증명해야 했다",
+      "filename": "01_이때_나는_공백기_동안_헛되게_시간을_쓰지_않았음을_증명해야_했다.png",
+      "x": 81,
+      "y": 105,
+      "width": 1625,
+      "height": 274,
+      "detected_text": "이때 나는 공백기 동안",
+      "confidence": 0.8817039551508522,
+      "display_only": false
+    }
+  ]
+}

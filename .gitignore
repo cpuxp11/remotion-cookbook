@@ -1,0 +1,15 @@
+node_modules/
+out/
+.env
+.env.*
+*.psd
+*.mp4
+*.mov
+*.pt
+*.DS_Store
+*.pth
+temp_psd*/
+psd_input/
+test_ocheol/
+.firebase/
+models/

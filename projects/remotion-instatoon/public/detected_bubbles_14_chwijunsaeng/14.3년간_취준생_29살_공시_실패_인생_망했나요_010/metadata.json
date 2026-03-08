@@ -1,0 +1,80 @@
+{
+  "panel": "14.3년간 취준생_29살 공시 실패 인생 망했나요_010",
+  "width": 1920,
+  "height": 2400,
+  "detected_regions": 10,
+  "extracted_layers": [
+    {
+      "id": 0,
+      "name": "말풍선",
+      "filename": "00_말풍선.png",
+      "x": 75,
+      "y": 1257,
+      "width": 711,
+      "height": 518,
+      "detected_text": "계실 것 같은데요",
+      "confidence": 0.700742602768816,
+      "display_only": false
+    },
+    {
+      "id": 1,
+      "name": "장수 끝에  합격하신 분 들 계실 것 같은데요  ",
+      "filename": "01_장수_끝에_합격하신_분_들_계실_것_같은데요_.png",
+      "x": 75,
+      "y": 1257,
+      "width": 711,
+      "height": 518,
+      "detected_text": "계실 것 같은데요",
+      "confidence": 0.700742602768816,
+      "display_only": false
+    },
+    {
+      "id": 2,
+      "name": "말풍선",
+      "filename": "02_말풍선.png",
+      "x": 1010,
+      "y": 421,
+      "width": 812,
+      "height": 360,
+      "detected_text": "공시틀 그만 두고",
+      "confidence": 0.5704599558051144,
+      "display_only": false
+    },
+    {
+      "id": 3,
+      "name": "공시를 그만 두고 다른 길을 가시거나",
+      "filename": "03_공시를_그만_두고_다른_길을_가시거나.png",
+      "x": 1010,
+      "y": 421,
+      "width": 812,
+      "height": 360,
+      "detected_text": "공시틀 그만 두고",
+      "confidence": 0.5704599558051144,
+      "display_only": false
+    },
+    {
+      "id": 4,
+      "name": "말풍선",
+      "filename": "04_말풍선.png",
+      "x": 81,
+      "y": 105,
+      "width": 1351,
+      "height": 277,
+      "detected_text": "대기만성이라는 말이 있으며",
+      "confidence": 0.3983862600850823,
+      "display_only": false
+    },
+    {
+      "id": 5,
+      "name": "대기만성이라는 말이 있으며 삶의 방향이 다른 사람이 많다",
+      "filename": "05_대기만성이라는_말이_있으며_삶의_방향이_다른_사람이_많다.png",
+      "x": 81,
+      "y": 105,
+      "width": 1351,
+      "height": 277,
+      "detected_text": "대기만성이라는 말이 있으며",
+      "confidence": 0.3983862600850823,
+      "display_only": false
+    }
+  ]
+}

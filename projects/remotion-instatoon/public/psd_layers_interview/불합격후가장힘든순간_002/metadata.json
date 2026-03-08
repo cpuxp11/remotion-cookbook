@@ -1,0 +1,28 @@
+{
+  "panel": "불합격후가장힘든순간_002",
+  "width": 1920,
+  "height": 2400,
+  "bubbles": [
+    {
+      "id": 2,
+      "name": "불합격 단어는 보기만 해도  물에 빠진 것 마냥 숨이 턱 막힌다",
+      "filename": "02_불합격_단어는_보기만_해도__물에_빠진_것_마냥_숨이_턱_막힌다.png",
+      "x": 81,
+      "y": 105,
+      "width": 1275,
+      "height": 262,
+      "is_thumbnail": false
+    },
+    {
+      "id": 1,
+      "name": "썸네일 문구",
+      "filename": "01_썸네일_문구.png",
+      "x": 131,
+      "y": 397,
+      "width": 1677,
+      "height": 656,
+      "is_thumbnail": true
+    }
+  ],
+  "bubble_count": 2
+}

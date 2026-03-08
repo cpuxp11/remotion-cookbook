@@ -1,0 +1,109 @@
+{
+  "project": "ep28_4yea",
+  "created_at": "2026-02-07T23:43:43.752586",
+  "psd_source": "/Users/cpuxp/Curosr/remotion-instatoon/temp_psd",
+  "total_panels": 10,
+  "total_bubbles": 0,
+  "panels": [
+    {
+      "panel_id": "001",
+      "panel_num": 1,
+      "width": 1920,
+      "height": 2400,
+      "is_static": true,
+      "is_skipped": false,
+      "background": "panels/panel_001/background.png",
+      "bubbles": []
+    },
+    {
+      "panel_id": "002",
+      "panel_num": 2,
+      "width": 1920,
+      "height": 2400,
+      "is_static": false,
+      "is_skipped": false,
+      "background": "panels/panel_002/background.png",
+      "bubbles": []
+    },
+    {
+      "panel_id": "003",
+      "panel_num": 3,
+      "width": 1920,
+      "height": 2400,
+      "is_static": false,
+      "is_skipped": false,
+      "background": "panels/panel_003/background.png",
+      "bubbles": []
+    },
+    {
+      "panel_id": "004",
+      "panel_num": 4,
+      "width": 1920,
+      "height": 2400,
+      "is_static": false,
+      "is_skipped": false,
+      "background": "panels/panel_004/background.png",
+      "bubbles": []
+    },
+    {
+      "panel_id": "005",
+      "panel_num": 5,
+      "width": 1920,
+      "height": 2400,
+      "is_static": false,
+      "is_skipped": false,
+      "background": "panels/panel_005/background.png",
+      "bubbles": []
+    },
+    {
+      "panel_id": "006",
+      "panel_num": 6,
+      "width": 1920,
+      "height": 2400,
+      "is_static": false,
+      "is_skipped": false,
+      "background": "panels/panel_006/background.png",
+      "bubbles": []
+    },
+    {
+      "panel_id": "007",
+      "panel_num": 7,
+      "width": 1920,
+      "height": 2400,
+      "is_static": false,
+      "is_skipped": false,
+      "background": "panels/panel_007/background.png",
+      "bubbles": []
+    },
+    {
+      "panel_id": "008",
+      "panel_num": 8,
+      "width": 1920,
+      "height": 2400,
+      "is_static": false,
+      "is_skipped": false,
+      "background": "panels/panel_008/background.png",
+      "bubbles": []
+    },
+    {
+      "panel_id": "009",
+      "panel_num": 9,
+      "width": 1920,
+      "height": 2400,
+      "is_static": false,
+      "is_skipped": false,
+      "background": "panels/panel_009/background.png",
+      "bubbles": []
+    },
+    {
+      "panel_id": "010",
+      "panel_num": 10,
+      "width": 1920,
+      "height": 2400,
+      "is_static": false,
+      "is_skipped": false,
+      "background": "panels/panel_010/background.png",
+      "bubbles": []
+    }
+  ]
+}

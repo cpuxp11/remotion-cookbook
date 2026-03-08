@@ -1,0 +1,35 @@
+{
+  "panel": "불합격후가장힘든순간_009",
+  "width": 1920,
+  "height": 2400,
+  "bubbles": [
+    {
+      "id": 23,
+      "name": "맛있는 거 해놓을테니까",
+      "filename": "23_맛있는_거_해놓을테니까.png",
+      "x": 80,
+      "y": 164,
+      "width": 724,
+      "height": 547
+    },
+    {
+      "id": 24,
+      "name": "얼른 집에 와 알겠지?",
+      "filename": "24_얼른_집에_와_알겠지_.png",
+      "x": 876,
+      "y": 687,
+      "width": 804,
+      "height": 525
+    },
+    {
+      "id": 15,
+      "name": "@noon.oji",
+      "filename": "15_@noon.oji.png",
+      "x": 1386,
+      "y": 2253,
+      "width": 436,
+      "height": 95
+    }
+  ],
+  "bubble_count": 3
+}

@@ -1,0 +1,56 @@
+{
+  "panel": "14.3년간 취준생_29살 공시 실패 인생 망했나요_009",
+  "width": 1920,
+  "height": 2400,
+  "detected_regions": 7,
+  "extracted_layers": [
+    {
+      "id": 0,
+      "name": "말풍선",
+      "filename": "00_말풍선.png",
+      "x": 439,
+      "y": 2073,
+      "width": 1371,
+      "height": 163,
+      "detected_text": "충분히 고생한 걸 알고 있으니 말이다",
+      "confidence": 0.6417134480997294,
+      "display_only": false
+    },
+    {
+      "id": 1,
+      "name": "충분히 고생한 걸 알고 있으니 말이다",
+      "filename": "01_충분히_고생한_걸_알고_있으니_말이다.png",
+      "x": 439,
+      "y": 2073,
+      "width": 1371,
+      "height": 163,
+      "detected_text": "충분히 고생한 걸 알고 있으니 말이다",
+      "confidence": 0.6417134480997294,
+      "display_only": false
+    },
+    {
+      "id": 2,
+      "name": "말풍선",
+      "filename": "02_말풍선.png",
+      "x": 80,
+      "y": 102,
+      "width": 1613,
+      "height": 306,
+      "detected_text": "그러니 취준 공시 실패로 남과 비교하고",
+      "confidence": 0.8165945340656114,
+      "display_only": false
+    },
+    {
+      "id": 3,
+      "name": "그러니 취준, 공시 실패로 남과 비교하고  자책하면서 나를 깎아내리지 않았으면 한다 ",
+      "filename": "03_그러니_취준,_공시_실패로_남과_비교하고_자책하면서_나를_깎아내리지_않았으면_한다_.png",
+      "x": 80,
+      "y": 102,
+      "width": 1613,
+      "height": 306,
+      "detected_text": "그러니 취준 공시 실패로 남과 비교하고",
+      "confidence": 0.8165945340656114,
+      "display_only": false
+    }
+  ]
+}

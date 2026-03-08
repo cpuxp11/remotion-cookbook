@@ -1,0 +1,44 @@
+{
+  "panel": "13.3년간 취준생_공시 포기를 못한 이유_009",
+  "width": 1920,
+  "height": 2400,
+  "detected_regions": 4,
+  "extracted_layers": [
+    {
+      "id": 0,
+      "name": "공시 재도전",
+      "filename": "00_공시_재도전.png",
+      "x": 233,
+      "y": 462,
+      "width": 605,
+      "height": 224,
+      "detected_text": "공시 재도전",
+      "confidence": 0.9257621382758933,
+      "display_only": true
+    },
+    {
+      "id": 1,
+      "name": "공시 포기",
+      "filename": "01_공시_포기.png",
+      "x": 1154,
+      "y": 460,
+      "width": 577,
+      "height": 218,
+      "detected_text": "공시 포기",
+      "confidence": 0.9983887576200224,
+      "display_only": true
+    },
+    {
+      "id": 2,
+      "name": "공시 2년차때 나는 선택해야만 했다",
+      "filename": "02_공시_2년차때_나는_선택해야만_했다.png",
+      "x": 81,
+      "y": 105,
+      "width": 1443,
+      "height": 191,
+      "detected_text": "공시 2년차때 나는 선택해야만 햇다",
+      "confidence": 0.8587896676753891,
+      "display_only": false
+    }
+  ]
+}

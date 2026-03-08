@@ -1,0 +1,20 @@
+{
+  "panel": "13.3년간 취준생_공시 포기를 못한 이유_006",
+  "width": 1920,
+  "height": 2400,
+  "detected_regions": 8,
+  "extracted_layers": [
+    {
+      "id": 0,
+      "name": "공시는 시험을 위한 시험이라 공부 자체로 남는게 부족하다 ",
+      "filename": "00_공시는_시험을_위한_시험이라_공부_자체로_남는게_부족하다_.png",
+      "x": 81,
+      "y": 105,
+      "width": 1156,
+      "height": 293,
+      "detected_text": "공시는 시험올 위한 시험이라",
+      "confidence": 0.4536684464273852,
+      "display_only": false
+    }
+  ]
+}

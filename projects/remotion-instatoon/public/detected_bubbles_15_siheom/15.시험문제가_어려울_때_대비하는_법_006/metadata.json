@@ -1,0 +1,44 @@
+{
+  "panel": "15.시험문제가 어려울 때 대비하는 법_006",
+  "width": 1920,
+  "height": 2400,
+  "detected_regions": 7,
+  "extracted_layers": [
+    {
+      "id": 0,
+      "name": "말풍선",
+      "filename": "00_말풍선.png",
+      "x": 1190,
+      "y": 434,
+      "width": 483,
+      "height": 405,
+      "detected_text": "시험 떨어지면",
+      "confidence": 0.8068018421188187,
+      "display_only": false
+    },
+    {
+      "id": 1,
+      "name": "말풍선",
+      "filename": "01_말풍선.png",
+      "x": 79,
+      "y": 97,
+      "width": 1220,
+      "height": 291,
+      "detected_text": "그래서 시험 문제록 풀기 전부터",
+      "confidence": 0.6089318202180444,
+      "display_only": false
+    },
+    {
+      "id": 2,
+      "name": "그래서 시험 문제를 풀기 전부터 멘탈이 터져버렸다",
+      "filename": "02_그래서_시험_문제를_풀기_전부터_멘탈이_터져버렸다.png",
+      "x": 79,
+      "y": 97,
+      "width": 1220,
+      "height": 291,
+      "detected_text": "그래서 시험 문제록 풀기 전부터",
+      "confidence": 0.6089318202180444,
+      "display_only": false
+    }
+  ]
+}

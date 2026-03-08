@@ -1,0 +1,34 @@
+{
+  "panel": "page0006",
+  "width": 1920,
+  "height": 2400,
+  "bubbles": [
+    {
+      "id": 9,
+      "name": "@noon.oji",
+      "filename": "09_@noon.oji.png",
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0
+    },
+    {
+      "id": 19,
+      "name": "공시 준비를 열심히 했을 뿐인데",
+      "filename": "19_공시_준비를_열심히_했을_뿐인데.png",
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0
+    },
+    {
+      "id": 24,
+      "name": "공시는 시험을 위한 시험이라 공부 자체로 남는게 부족하다 ",
+      "filename": "24_공시는_시험을_위한_시험이라_공부_자체로_남는게_부족하다_.png",
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0
+    }
+  ]
+}

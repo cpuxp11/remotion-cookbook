@@ -1,0 +1,44 @@
+{
+  "panel": "13.3년간 취준생_공시 포기를 못한 이유_002",
+  "width": 1920,
+  "height": 2400,
+  "detected_regions": 7,
+  "extracted_layers": [
+    {
+      "id": 0,
+      "name": "그동안 뭐하셨는지 말해 주시겠어요?",
+      "filename": "00_그동안_뭐하셨는지_말해_주시겠어요_.png",
+      "x": 116,
+      "y": 1399,
+      "width": 765,
+      "height": 526,
+      "detected_text": "말해 주시계어요?",
+      "confidence": 0.6210874861052514,
+      "display_only": false
+    },
+    {
+      "id": 1,
+      "name": "공백기가 2년이 되네요?",
+      "filename": "01_공백기가_2년이_되네요_.png",
+      "x": 1086,
+      "y": 455,
+      "width": 674,
+      "height": 454,
+      "detected_text": "2년이 되네요?",
+      "confidence": 0.7502124518079014,
+      "display_only": false
+    },
+    {
+      "id": 2,
+      "name": "공시에 지친 나는  사기업 면접을 본 적이 있었다",
+      "filename": "02_공시에_지친_나는_사기업_면접을_본_적이_있었다.png",
+      "x": 81,
+      "y": 105,
+      "width": 1115,
+      "height": 271,
+      "detected_text": "공시에 지친 나는",
+      "confidence": 0.9657059730543054,
+      "display_only": false
+    }
+  ]
+}

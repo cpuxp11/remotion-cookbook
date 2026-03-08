@@ -1,0 +1,25 @@
+{
+  "panel": "page0007",
+  "width": 1920,
+  "height": 2400,
+  "bubbles": [
+    {
+      "id": 9,
+      "name": "@noon.oji",
+      "filename": "09_@noon.oji.png",
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0
+    },
+    {
+      "id": 25,
+      "name": "공시 준비하는 시간도 순식간에 지나가 어느순간 장수생이 되어 있다",
+      "filename": "25_공시_준비하는_시간도_순식간에_지나가_어느순간_장수생이_되어_있다.png",
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0
+    }
+  ]
+}

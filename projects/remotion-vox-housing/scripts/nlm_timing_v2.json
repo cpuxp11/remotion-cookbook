@@ -1,0 +1,60 @@
+{
+  "scenes": [
+    {
+      "id": "hook",
+      "audioFile": "scene_01_hook.mp3",
+      "durationMs": 9520,
+      "durationSeconds": 9.52,
+      "frames": 286,
+      "targetSeconds": 5,
+      "text": "자료조사 하다가 파일 난장판 된 적 있죠? 피디에프, 뉴스, 유튜브... 여기저기 흩어진 자료, AI 툴 하나로 정리할 수 있습니다."
+    },
+    {
+      "id": "whatisnlm",
+      "audioFile": "scene_02_whatisnlm.mp3",
+      "durationMs": 19226,
+      "durationSeconds": 19.23,
+      "frames": 577,
+      "targetSeconds": 12,
+      "text": "노트북엘엠은 구글이 만든 무료 AI 도구입니다. 챗지피티랑 뭐가 다르냐면요, 챗지피티는 인터넷 전체를 학습해서 가끔 거짓말을 합니다. 반면 노트북엘엠은 내가 올린 자료만 읽고 답변하기 때문에 환각이 거의 없고, 출처까지 정확히 표시해줍니다."
+    },
+    {
+      "id": "setup",
+      "audioFile": "scene_03_setup.mp3",
+      "durationMs": 15047,
+      "durationSeconds": 15.05,
+      "frames": 451,
+      "targetSeconds": 8,
+      "text": "사용법은 간단합니다. 첫째, 노트북엘엠 점 구글 점 컴에 접속. 둘째, 새 노트북 만들기. 셋째, 피디에프나 유튜브 링크, 구글독스 같은 자료를 올리면 끝입니다."
+    },
+    {
+      "id": "askai",
+      "audioFile": "scene_04_askai.mp3",
+      "durationMs": 13932,
+      "durationSeconds": 13.93,
+      "frames": 418,
+      "targetSeconds": 10,
+      "text": "자료를 올렸으면 바로 질문하세요. 예를 들어, 이 회사 인재상 정리해줘 라고 물으면, AI가 내 자료 기반으로 답변을 만들어줍니다. 답변 옆 번호를 클릭하면 원문 위치까지 바로 확인할 수 있습니다."
+    },
+    {
+      "id": "prompt",
+      "audioFile": "scene_05_prompt.mp3",
+      "durationMs": 12910,
+      "durationSeconds": 12.91,
+      "frames": 387,
+      "targetSeconds": 8,
+      "text": "더 좋은 답변을 받고 싶다면 프롬프트가 중요합니다. 십년차 전문가 입장에서 핵심 키워드와 사업 내용을 뽑아줘, 이렇게 구체적으로 요청하면 면접 준비에 바로 쓸 수 있는 답변이 나옵니다."
+    },
+    {
+      "id": "outro",
+      "audioFile": "scene_06_outro.mp3",
+      "durationMs": 6223,
+      "durationSeconds": 6.22,
+      "frames": 187,
+      "targetSeconds": 5,
+      "text": "무료, 정확, 출처 표시까지. 노트북엘엠으로 취업 준비 시간을 반으로 줄여보세요."
+    }
+  ],
+  "totalDurationMs": 76858,
+  "totalFrames": 2306
+}

@@ -1,0 +1,32 @@
+{
+  "panel": "13.3년간 취준생_공시 포기를 못한 이유_008",
+  "width": 1920,
+  "height": 2400,
+  "detected_regions": 6,
+  "extracted_layers": [
+    {
+      "id": 0,
+      "name": "@noon.oji",
+      "filename": "00_@noon.oji.png",
+      "x": 1386,
+      "y": 2253,
+      "width": 436,
+      "height": 95,
+      "detected_text": "@@@@",
+      "confidence": 0.30310311913490295,
+      "display_only": false
+    },
+    {
+      "id": 1,
+      "name": "또 조금만 더 하면 점수가 합격권이기에 시험에 더욱 미련이 남을 수 밖에 없다",
+      "filename": "01_또_조금만_더_하면_점수가_합격권이기에_시험에_더욱_미련이_남을_수_밖에_없다.png",
+      "x": 81,
+      "y": 105,
+      "width": 1546,
+      "height": 273,
+      "detected_text": "또 조금만 더 하면 점수가 합격권이기에",
+      "confidence": 0.8484427480096891,
+      "display_only": false
+    }
+  ]
+}

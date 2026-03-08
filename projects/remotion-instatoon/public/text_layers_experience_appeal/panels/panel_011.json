@@ -1,0 +1,54 @@
+{
+  "panel": "경험어필하기_011",
+  "panel_num": 11,
+  "width": 1920,
+  "height": 2400,
+  "is_static": false,
+  "is_skipped": false,
+  "dialogues": [
+    {
+      "text": "위에 나레이션1",
+      "font": "SeoulNamsanCL",
+      "font_size": 96.0,
+      "x": 431,
+      "y": 171,
+      "width": 515,
+      "height": 89,
+      "type": "narration",
+      "id": 0
+    },
+    {
+      "text": "다음 시간에는 내 경험을  스펙으로 만드는 시간을 가져볼게요",
+      "font": "KoPubWorldDotumBold",
+      "font_size": 83.0,
+      "x": 279,
+      "y": 243,
+      "width": 601,
+      "height": 374,
+      "type": "dialogue",
+      "id": 1
+    },
+    {
+      "text": "대사2",
+      "font": "KoPubWorldDotumBold",
+      "font_size": 83.0,
+      "x": 279,
+      "y": 1118,
+      "width": 180,
+      "height": 74,
+      "type": "dialogue",
+      "id": 2
+    },
+    {
+      "text": "재밌게 보았다면 구독 좋아요  눌러주시면 감사하겠습니다:)",
+      "font": "SeoulNamsanCL",
+      "font_size": 96.0,
+      "x": 717,
+      "y": 2000,
+      "width": 1007,
+      "height": 206,
+      "type": "narration",
+      "id": 3
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "panel": "14.3년간 취준생_29살 공시 실패 인생 망했나요_002",
+  "width": 1920,
+  "height": 2400,
+  "detected_regions": 11,
+  "extracted_layers": [
+    {
+      "id": 0,
+      "name": " +워라벨 +정년보장 - 도서관 매일 10시간 -실패시 공백기 우려",
+      "filename": "00__+워라벨_+정년보장_-_도서관_매일_10시간_-실패시_공백기_우려.png",
+      "x": 316,
+      "y": 1302,
+      "width": 507,
+      "height": 267,
+      "detected_text": "도서관 매일 10시간",
+      "confidence": 0.5630908580396933,
+      "display_only": false
+    },
+    {
+      "id": 1,
+      "name": "+ 취준 시 경력 쌓기 가능 + 지옥 같은 공시 청산 - 취준 새로 시작 - 공백기 증명   ",
+      "filename": "01_+_취준_시_경력_쌓기_가능_+_지옥_같은_공시_청산_-_취준_새로_시작_-_공백기_증명_.png",
+      "x": 1166,
+      "y": 1276,
+      "width": 576,
+      "height": 268,
+      "detected_text": "취준 시 경력 쌍기 가능",
+      "confidence": 0.5042622628698232,
+      "display_only": false
+    },
+    {
+      "id": 2,
+      "name": "말풍선",
+      "filename": "02_말풍선.png",
+      "x": 578,
+      "y": 2046,
+      "width": 1250,
+      "height": 191,
+      "detected_text": "그리고 당시 내가 내린 선택은 .",
+      "confidence": 0.8924434092161054,
+      "display_only": false
+    },
+    {
+      "id": 3,
+      "name": "그리고 당시 내가 내린 선택은...",
+      "filename": "03_그리고_당시_내가_내린_선택은....png",
+      "x": 578,
+      "y": 2046,
+      "width": 1250,
+      "height": 191,
+      "detected_text": "그리고 당시 내가 내린 선택은 .",
+      "confidence": 0.8924434092161054,
+      "display_only": false
+    },
+    {
+      "id": 4,
+      "name": "말풍선",
+      "filename": "04_말풍선.png",
+      "x": 81,
+      "y": 105,
+      "width": 1439,
+      "height": 273,
+      "detected_text": "공시 2년차 최종 면접 달락 후",
+      "confidence": 0.6250415209836081,
+      "display_only": false
+    },
+    {
+      "id": 5,
+      "name": "공시 2년차 최종 면접 탈락 후 나는 2가지 선택 중 하나를 해야 했다",
+      "filename": "05_공시_2년차_최종_면접_탈락_후_나는_2가지_선택_중_하나를_해야_했다.png",
+      "x": 81,
+      "y": 105,
+      "width": 1439,
+      "height": 273,
+      "detected_text": "공시 2년차 최종 면접 달락 후",
+      "confidence": 0.6250415209836081,
+      "display_only": false
+    },
+    {
+      "id": 6,
+      "name": "말풍선",
+      "filename": "06_말풍선.png",
+      "x": 255,
+      "y": 681,
+      "width": 566,
+      "height": 212,
+      "detected_text": "공시 재도전",
+      "confidence": 0.9830422447677675,
+      "display_only": false
+    },
+    {
+      "id": 7,
+      "name": "공시 재도전",
+      "filename": "07_공시_재도전.png",
+      "x": 255,
+      "y": 681,
+      "width": 566,
+      "height": 212,
+      "detected_text": "공시 재도전",
+      "confidence": 0.9830422447677675,
+      "display_only": false
+    },
+    {
+      "id": 8,
+      "name": "말풍선",
+      "filename": "08_말풍선.png",
+      "x": 1115,
+      "y": 688,
+      "width": 635,
+      "height": 205,
+      "detected_text": "공시 포기",
+      "confidence": 0.9919782255573316,
+      "display_only": false
+    },
+    {
+      "id": 9,
+      "name": "공시 포기",
+      "filename": "09_공시_포기.png",
+      "x": 1115,
+      "y": 688,
+      "width": 635,
+      "height": 205,
+      "detected_text": "공시 포기",
+      "confidence": 0.9919782255573316,
+      "display_only": false
+    },
+    {
+      "id": 10,
+      "name": "말풍선",
+      "filename": "10_말풍선.png",
+      "x": 81,
+      "y": 105,
+      "width": 1631,
+      "height": 164,
+      "detected_text": "공시 2년차 최종 면접 달락 후",
+      "confidence": 0.6250415209836081,
+      "display_only": false
+    },
+    {
+      "id": 11,
+      "name": "말풍선",
+      "filename": "11_말풍선.png",
+      "x": 1223,
+      "y": 2055,
+      "width": 624,
+      "height": 164,
+      "detected_text": "그리고 당시 내가 내린 선택은 .",
+      "confidence": 0.8924434092161054,
+      "display_only": false
+    }
+  ]
+}

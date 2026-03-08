@@ -1,0 +1,80 @@
+{
+  "panel": "14.3년간 취준생_29살 공시 실패 인생 망했나요_005",
+  "width": 1920,
+  "height": 2400,
+  "detected_regions": 6,
+  "extracted_layers": [
+    {
+      "id": 0,
+      "name": "말풍선",
+      "filename": "00_말풍선.png",
+      "x": 91,
+      "y": 1242,
+      "width": 545,
+      "height": 273,
+      "detected_text": "망쾌네",
+      "confidence": 0.3830331535905757,
+      "display_only": false
+    },
+    {
+      "id": 1,
+      "name": "저거 망했네",
+      "filename": "01_저거_망했네.png",
+      "x": 91,
+      "y": 1242,
+      "width": 545,
+      "height": 273,
+      "detected_text": "망쾌네",
+      "confidence": 0.3830331535905757,
+      "display_only": false
+    },
+    {
+      "id": 2,
+      "name": "말풍선",
+      "filename": "02_말풍선.png",
+      "x": 1018,
+      "y": 488,
+      "width": 822,
+      "height": 420,
+      "detected_text": "아직도 취직올 못해?",
+      "confidence": 0.7088559266514571,
+      "display_only": false
+    },
+    {
+      "id": 3,
+      "name": "그 나이 먹고 아직도 취직을 못해?",
+      "filename": "03_그_나이_먹고_아직도_취직을_못해_.png",
+      "x": 1018,
+      "y": 488,
+      "width": 822,
+      "height": 420,
+      "detected_text": "아직도 취직올 못해?",
+      "confidence": 0.7088559266514571,
+      "display_only": false
+    },
+    {
+      "id": 4,
+      "name": "말풍선",
+      "filename": "04_말풍선.png",
+      "x": 81,
+      "y": 105,
+      "width": 1592,
+      "height": 279,
+      "detected_text": "바로 망캐 취급 당하는 줄 알앉다",
+      "confidence": 0.37578567945734803,
+      "display_only": false
+    },
+    {
+      "id": 5,
+      "name": "그런데 적정 레벨에 퀘스트를 깨지 못한다? 바로 망캐 취급 당하는 줄 알았다",
+      "filename": "05_그런데_적정_레벨에_퀘스트를_깨지_못한다_바로_망캐_취급_당하는_줄_알았다.png",
+      "x": 81,
+      "y": 105,
+      "width": 1592,
+      "height": 279,
+      "detected_text": "바로 망캐 취급 당하는 줄 알앉다",
+      "confidence": 0.37578567945734803,
+      "display_only": false
+    }
+  ]
+}

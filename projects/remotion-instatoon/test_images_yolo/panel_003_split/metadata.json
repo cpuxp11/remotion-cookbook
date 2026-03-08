@@ -1,0 +1,62 @@
+{
+  "panel": "panel_003",
+  "width": 1920,
+  "height": 2400,
+  "bubbles": [
+    {
+      "id": 2,
+      "filename": "bubble_2_dialogue.png",
+      "type": "dialogue",
+      "x": 88,
+      "y": 113,
+      "width": 920,
+      "height": 254,
+      "confidence": 0.822,
+      "order": 0
+    },
+    {
+      "id": 1,
+      "filename": "bubble_1_dialogue.png",
+      "type": "dialogue",
+      "x": 1149,
+      "y": 372,
+      "width": 636,
+      "height": 386,
+      "confidence": 0.919,
+      "order": 1
+    },
+    {
+      "id": 0,
+      "filename": "bubble_0_dialogue.png",
+      "type": "dialogue",
+      "x": 140,
+      "y": 731,
+      "width": 613,
+      "height": 391,
+      "confidence": 0.923,
+      "order": 2
+    },
+    {
+      "id": 4,
+      "filename": "bubble_4_dialogue.png",
+      "type": "dialogue",
+      "x": 514,
+      "y": 1954,
+      "width": 1313,
+      "height": 278,
+      "confidence": 0.547,
+      "order": 3
+    },
+    {
+      "id": 3,
+      "filename": "bubble_3_narration.png",
+      "type": "narration",
+      "x": 1386,
+      "y": 2253,
+      "width": 437,
+      "height": 97,
+      "confidence": 0.657,
+      "order": 4
+    }
+  ]
+}

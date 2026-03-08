@@ -1,0 +1,32 @@
+{
+  "panel": "13.3년간 취준생_공시 포기를 못한 이유_005",
+  "width": 1920,
+  "height": 2400,
+  "detected_regions": 7,
+  "extracted_layers": [
+    {
+      "id": 0,
+      "name": "실제로 밥만 축내는 놈이라고 나 자신을 비하하기도 했다",
+      "filename": "00_실제로_밥만_축내는_놈이라고_나_자신을_비하하기도_했다.png",
+      "x": 674,
+      "y": 1960,
+      "width": 1139,
+      "height": 279,
+      "detected_text": "실제로 밥만 축내는 높이라고",
+      "confidence": 0.6613900765766862,
+      "display_only": false
+    },
+    {
+      "id": 1,
+      "name": "그렇게 안그래도 없던 자존감이 더 바닥을 기게 되었다",
+      "filename": "01_그렇게_안그래도_없던_자존감이_더_바닥을_기게_되었다.png",
+      "x": 81,
+      "y": 105,
+      "width": 1233,
+      "height": 267,
+      "detected_text": "그렇게 안그래도 없단 자존감이",
+      "confidence": 0.7864267211859968,
+      "display_only": false
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "panel": "page0012",
+  "width": 1920,
+  "height": 2400,
+  "bubbles": [
+    {
+      "id": 10,
+      "name": "@noon.oji",
+      "filename": "10_@noon.oji.png",
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0
+    },
+    {
+      "id": 25,
+      "name": "공시 재도전",
+      "filename": "25_공시_재도전.png",
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0
+    },
+    {
+      "id": 27,
+      "name": "공시 포기",
+      "filename": "27_공시_포기.png",
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0
+    },
+    {
+      "id": 29,
+      "name": "공시 2년차때 나는 선택해야만 했다",
+      "filename": "29_공시_2년차때_나는_선택해야만_했다.png",
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0
+    }
+  ]
+}

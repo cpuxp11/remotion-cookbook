@@ -1,0 +1,80 @@
+{
+  "panel": "14.3년간 취준생_29살 공시 실패 인생 망했나요_008",
+  "width": 1920,
+  "height": 2400,
+  "detected_regions": 9,
+  "extracted_layers": [
+    {
+      "id": 0,
+      "name": "말풍선",
+      "filename": "00_말풍선.png",
+      "x": 119,
+      "y": 1331,
+      "width": 759,
+      "height": 488,
+      "detected_text": "전 직장과 무관한",
+      "confidence": 0.8958601852802345,
+      "display_only": false
+    },
+    {
+      "id": 1,
+      "name": "전 직장과 무관한 사기업에  다니고 있습니다",
+      "filename": "01_전_직장과_무관한_사기업에_다니고_있습니다.png",
+      "x": 119,
+      "y": 1331,
+      "width": 759,
+      "height": 488,
+      "detected_text": "전 직장과 무관한",
+      "confidence": 0.8958601852802345,
+      "display_only": false
+    },
+    {
+      "id": 2,
+      "name": "말풍선",
+      "filename": "02_말풍선.png",
+      "x": 139,
+      "y": 1976,
+      "width": 1690,
+      "height": 263,
+      "detected_text": "(취준 3년, 재직 7년 재취준 7년)",
+      "confidence": 0.5652789728638912,
+      "display_only": false
+    },
+    {
+      "id": 3,
+      "name": "그래서 저는 취준이 무려 5년인 신입인셈이죠:) (취준 3년, 재직 1년, 재취준 1년)  ",
+      "filename": "03_그래서_저는_취준이_무려_5년인_신입인셈이죠_)_(취준_3년,_재직_1년,_재취준_1년)_.png",
+      "x": 139,
+      "y": 1976,
+      "width": 1690,
+      "height": 263,
+      "detected_text": "(취준 3년, 재직 7년 재취준 7년)",
+      "confidence": 0.5652789728638912,
+      "display_only": false
+    },
+    {
+      "id": 4,
+      "name": "말풍선",
+      "filename": "04_말풍선.png",
+      "x": 81,
+      "y": 105,
+      "width": 1722,
+      "height": 284,
+      "detected_text": "반대로 공시록 포기하거나 중간에 퇴사틀 해서",
+      "confidence": 0.35391378473086954,
+      "display_only": false
+    },
+    {
+      "id": 5,
+      "name": "반대로 공시를 포기하거나, 중간에 퇴사를 해서 새로운 길을 개척하는 경우도 있다 ",
+      "filename": "05_반대로_공시를_포기하거나,_중간에_퇴사를_해서_새로운_길을_개척하는_경우도_있다_.png",
+      "x": 81,
+      "y": 105,
+      "width": 1722,
+      "height": 284,
+      "detected_text": "반대로 공시록 포기하거나 중간에 퇴사틀 해서",
+      "confidence": 0.35391378473086954,
+      "display_only": false
+    }
+  ]
+}

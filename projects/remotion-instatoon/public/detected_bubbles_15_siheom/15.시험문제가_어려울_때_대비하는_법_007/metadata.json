@@ -1,0 +1,32 @@
+{
+  "panel": "15.시험문제가 어려울 때 대비하는 법_007",
+  "width": 1920,
+  "height": 2400,
+  "detected_regions": 5,
+  "extracted_layers": [
+    {
+      "id": 0,
+      "name": "말풍선",
+      "filename": "00_말풍선.png",
+      "x": 291,
+      "y": 1962,
+      "width": 1522,
+      "height": 274,
+      "detected_text": "종이 넘기는 소리마저 잘 들리면 교실이라",
+      "confidence": 0.31424721950894124,
+      "display_only": false
+    },
+    {
+      "id": 1,
+      "name": "종이 넘기는 소리마저 잘 들리던 교실이라 저 단어가 또렷하게 귀에 박혔다 ",
+      "filename": "01_종이_넘기는_소리마저_잘_들리던_교실이라_저_단어가_또렷하게_귀에_박혔다_.png",
+      "x": 291,
+      "y": 1962,
+      "width": 1522,
+      "height": 274,
+      "detected_text": "종이 넘기는 소리마저 잘 들리면 교실이라",
+      "confidence": 0.31424721950894124,
+      "display_only": false
+    }
+  ]
+}

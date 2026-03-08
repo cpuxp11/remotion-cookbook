@@ -1,0 +1,322 @@
+{
+  "panels": [
+    {
+      "panel": "002",
+      "bubbles": [
+        {
+          "id": 0,
+          "text": "공시 2년차 최종 면접 탈락 후 나는 2가지 선택 중 하나를 해야 했다",
+          "audio_file": "002_00.mp3",
+          "duration_seconds": 4.362448979591837,
+          "duration_frames": 130
+        },
+        {
+          "id": 1,
+          "text": "시험을 포기할 것인지, 혹은 계속 볼 것인지...",
+          "audio_file": "002_01.mp3",
+          "duration_seconds": 2.742857142857143,
+          "duration_frames": 82
+        },
+        {
+          "id": 2,
+          "text": "공시 재도전",
+          "audio_file": "002_02.mp3",
+          "duration_seconds": 1.0187755102040816,
+          "duration_frames": 30
+        },
+        {
+          "id": 3,
+          "text": "공시 포기",
+          "audio_file": "002_03.mp3",
+          "duration_seconds": 0.966530612244898,
+          "duration_frames": 28
+        },
+        {
+          "id": 4,
+          "text": "어쨌든 여기서 선택을 해야 했었는데",
+          "audio_file": "002_04.mp3",
+          "duration_seconds": 2.3248979591836734,
+          "duration_frames": 69
+        },
+        {
+          "id": 5,
+          "text": "남 잘 되는 모습을 봐야 하다니",
+          "audio_file": "002_05.mp3",
+          "duration_seconds": 1.933061224489796,
+          "duration_frames": 57
+        },
+        {
+          "id": 6,
+          "text": "그리고 당시 내가 내린 선택은...",
+          "audio_file": "002_06.mp3",
+          "duration_seconds": 1.5673469387755101,
+          "duration_frames": 47
+        }
+      ]
+    },
+    {
+      "panel": "003",
+      "bubbles": [
+        {
+          "id": 0,
+          "text": "마지막으로 딱 한 번 시험을 보기로 결정했다",
+          "audio_file": "003_00.mp3",
+          "duration_seconds": 2.507755102040816,
+          "duration_frames": 75
+        },
+        {
+          "id": 1,
+          "text": "시험 안 보면 억울해 미치겠다",
+          "audio_file": "003_01.mp3",
+          "duration_seconds": 1.619591836734694,
+          "duration_frames": 48
+        },
+        {
+          "id": 2,
+          "text": "조금만 하면 합격할 것 같다",
+          "audio_file": "003_02.mp3",
+          "duration_seconds": 1.6718367346938776,
+          "duration_frames": 50
+        },
+        {
+          "id": 3,
+          "text": "물론 이 선택을 어리석다 욕하는 이들도 있을 것이다",
+          "audio_file": "003_03.mp3",
+          "duration_seconds": 2.690612244897959,
+          "duration_frames": 80
+        }
+      ]
+    },
+    {
+      "panel": "004",
+      "bubbles": [
+        {
+          "id": 0,
+          "text": "내게 사회는 RPG 게임 같았다 특정 레벨(나이)에 퀘스트를 깨야 했기에",
+          "audio_file": "004_00.mp3",
+          "duration_seconds": 4.310204081632653,
+          "duration_frames": 129
+        },
+        {
+          "id": 1,
+          "text": "나이 20 대학 입학",
+          "audio_file": "004_01.mp3",
+          "duration_seconds": 1.2016326530612245,
+          "duration_frames": 36
+        },
+        {
+          "id": 2,
+          "text": "이 나이 때는 이거 해야지",
+          "audio_file": "004_02.mp3",
+          "duration_seconds": 1.3844897959183673,
+          "duration_frames": 41
+        },
+        {
+          "id": 3,
+          "text": "특정 레벨(나이)에 퀘스트를 깨야 한다",
+          "audio_file": "004_03.mp3",
+          "duration_seconds": 2.507755102040816,
+          "duration_frames": 75
+        }
+      ]
+    },
+    {
+      "panel": "005",
+      "bubbles": [
+        {
+          "id": 0,
+          "text": "그런데 적정 레벨에 퀘스트를 깨지 못한다? 바로 망캐 취급 당하는 줄 알았다",
+          "audio_file": "005_00.mp3",
+          "duration_seconds": 4.25795918367347,
+          "duration_frames": 127
+        },
+        {
+          "id": 1,
+          "text": "그 나이 먹고 아직도 취직을 못해?",
+          "audio_file": "005_01.mp3",
+          "duration_seconds": 1.8024489795918368,
+          "duration_frames": 54
+        },
+        {
+          "id": 2,
+          "text": "저거 망했네",
+          "audio_file": "005_02.mp3",
+          "duration_seconds": 1.0187755102040816,
+          "duration_frames": 30
+        }
+      ]
+    },
+    {
+      "panel": "006",
+      "bubbles": [
+        {
+          "id": 0,
+          "text": "그러면 아홉수까지 공시만 보고 취준도 못한 저는 망캐인걸까요?",
+          "audio_file": "006_00.mp3",
+          "duration_seconds": 3.3436734693877552,
+          "duration_frames": 100
+        },
+        {
+          "id": 1,
+          "text": "저는 아니라고 생각합니다",
+          "audio_file": "006_01.mp3",
+          "duration_seconds": 1.436734693877551,
+          "duration_frames": 43
+        },
+        {
+          "id": 2,
+          "text": "삶에는 각자만의 목표와 속도가 있기 때문이죠",
+          "audio_file": "006_02.mp3",
+          "duration_seconds": 2.5861224489795918,
+          "duration_frames": 77
+        }
+      ]
+    },
+    {
+      "panel": "007",
+      "bubbles": [
+        {
+          "id": 0,
+          "text": "먼저 공공기관, 공무원 합격자 중 나이 많은 분들 찾기는 어렵지 않다",
+          "audio_file": "007_00.mp3",
+          "duration_seconds": 4.179591836734694,
+          "duration_frames": 125
+        },
+        {
+          "id": 1,
+          "text": "사기업에서 공공기관으로 온 경우도 존재",
+          "audio_file": "007_01.mp3",
+          "duration_seconds": 2.3510204081632655,
+          "duration_frames": 70
+        },
+        {
+          "id": 2,
+          "text": "5년 이상 장수생",
+          "audio_file": "007_02.mp3",
+          "duration_seconds": 1.28,
+          "duration_frames": 38
+        },
+        {
+          "id": 3,
+          "text": "사기업에서 공공기관 이직",
+          "audio_file": "007_03.mp3",
+          "duration_seconds": 1.4889795918367348,
+          "duration_frames": 44
+        },
+        {
+          "id": 4,
+          "text": "장수생, 이직 등 여러 사유로 다양한 나이대 합격자들 존재함",
+          "audio_file": "007_04.mp3",
+          "duration_seconds": 3.84,
+          "duration_frames": 115
+        }
+      ]
+    },
+    {
+      "panel": "008",
+      "bubbles": [
+        {
+          "id": 0,
+          "text": "반대로 공시를 포기하거나, 중간에 퇴사를 해서 새로운 길을 개척하는 경우도 있다",
+          "audio_file": "008_00.mp3",
+          "duration_seconds": 4.728163265306122,
+          "duration_frames": 141
+        },
+        {
+          "id": 1,
+          "text": "저도 공공기관 합격 1년 뒤 퇴사하고",
+          "audio_file": "008_01.mp3",
+          "duration_seconds": 2.1681632653061222,
+          "duration_frames": 65
+        },
+        {
+          "id": 2,
+          "text": "전 직장과 무관한 사기업에 다니고 있습니다",
+          "audio_file": "008_02.mp3",
+          "duration_seconds": 2.507755102040816,
+          "duration_frames": 75
+        },
+        {
+          "id": 3,
+          "text": "그래서 저는 취준이 무려 5년인 신입인셈이죠:) (취준 3년, 재직 1년, 재취준 1년)",
+          "audio_file": "008_03.mp3",
+          "duration_seconds": 5.433469387755102,
+          "duration_frames": 163
+        }
+      ]
+    },
+    {
+      "panel": "009",
+      "bubbles": [
+        {
+          "id": 0,
+          "text": "그러니 취준, 공시 실패로 남과 비교하고 자책하면서 나를 깎아내리지 않았으면 한다",
+          "audio_file": "009_00.mp3",
+          "duration_seconds": 5.564081632653061,
+          "duration_frames": 166
+        },
+        {
+          "id": 1,
+          "text": "충분히 고생한거 알고 있으니까",
+          "audio_file": "009_01.mp3",
+          "duration_seconds": 1.6979591836734693,
+          "duration_frames": 50
+        },
+        {
+          "id": 2,
+          "text": "잘 해내고 있으니 힘 내라고!",
+          "audio_file": "009_02.mp3",
+          "duration_seconds": 1.6718367346938776,
+          "duration_frames": 50
+        },
+        {
+          "id": 3,
+          "text": "충분히 고생한 걸 알고 있으니 말이다",
+          "audio_file": "009_03.mp3",
+          "duration_seconds": 1.9853061224489796,
+          "duration_frames": 59
+        }
+      ]
+    },
+    {
+      "panel": "010",
+      "bubbles": [
+        {
+          "id": 0,
+          "text": "대기만성이라는 말이 있으며 삶의 방향이 다른 사람이 많다",
+          "audio_file": "010_00.mp3",
+          "duration_seconds": 3.474285714285714,
+          "duration_frames": 104
+        },
+        {
+          "id": 1,
+          "text": "공시를 그만 두고 다른 길을 가시거나",
+          "audio_file": "010_01.mp3",
+          "duration_seconds": 2.1681632653061222,
+          "duration_frames": 65
+        },
+        {
+          "id": 2,
+          "text": "장수 끝에 합격하신 분 들 계실 것 같은데요",
+          "audio_file": "010_02.mp3",
+          "duration_seconds": 2.5338775510204083,
+          "duration_frames": 76
+        },
+        {
+          "id": 3,
+          "text": "댓글 남겨주시면 독자들에게 큰 힘이 될 것 같습니다",
+          "audio_file": "010_03.mp3",
+          "duration_seconds": 2.690612244897959,
+          "duration_frames": 80
+        },
+        {
+          "id": 4,
+          "text": "그러니 공시",
+          "audio_file": "010_04.mp3",
+          "duration_seconds": 1.0710204081632653,
+          "duration_frames": 32
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,861 @@
+{
+  "total_panels": 11,
+  "panels": [
+    {
+      "panel": "14.3년간 취준생_29살 공시 실패 인생 망했나요_001",
+      "width": 1920,
+      "height": 2400,
+      "detected_regions": 6,
+      "extracted_layers": [
+        {
+          "id": 0,
+          "name": "3년간 취준생 무경력 29살 제 인생 망한 걸까요?",
+          "filename": "00_3년간_취준생_무경력_29살_제_인생_망한_걸까요_.png",
+          "x": 124,
+          "y": 398,
+          "width": 1707,
+          "height": 720,
+          "detected_text": "3년간 취준생",
+          "confidence": 0.9696885736953906,
+          "display_only": false
+        },
+        {
+          "id": 1,
+          "name": "말풍선",
+          "filename": "01_말풍선.png",
+          "x": 77,
+          "y": 1498,
+          "width": 545,
+          "height": 273,
+          "detected_text": "망햇네",
+          "confidence": 0.573199430916962,
+          "display_only": false
+        },
+        {
+          "id": 2,
+          "name": "저거 망했네",
+          "filename": "02_저거_망했네.png",
+          "x": 77,
+          "y": 1498,
+          "width": 545,
+          "height": 273,
+          "detected_text": "망햇네",
+          "confidence": 0.573199430916962,
+          "display_only": false
+        },
+        {
+          "id": 3,
+          "name": "말풍선",
+          "filename": "03_말풍선.png",
+          "x": 1018,
+          "y": 488,
+          "width": 822,
+          "height": 420,
+          "detected_text": "3년간 취준생",
+          "confidence": 0.9696885736953906,
+          "display_only": false
+        }
+      ]
+    },
+    {
+      "panel": "14.3년간 취준생_29살 공시 실패 인생 망했나요_002",
+      "width": 1920,
+      "height": 2400,
+      "detected_regions": 11,
+      "extracted_layers": [
+        {
+          "id": 0,
+          "name": " +워라벨 +정년보장 - 도서관 매일 10시간 -실패시 공백기 우려",
+          "filename": "00__+워라벨_+정년보장_-_도서관_매일_10시간_-실패시_공백기_우려.png",
+          "x": 316,
+          "y": 1302,
+          "width": 507,
+          "height": 267,
+          "detected_text": "도서관 매일 10시간",
+          "confidence": 0.5630908580396933,
+          "display_only": false
+        },
+        {
+          "id": 1,
+          "name": "+ 취준 시 경력 쌓기 가능 + 지옥 같은 공시 청산 - 취준 새로 시작 - 공백기 증명   ",
+          "filename": "01_+_취준_시_경력_쌓기_가능_+_지옥_같은_공시_청산_-_취준_새로_시작_-_공백기_증명_.png",
+          "x": 1166,
+          "y": 1276,
+          "width": 576,
+          "height": 268,
+          "detected_text": "취준 시 경력 쌍기 가능",
+          "confidence": 0.5042622628698232,
+          "display_only": false
+        },
+        {
+          "id": 2,
+          "name": "말풍선",
+          "filename": "02_말풍선.png",
+          "x": 578,
+          "y": 2046,
+          "width": 1250,
+          "height": 191,
+          "detected_text": "그리고 당시 내가 내린 선택은 .",
+          "confidence": 0.8924434092161054,
+          "display_only": false
+        },
+        {
+          "id": 3,
+          "name": "그리고 당시 내가 내린 선택은...",
+          "filename": "03_그리고_당시_내가_내린_선택은....png",
+          "x": 578,
+          "y": 2046,
+          "width": 1250,
+          "height": 191,
+          "detected_text": "그리고 당시 내가 내린 선택은 .",
+          "confidence": 0.8924434092161054,
+          "display_only": false
+        },
+        {
+          "id": 4,
+          "name": "말풍선",
+          "filename": "04_말풍선.png",
+          "x": 81,
+          "y": 105,
+          "width": 1439,
+          "height": 273,
+          "detected_text": "공시 2년차 최종 면접 달락 후",
+          "confidence": 0.6250415209836081,
+          "display_only": false
+        },
+        {
+          "id": 5,
+          "name": "공시 2년차 최종 면접 탈락 후 나는 2가지 선택 중 하나를 해야 했다",
+          "filename": "05_공시_2년차_최종_면접_탈락_후_나는_2가지_선택_중_하나를_해야_했다.png",
+          "x": 81,
+          "y": 105,
+          "width": 1439,
+          "height": 273,
+          "detected_text": "공시 2년차 최종 면접 달락 후",
+          "confidence": 0.6250415209836081,
+          "display_only": false
+        },
+        {
+          "id": 6,
+          "name": "말풍선",
+          "filename": "06_말풍선.png",
+          "x": 255,
+          "y": 681,
+          "width": 566,
+          "height": 212,
+          "detected_text": "공시 재도전",
+          "confidence": 0.9830422447677675,
+          "display_only": false
+        },
+        {
+          "id": 7,
+          "name": "공시 재도전",
+          "filename": "07_공시_재도전.png",
+          "x": 255,
+          "y": 681,
+          "width": 566,
+          "height": 212,
+          "detected_text": "공시 재도전",
+          "confidence": 0.9830422447677675,
+          "display_only": false
+        },
+        {
+          "id": 8,
+          "name": "말풍선",
+          "filename": "08_말풍선.png",
+          "x": 1115,
+          "y": 688,
+          "width": 635,
+          "height": 205,
+          "detected_text": "공시 포기",
+          "confidence": 0.9919782255573316,
+          "display_only": false
+        },
+        {
+          "id": 9,
+          "name": "공시 포기",
+          "filename": "09_공시_포기.png",
+          "x": 1115,
+          "y": 688,
+          "width": 635,
+          "height": 205,
+          "detected_text": "공시 포기",
+          "confidence": 0.9919782255573316,
+          "display_only": false
+        },
+        {
+          "id": 10,
+          "name": "말풍선",
+          "filename": "10_말풍선.png",
+          "x": 81,
+          "y": 105,
+          "width": 1631,
+          "height": 164,
+          "detected_text": "공시 2년차 최종 면접 달락 후",
+          "confidence": 0.6250415209836081,
+          "display_only": false
+        },
+        {
+          "id": 11,
+          "name": "말풍선",
+          "filename": "11_말풍선.png",
+          "x": 1223,
+          "y": 2055,
+          "width": 624,
+          "height": 164,
+          "detected_text": "그리고 당시 내가 내린 선택은 .",
+          "confidence": 0.8924434092161054,
+          "display_only": false
+        }
+      ]
+    },
+    {
+      "panel": "14.3년간 취준생_29살 공시 실패 인생 망했나요_003",
+      "width": 1920,
+      "height": 2400,
+      "detected_regions": 8,
+      "extracted_layers": [
+        {
+          "id": 0,
+          "name": "말풍선",
+          "filename": "00_말풍선.png",
+          "x": 132,
+          "y": 724,
+          "width": 629,
+          "height": 452,
+          "detected_text": "합격할 것 같다",
+          "confidence": 0.9472905456335332,
+          "display_only": false
+        },
+        {
+          "id": 1,
+          "name": "조금만 하면 합격할 것 같다",
+          "filename": "01_조금만_하면_합격할_것_같다.png",
+          "x": 132,
+          "y": 724,
+          "width": 629,
+          "height": 452,
+          "detected_text": "합격할 것 같다",
+          "confidence": 0.9472905456335332,
+          "display_only": false
+        },
+        {
+          "id": 2,
+          "name": "말풍선",
+          "filename": "02_말풍선.png",
+          "x": 1142,
+          "y": 365,
+          "width": 649,
+          "height": 450,
+          "detected_text": "억울해 미치계다",
+          "confidence": 0.3544632450710612,
+          "display_only": false
+        },
+        {
+          "id": 3,
+          "name": "시험 안 보면 억울해 미치겠다",
+          "filename": "03_시험_안_보면_억울해_미치겠다.png",
+          "x": 1142,
+          "y": 365,
+          "width": 649,
+          "height": 450,
+          "detected_text": "억울해 미치계다",
+          "confidence": 0.3544632450710612,
+          "display_only": false
+        },
+        {
+          "id": 4,
+          "name": "말풍선",
+          "filename": "04_말풍선.png",
+          "x": 507,
+          "y": 1948,
+          "width": 1326,
+          "height": 291,
+          "detected_text": "물론 이 선택올",
+          "confidence": 0.7056874039924922,
+          "display_only": false
+        },
+        {
+          "id": 5,
+          "name": "물론 이 선택을  어리석다 욕하는 이들도 있을 것이다",
+          "filename": "05_물론_이_선택을_어리석다_욕하는_이들도_있을_것이다.png",
+          "x": 507,
+          "y": 1948,
+          "width": 1326,
+          "height": 291,
+          "detected_text": "물론 이 선택올",
+          "confidence": 0.7056874039924922,
+          "display_only": false
+        },
+        {
+          "id": 6,
+          "name": "말풍선",
+          "filename": "06_말풍선.png",
+          "x": 81,
+          "y": 105,
+          "width": 933,
+          "height": 269,
+          "detected_text": "마지막으로 딱 한 번",
+          "confidence": 0.8564163180216338,
+          "display_only": false
+        },
+        {
+          "id": 7,
+          "name": "마지막으로 딱 한 번 시험을 보기로 결정했다",
+          "filename": "07_마지막으로_딱_한_번_시험을_보기로_결정했다.png",
+          "x": 81,
+          "y": 105,
+          "width": 933,
+          "height": 269,
+          "detected_text": "마지막으로 딱 한 번",
+          "confidence": 0.8564163180216338,
+          "display_only": false
+        }
+      ]
+    },
+    {
+      "panel": "14.3년간 취준생_29살 공시 실패 인생 망했나요_004",
+      "width": 1920,
+      "height": 2400,
+      "detected_regions": 3,
+      "extracted_layers": [
+        {
+          "id": 0,
+          "name": "말풍선",
+          "filename": "00_말풍선.png",
+          "x": 154,
+          "y": 654,
+          "width": 452,
+          "height": 400,
+          "detected_text": "대학입학",
+          "confidence": 0.9988224506378174,
+          "display_only": false
+        },
+        {
+          "id": 1,
+          "name": "Age : 20 대학입학",
+          "filename": "01_Age_20_대학입학.png",
+          "x": 154,
+          "y": 654,
+          "width": 452,
+          "height": 400,
+          "detected_text": "대학입학",
+          "confidence": 0.9988224506378174,
+          "display_only": false
+        }
+      ]
+    },
+    {
+      "panel": "14.3년간 취준생_29살 공시 실패 인생 망했나요_005",
+      "width": 1920,
+      "height": 2400,
+      "detected_regions": 6,
+      "extracted_layers": [
+        {
+          "id": 0,
+          "name": "말풍선",
+          "filename": "00_말풍선.png",
+          "x": 91,
+          "y": 1242,
+          "width": 545,
+          "height": 273,
+          "detected_text": "망쾌네",
+          "confidence": 0.3830331535905757,
+          "display_only": false
+        },
+        {
+          "id": 1,
+          "name": "저거 망했네",
+          "filename": "01_저거_망했네.png",
+          "x": 91,
+          "y": 1242,
+          "width": 545,
+          "height": 273,
+          "detected_text": "망쾌네",
+          "confidence": 0.3830331535905757,
+          "display_only": false
+        },
+        {
+          "id": 2,
+          "name": "말풍선",
+          "filename": "02_말풍선.png",
+          "x": 1018,
+          "y": 488,
+          "width": 822,
+          "height": 420,
+          "detected_text": "아직도 취직올 못해?",
+          "confidence": 0.7088559266514571,
+          "display_only": false
+        },
+        {
+          "id": 3,
+          "name": "그 나이 먹고 아직도 취직을 못해?",
+          "filename": "03_그_나이_먹고_아직도_취직을_못해_.png",
+          "x": 1018,
+          "y": 488,
+          "width": 822,
+          "height": 420,
+          "detected_text": "아직도 취직올 못해?",
+          "confidence": 0.7088559266514571,
+          "display_only": false
+        },
+        {
+          "id": 4,
+          "name": "말풍선",
+          "filename": "04_말풍선.png",
+          "x": 81,
+          "y": 105,
+          "width": 1592,
+          "height": 279,
+          "detected_text": "바로 망캐 취급 당하는 줄 알앉다",
+          "confidence": 0.37578567945734803,
+          "display_only": false
+        },
+        {
+          "id": 5,
+          "name": "그런데 적정 레벨에 퀘스트를 깨지 못한다? 바로 망캐 취급 당하는 줄 알았다",
+          "filename": "05_그런데_적정_레벨에_퀘스트를_깨지_못한다_바로_망캐_취급_당하는_줄_알았다.png",
+          "x": 81,
+          "y": 105,
+          "width": 1592,
+          "height": 279,
+          "detected_text": "바로 망캐 취급 당하는 줄 알앉다",
+          "confidence": 0.37578567945734803,
+          "display_only": false
+        }
+      ]
+    },
+    {
+      "panel": "14.3년간 취준생_29살 공시 실패 인생 망했나요_006",
+      "width": 1920,
+      "height": 2400,
+      "detected_regions": 9,
+      "extracted_layers": [
+        {
+          "id": 0,
+          "name": "말풍선",
+          "filename": "00_말풍선.png",
+          "x": 97,
+          "y": 104,
+          "width": 1255,
+          "height": 284,
+          "detected_text": "그러면 아름수까지 공시만 보고",
+          "confidence": 0.33743107858952753,
+          "display_only": false
+        },
+        {
+          "id": 1,
+          "name": "그러면 아홉수까지 공시만 보고 취준도 못한 저는 망캐인걸까요?",
+          "filename": "01_그러면_아홉수까지_공시만_보고_취준도_못한_저는_망캐인걸까요_.png",
+          "x": 97,
+          "y": 104,
+          "width": 1255,
+          "height": 284,
+          "detected_text": "그러면 아름수까지 공시만 보고",
+          "confidence": 0.33743107858952753,
+          "display_only": false
+        }
+      ]
+    },
+    {
+      "panel": "14.3년간 취준생_29살 공시 실패 인생 망했나요_007",
+      "width": 1920,
+      "height": 2400,
+      "detected_regions": 9,
+      "extracted_layers": [
+        {
+          "id": 0,
+          "name": "말풍선",
+          "filename": "00_말풍선.png",
+          "x": 240,
+          "y": 1530,
+          "width": 576,
+          "height": 311,
+          "detected_text": "5년 이상",
+          "confidence": 0.8739231836885742,
+          "display_only": false
+        },
+        {
+          "id": 1,
+          "name": "AGE : 3X",
+          "filename": "01_AGE_3X.png",
+          "x": 240,
+          "y": 1530,
+          "width": 576,
+          "height": 311,
+          "detected_text": "5년 이상",
+          "confidence": 0.8739231836885742,
+          "display_only": false
+        },
+        {
+          "id": 2,
+          "name": "말풍선",
+          "filename": "02_말풍선.png",
+          "x": 1046,
+          "y": 1534,
+          "width": 703,
+          "height": 331,
+          "detected_text": "사기업에서",
+          "confidence": 0.9722308532990526,
+          "display_only": false
+        },
+        {
+          "id": 3,
+          "name": "사기업에서 공공기관 이직",
+          "filename": "03_사기업에서_공공기관_이직.png",
+          "x": 1046,
+          "y": 1534,
+          "width": 703,
+          "height": 331,
+          "detected_text": "사기업에서",
+          "confidence": 0.9722308532990526,
+          "display_only": false
+        },
+        {
+          "id": 4,
+          "name": "말풍선",
+          "filename": "04_말풍선.png",
+          "x": 612,
+          "y": 1955,
+          "width": 1198,
+          "height": 281,
+          "detected_text": "장수생 이직 등 여러 사유로",
+          "confidence": 0.8837303055461674,
+          "display_only": false
+        },
+        {
+          "id": 5,
+          "name": "장수생, 이직 등 여러 사유로 다양한 나이대 합격자들 존재함",
+          "filename": "05_장수생,_이직_등_여러_사유로_다양한_나이대_합격자들_존재함.png",
+          "x": 612,
+          "y": 1955,
+          "width": 1198,
+          "height": 281,
+          "detected_text": "장수생 이직 등 여러 사유로",
+          "confidence": 0.8837303055461674,
+          "display_only": false
+        },
+        {
+          "id": 6,
+          "name": "말풍선",
+          "filename": "06_말풍선.png",
+          "x": 81,
+          "y": 105,
+          "width": 1333,
+          "height": 264,
+          "detected_text": "먼저 공공기관  공무원 합격자 중",
+          "confidence": 0.582083650119088,
+          "display_only": false
+        },
+        {
+          "id": 7,
+          "name": "먼저 공공기관, 공무원 합격자 중  나이 많은 분들 찾기는 어렵지 않다",
+          "filename": "07_먼저_공공기관,_공무원_합격자_중_나이_많은_분들_찾기는_어렵지_않다.png",
+          "x": 81,
+          "y": 105,
+          "width": 1333,
+          "height": 264,
+          "detected_text": "먼저 공공기관  공무원 합격자 중",
+          "confidence": 0.582083650119088,
+          "display_only": false
+        }
+      ]
+    },
+    {
+      "panel": "14.3년간 취준생_29살 공시 실패 인생 망했나요_008",
+      "width": 1920,
+      "height": 2400,
+      "detected_regions": 9,
+      "extracted_layers": [
+        {
+          "id": 0,
+          "name": "말풍선",
+          "filename": "00_말풍선.png",
+          "x": 119,
+          "y": 1331,
+          "width": 759,
+          "height": 488,
+          "detected_text": "전 직장과 무관한",
+          "confidence": 0.8958601852802345,
+          "display_only": false
+        },
+        {
+          "id": 1,
+          "name": "전 직장과 무관한 사기업에  다니고 있습니다",
+          "filename": "01_전_직장과_무관한_사기업에_다니고_있습니다.png",
+          "x": 119,
+          "y": 1331,
+          "width": 759,
+          "height": 488,
+          "detected_text": "전 직장과 무관한",
+          "confidence": 0.8958601852802345,
+          "display_only": false
+        },
+        {
+          "id": 2,
+          "name": "말풍선",
+          "filename": "02_말풍선.png",
+          "x": 139,
+          "y": 1976,
+          "width": 1690,
+          "height": 263,
+          "detected_text": "(취준 3년, 재직 7년 재취준 7년)",
+          "confidence": 0.5652789728638912,
+          "display_only": false
+        },
+        {
+          "id": 3,
+          "name": "그래서 저는 취준이 무려 5년인 신입인셈이죠:) (취준 3년, 재직 1년, 재취준 1년)  ",
+          "filename": "03_그래서_저는_취준이_무려_5년인_신입인셈이죠_)_(취준_3년,_재직_1년,_재취준_1년)_.png",
+          "x": 139,
+          "y": 1976,
+          "width": 1690,
+          "height": 263,
+          "detected_text": "(취준 3년, 재직 7년 재취준 7년)",
+          "confidence": 0.5652789728638912,
+          "display_only": false
+        },
+        {
+          "id": 4,
+          "name": "말풍선",
+          "filename": "04_말풍선.png",
+          "x": 81,
+          "y": 105,
+          "width": 1722,
+          "height": 284,
+          "detected_text": "반대로 공시록 포기하거나 중간에 퇴사틀 해서",
+          "confidence": 0.35391378473086954,
+          "display_only": false
+        },
+        {
+          "id": 5,
+          "name": "반대로 공시를 포기하거나, 중간에 퇴사를 해서 새로운 길을 개척하는 경우도 있다 ",
+          "filename": "05_반대로_공시를_포기하거나,_중간에_퇴사를_해서_새로운_길을_개척하는_경우도_있다_.png",
+          "x": 81,
+          "y": 105,
+          "width": 1722,
+          "height": 284,
+          "detected_text": "반대로 공시록 포기하거나 중간에 퇴사틀 해서",
+          "confidence": 0.35391378473086954,
+          "display_only": false
+        }
+      ]
+    },
+    {
+      "panel": "14.3년간 취준생_29살 공시 실패 인생 망했나요_009",
+      "width": 1920,
+      "height": 2400,
+      "detected_regions": 7,
+      "extracted_layers": [
+        {
+          "id": 0,
+          "name": "말풍선",
+          "filename": "00_말풍선.png",
+          "x": 439,
+          "y": 2073,
+          "width": 1371,
+          "height": 163,
+          "detected_text": "충분히 고생한 걸 알고 있으니 말이다",
+          "confidence": 0.6417134480997294,
+          "display_only": false
+        },
+        {
+          "id": 1,
+          "name": "충분히 고생한 걸 알고 있으니 말이다",
+          "filename": "01_충분히_고생한_걸_알고_있으니_말이다.png",
+          "x": 439,
+          "y": 2073,
+          "width": 1371,
+          "height": 163,
+          "detected_text": "충분히 고생한 걸 알고 있으니 말이다",
+          "confidence": 0.6417134480997294,
+          "display_only": false
+        },
+        {
+          "id": 2,
+          "name": "말풍선",
+          "filename": "02_말풍선.png",
+          "x": 80,
+          "y": 102,
+          "width": 1613,
+          "height": 306,
+          "detected_text": "그러니 취준 공시 실패로 남과 비교하고",
+          "confidence": 0.8165945340656114,
+          "display_only": false
+        },
+        {
+          "id": 3,
+          "name": "그러니 취준, 공시 실패로 남과 비교하고  자책하면서 나를 깎아내리지 않았으면 한다 ",
+          "filename": "03_그러니_취준,_공시_실패로_남과_비교하고_자책하면서_나를_깎아내리지_않았으면_한다_.png",
+          "x": 80,
+          "y": 102,
+          "width": 1613,
+          "height": 306,
+          "detected_text": "그러니 취준 공시 실패로 남과 비교하고",
+          "confidence": 0.8165945340656114,
+          "display_only": false
+        }
+      ]
+    },
+    {
+      "panel": "14.3년간 취준생_29살 공시 실패 인생 망했나요_010",
+      "width": 1920,
+      "height": 2400,
+      "detected_regions": 10,
+      "extracted_layers": [
+        {
+          "id": 0,
+          "name": "말풍선",
+          "filename": "00_말풍선.png",
+          "x": 75,
+          "y": 1257,
+          "width": 711,
+          "height": 518,
+          "detected_text": "계실 것 같은데요",
+          "confidence": 0.700742602768816,
+          "display_only": false
+        },
+        {
+          "id": 1,
+          "name": "장수 끝에  합격하신 분 들 계실 것 같은데요  ",
+          "filename": "01_장수_끝에_합격하신_분_들_계실_것_같은데요_.png",
+          "x": 75,
+          "y": 1257,
+          "width": 711,
+          "height": 518,
+          "detected_text": "계실 것 같은데요",
+          "confidence": 0.700742602768816,
+          "display_only": false
+        },
+        {
+          "id": 2,
+          "name": "말풍선",
+          "filename": "02_말풍선.png",
+          "x": 1010,
+          "y": 421,
+          "width": 812,
+          "height": 360,
+          "detected_text": "공시틀 그만 두고",
+          "confidence": 0.5704599558051144,
+          "display_only": false
+        },
+        {
+          "id": 3,
+          "name": "공시를 그만 두고 다른 길을 가시거나",
+          "filename": "03_공시를_그만_두고_다른_길을_가시거나.png",
+          "x": 1010,
+          "y": 421,
+          "width": 812,
+          "height": 360,
+          "detected_text": "공시틀 그만 두고",
+          "confidence": 0.5704599558051144,
+          "display_only": false
+        },
+        {
+          "id": 4,
+          "name": "말풍선",
+          "filename": "04_말풍선.png",
+          "x": 81,
+          "y": 105,
+          "width": 1351,
+          "height": 277,
+          "detected_text": "대기만성이라는 말이 있으며",
+          "confidence": 0.3983862600850823,
+          "display_only": false
+        },
+        {
+          "id": 5,
+          "name": "대기만성이라는 말이 있으며 삶의 방향이 다른 사람이 많다",
+          "filename": "05_대기만성이라는_말이_있으며_삶의_방향이_다른_사람이_많다.png",
+          "x": 81,
+          "y": 105,
+          "width": 1351,
+          "height": 277,
+          "detected_text": "대기만성이라는 말이 있으며",
+          "confidence": 0.3983862600850823,
+          "display_only": false
+        }
+      ]
+    },
+    {
+      "panel": "14.3년간 취준생_29살 공시 실패 인생 망했나요_011",
+      "width": 1920,
+      "height": 2400,
+      "detected_regions": 5,
+      "extracted_layers": [
+        {
+          "id": 0,
+          "name": "말풍선",
+          "filename": "00_말풍선.png",
+          "x": 75,
+          "y": 682,
+          "width": 774,
+          "height": 444,
+          "detected_text": "점심 먹고 싶으면",
+          "confidence": 0.5308474716636195,
+          "display_only": false
+        },
+        {
+          "id": 1,
+          "name": "점심 먹고 싶으면 12시까지 오고",
+          "filename": "01_점심_먹고_싶으면_12시까지_오고.png",
+          "x": 75,
+          "y": 682,
+          "width": 774,
+          "height": 444,
+          "detected_text": "점심 먹고 싶으면",
+          "confidence": 0.5308474716636195,
+          "display_only": false
+        },
+        {
+          "id": 2,
+          "name": "말풍선",
+          "filename": "02_말풍선.png",
+          "x": 1127,
+          "y": 417,
+          "width": 705,
+          "height": 460,
+          "detected_text": "전문가가 특강한다",
+          "confidence": 0.6761109799119901,
+          "display_only": false
+        },
+        {
+          "id": 3,
+          "name": "UI/UX  전문가가 특강한다",
+          "filename": "03_UI_UX_전문가가_특강한다.png",
+          "x": 1127,
+          "y": 417,
+          "width": 705,
+          "height": 460,
+          "detected_text": "전문가가 특강한다",
+          "confidence": 0.6761109799119901,
+          "display_only": false
+        },
+        {
+          "id": 4,
+          "name": "말풍선",
+          "filename": "04_말풍선.png",
+          "x": 385,
+          "y": 1948,
+          "width": 1448,
+          "height": 291,
+          "detected_text": "이번주 토요일 모집",
+          "confidence": 0.9985617185953374,
+          "display_only": false
+        },
+        {
+          "id": 5,
+          "name": "이번주 토요일 모집 6월 7일(토) 14시까지 강남으로 집합",
+          "filename": "05_이번주_토요일_모집_6월_7일(토)_14시까지_강남으로_집합.png",
+          "x": 385,
+          "y": 1948,
+          "width": 1448,
+          "height": 291,
+          "detected_text": "이번주 토요일 모집",
+          "confidence": 0.9985617185953374,
+          "display_only": false
+        }
+      ]
+    }
+  ]
+}

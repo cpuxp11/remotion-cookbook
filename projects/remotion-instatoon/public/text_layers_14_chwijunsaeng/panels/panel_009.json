@@ -1,0 +1,54 @@
+{
+  "panel": "14.3년간 취준생_29살 공시 실패 인생 망했나요_009",
+  "panel_num": 9,
+  "width": 1920,
+  "height": 2400,
+  "is_static": false,
+  "is_skipped": false,
+  "dialogues": [
+    {
+      "text": "그러니 취준, 공시 실패로 남과 비교하고  자책하면서 나를 깎아내리지 않았으면 한다",
+      "font": "SeoulNamsanCL",
+      "font_size": 96.0,
+      "x": 122,
+      "y": 151,
+      "width": 1493,
+      "height": 205,
+      "type": "narration",
+      "id": 0
+    },
+    {
+      "text": "충분히 고생한거 알고 있으니까",
+      "font": "KoPubWorldDotumBold",
+      "font_size": 83.0,
+      "x": 1192,
+      "y": 542,
+      "width": 455,
+      "height": 275,
+      "type": "dialogue",
+      "id": 1
+    },
+    {
+      "text": "잘 해내고 있으니 힘 내라고!",
+      "font": "KoPubWorldDotumBold",
+      "font_size": 83.0,
+      "x": 1245,
+      "y": 648,
+      "width": 328,
+      "height": 273,
+      "type": "dialogue",
+      "id": 2
+    },
+    {
+      "text": "충분히 고생한 걸 알고 있으니 말이다",
+      "font": "SeoulNamsanCL",
+      "font_size": 96.0,
+      "x": 470,
+      "y": 2106,
+      "width": 1286,
+      "height": 90,
+      "type": "narration",
+      "id": 3
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "panels": [
+    {
+      "panel": "불합격후가장힘든순간_001",
+      "bubbles": []
+    },
+    {
+      "panel": "불합격후가장힘든순간_002",
+      "bubbles": [
+        {
+          "id": 20,
+          "text": "불합격 단어는 보기만 해도 물에 빠진 것 마냥 숨이 턱 막힌다",
+          "audio_file": "불합격후가장힘든순간_002_20.mp3",
+          "duration_seconds": 3.944489795918367,
+          "duration_frames": 118
+        }
+      ]
+    },
+    {
+      "panel": "불합격후가장힘든순간_003",
+      "bubbles": [
+        {
+          "id": 24,
+          "text": "특히나 최종 면접에서 떨어지면 충격이 배가 되는데",
+          "audio_file": "불합격후가장힘든순간_003_24.mp3",
+          "duration_seconds": 3.0040816326530613,
+          "duration_frames": 90
+        },
+        {
+          "id": 23,
+          "text": "합격을 눈 앞에서 놓쳐버려 다시 처음부터 준비해야 하기 때문이다",
+          "audio_file": "불합격후가장힘든순간_003_23.mp3",
+          "duration_seconds": 3.996734693877551,
+          "duration_frames": 119
+        }
+      ]
+    },
+    {
+      "panel": "불합격후가장힘든순간_004",
+      "bubbles": [
+        {
+          "id": 27,
+          "text": "나는 불합격을 선고 받을 때 마다 주변을 산책했다",
+          "audio_file": "불합격후가장힘든순간_004_27.mp3",
+          "duration_seconds": 3.422040816326531,
+          "duration_frames": 102
+        }
+      ]
+    },
+    {
+      "panel": "불합격후가장힘든순간_005",
+      "bubbles": [
+        {
+          "id": 24,
+          "text": "산책은 여러번 불합격을 하면서 습득한 나만의 스트레스 관리법이었다",
+          "audio_file": "불합격후가장힘든순간_005_24.mp3",
+          "duration_seconds": 4.41469387755102,
+          "duration_frames": 132
+        }
+      ]
+    },
+    {
+      "panel": "불합격후가장힘든순간_006",
+      "bubbles": [
+        {
+          "id": 22,
+          "text": "하지만 몇 번을 시험에 떨어져도 익숙하지 않은 순간이 있는데",
+          "audio_file": "불합격후가장힘든순간_006_22.mp3",
+          "duration_seconds": 3.7877551020408164,
+          "duration_frames": 113
+        },
+        {
+          "id": 23,
+          "text": "혹시 시험 결과는 나왔니?",
+          "audio_file": "불합격후가장힘든순간_006_23.mp3",
+          "duration_seconds": 1.6718367346938776,
+          "duration_frames": 50
+        }
+      ]
+    },
+    {
+      "panel": "불합격후가장힘든순간_007",
+      "bubbles": [
+        {
+          "id": 22,
+          "text": "바로 부모님께 불합격 소식을 전하는 일이다",
+          "audio_file": "불합격후가장힘든순간_007_22.mp3",
+          "duration_seconds": 2.5338775510204083,
+          "duration_frames": 76
+        },
+        {
+          "id": 19,
+          "text": "엄마 미안…",
+          "audio_file": "불합격후가장힘든순간_007_19.mp3",
+          "duration_seconds": 0.966530612244898,
+          "duration_frames": 28
+        },
+        {
+          "id": 18,
+          "text": "나 또 떨어졌어",
+          "audio_file": "불합격후가장힘든순간_007_18.mp3",
+          "duration_seconds": 1.0971428571428572,
+          "duration_frames": 32
+        }
+      ]
+    },
+    {
+      "panel": "불합격후가장힘든순간_008",
+      "bubbles": [
+        {
+          "id": 23,
+          "text": "미안할게 뭐가 있어",
+          "audio_file": "불합격후가장힘든순간_008_23.mp3",
+          "duration_seconds": 1.253877551020408,
+          "duration_frames": 37
+        },
+        {
+          "id": 24,
+          "text": "시험 보느라 많이 힘들었지?",
+          "audio_file": "불합격후가장힘든순간_008_24.mp3",
+          "duration_seconds": 1.8024489795918368,
+          "duration_frames": 54
+        }
+      ]
+    },
+    {
+      "panel": "불합격후가장힘든순간_009",
+      "bubbles": [
+        {
+          "id": 23,
+          "text": "맛있는 거 해놓을테니까",
+          "audio_file": "불합격후가장힘든순간_009_23.mp3",
+          "duration_seconds": 1.4889795918367348,
+          "duration_frames": 44
+        },
+        {
+          "id": 24,
+          "text": "얼른 집에 와 알겠지?",
+          "audio_file": "불합격후가장힘든순간_009_24.mp3",
+          "duration_seconds": 1.436734693877551,
+          "duration_frames": 43
+        }
+      ]
+    },
+    {
+      "panel": "불합격후가장힘든순간_010",
+      "bubbles": [
+        {
+          "id": 36,
+          "text": "나는 알겠다고 대답했다",
+          "audio_file": "불합격후가장힘든순간_010_36.mp3",
+          "duration_seconds": 1.6979591836734693,
+          "duration_frames": 50
+        },
+        {
+          "id": 35,
+          "text": "그럼에도 나는 하루 종일 걸었고 저녁 늦게서야 집에 올 수 있었다",
+          "audio_file": "불합격후가장힘든순간_010_35.mp3",
+          "duration_seconds": 4.022857142857143,
+          "duration_frames": 120
+        }
+      ]
+    }
+  ]
+}

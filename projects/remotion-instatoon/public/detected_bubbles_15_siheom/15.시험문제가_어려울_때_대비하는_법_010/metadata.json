@@ -1,0 +1,68 @@
+{
+  "panel": "15.시험문제가 어려울 때 대비하는 법_010",
+  "width": 1920,
+  "height": 2400,
+  "detected_regions": 7,
+  "extracted_layers": [
+    {
+      "id": 0,
+      "name": "하얗게 불태웠어",
+      "filename": "00_하얗게_불태웠어.png",
+      "x": 240,
+      "y": 639,
+      "width": 490,
+      "height": 279,
+      "detected_text": "하음게",
+      "confidence": 0.5797674095848082,
+      "display_only": false
+    },
+    {
+      "id": 1,
+      "name": "말풍선",
+      "filename": "01_말풍선.png",
+      "x": 758,
+      "y": 1977,
+      "width": 1062,
+      "height": 272,
+      "detected_text": "이제 필기 결과틀",
+      "confidence": 0.5669695830928079,
+      "display_only": false
+    },
+    {
+      "id": 2,
+      "name": "이제 필기 결과를  기다리는 일만 남았다(계속)",
+      "filename": "02_이제_필기_결과를_기다리는_일만_남았다(계속).png",
+      "x": 758,
+      "y": 1977,
+      "width": 1062,
+      "height": 272,
+      "detected_text": "이제 필기 결과틀",
+      "confidence": 0.5669695830928079,
+      "display_only": false
+    },
+    {
+      "id": 3,
+      "name": "말풍선",
+      "filename": "03_말풍선.png",
+      "x": 81,
+      "y": 105,
+      "width": 1327,
+      "height": 262,
+      "detected_text": "그렇게 내 마지막 필기 시험은",
+      "confidence": 0.7267510198602489,
+      "display_only": false
+    },
+    {
+      "id": 4,
+      "name": "그렇게 내 마지막 필기 시험은 모든 것을 불태우고 마무리 되었다",
+      "filename": "04_그렇게_내_마지막_필기_시험은_모든_것을_불태우고_마무리_되었다.png",
+      "x": 81,
+      "y": 105,
+      "width": 1327,
+      "height": 262,
+      "detected_text": "그렇게 내 마지막 필기 시험은",
+      "confidence": 0.7267510198602489,
+      "display_only": false
+    }
+  ]
+}

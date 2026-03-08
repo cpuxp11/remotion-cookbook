@@ -1,0 +1,373 @@
+{
+  "total_panels": 10,
+  "panels": [
+    {
+      "panel": "13.3년간 취준생_공시 포기를 못한 이유_001",
+      "width": 1920,
+      "height": 2400,
+      "detected_regions": 3,
+      "extracted_layers": [
+        {
+          "id": 0,
+          "name": "3년간 취준생 그게 제 직업이었습니다 (3년간 공시 포기 못한 이유)",
+          "filename": "00_3년간_취준생_그게_제_직업이었습니다_(3년간_공시_포기_못한_이유).png",
+          "x": 75,
+          "y": 397,
+          "width": 1771,
+          "height": 646,
+          "detected_text": "3년간 취준생",
+          "confidence": 0.8600192796814292,
+          "display_only": false
+        }
+      ]
+    },
+    {
+      "panel": "13.3년간 취준생_공시 포기를 못한 이유_002",
+      "width": 1920,
+      "height": 2400,
+      "detected_regions": 7,
+      "extracted_layers": [
+        {
+          "id": 0,
+          "name": "그동안 뭐하셨는지 말해 주시겠어요?",
+          "filename": "00_그동안_뭐하셨는지_말해_주시겠어요_.png",
+          "x": 116,
+          "y": 1399,
+          "width": 765,
+          "height": 526,
+          "detected_text": "말해 주시계어요?",
+          "confidence": 0.6210874861052514,
+          "display_only": false
+        },
+        {
+          "id": 1,
+          "name": "공백기가 2년이 되네요?",
+          "filename": "01_공백기가_2년이_되네요_.png",
+          "x": 1086,
+          "y": 455,
+          "width": 674,
+          "height": 454,
+          "detected_text": "2년이 되네요?",
+          "confidence": 0.7502124518079014,
+          "display_only": false
+        },
+        {
+          "id": 2,
+          "name": "공시에 지친 나는  사기업 면접을 본 적이 있었다",
+          "filename": "02_공시에_지친_나는_사기업_면접을_본_적이_있었다.png",
+          "x": 81,
+          "y": 105,
+          "width": 1115,
+          "height": 271,
+          "detected_text": "공시에 지친 나는",
+          "confidence": 0.9657059730543054,
+          "display_only": false
+        }
+      ]
+    },
+    {
+      "panel": "13.3년간 취준생_공시 포기를 못한 이유_003",
+      "width": 1920,
+      "height": 2400,
+      "detected_regions": 10,
+      "extracted_layers": [
+        {
+          "id": 0,
+          "name": "이를 통해 목표 설정 역량을 키울 수 있었습니다",
+          "filename": "00_이를_통해_목표_설정_역량을_키울_수_있었습니다.png",
+          "x": 1041,
+          "y": 1469,
+          "width": 793,
+          "height": 535,
+          "detected_text": "키울 수 있없습니다",
+          "confidence": 0.797428488355802,
+          "display_only": false
+        },
+        {
+          "id": 1,
+          "name": "이때 나는 공백기 동안 헛되게 시간을 쓰지 않았음을 증명해야 했다",
+          "filename": "01_이때_나는_공백기_동안_헛되게_시간을_쓰지_않았음을_증명해야_했다.png",
+          "x": 81,
+          "y": 105,
+          "width": 1625,
+          "height": 274,
+          "detected_text": "이때 나는 공백기 동안",
+          "confidence": 0.8817039551508522,
+          "display_only": false
+        }
+      ]
+    },
+    {
+      "panel": "13.3년간 취준생_공시 포기를 못한 이유_004",
+      "width": 1920,
+      "height": 2400,
+      "detected_regions": 5,
+      "extracted_layers": [
+        {
+          "id": 0,
+          "name": "*실제 면접에서 받은 질문",
+          "filename": "00__실제_면접에서_받은_질문.png",
+          "x": 818,
+          "y": 2073,
+          "width": 992,
+          "height": 163,
+          "detected_text": "'실제 면접에서 받은 질문",
+          "confidence": 0.8790605675210956,
+          "display_only": true
+        },
+        {
+          "id": 1,
+          "name": "하지만 공백기를 증명하기란 쉽지 않았다",
+          "filename": "01_하지만_공백기를_증명하기란_쉽지_않았다.png",
+          "x": 81,
+          "y": 105,
+          "width": 1475,
+          "height": 182,
+          "detected_text": "하지만 공백기틀 증명하기란 쉽지 않앉다",
+          "confidence": 0.36554579271957166,
+          "display_only": false
+        }
+      ]
+    },
+    {
+      "panel": "13.3년간 취준생_공시 포기를 못한 이유_005",
+      "width": 1920,
+      "height": 2400,
+      "detected_regions": 7,
+      "extracted_layers": [
+        {
+          "id": 0,
+          "name": "실제로 밥만 축내는 놈이라고 나 자신을 비하하기도 했다",
+          "filename": "00_실제로_밥만_축내는_놈이라고_나_자신을_비하하기도_했다.png",
+          "x": 674,
+          "y": 1960,
+          "width": 1139,
+          "height": 279,
+          "detected_text": "실제로 밥만 축내는 높이라고",
+          "confidence": 0.6613900765766862,
+          "display_only": false
+        },
+        {
+          "id": 1,
+          "name": "그렇게 안그래도 없던 자존감이 더 바닥을 기게 되었다",
+          "filename": "01_그렇게_안그래도_없던_자존감이_더_바닥을_기게_되었다.png",
+          "x": 81,
+          "y": 105,
+          "width": 1233,
+          "height": 267,
+          "detected_text": "그렇게 안그래도 없단 자존감이",
+          "confidence": 0.7864267211859968,
+          "display_only": false
+        }
+      ]
+    },
+    {
+      "panel": "13.3년간 취준생_공시 포기를 못한 이유_006",
+      "width": 1920,
+      "height": 2400,
+      "detected_regions": 8,
+      "extracted_layers": [
+        {
+          "id": 0,
+          "name": "공시는 시험을 위한 시험이라 공부 자체로 남는게 부족하다 ",
+          "filename": "00_공시는_시험을_위한_시험이라_공부_자체로_남는게_부족하다_.png",
+          "x": 81,
+          "y": 105,
+          "width": 1156,
+          "height": 293,
+          "detected_text": "공시는 시험올 위한 시험이라",
+          "confidence": 0.4536684464273852,
+          "display_only": false
+        }
+      ]
+    },
+    {
+      "panel": "13.3년간 취준생_공시 포기를 못한 이유_007",
+      "width": 1920,
+      "height": 2400,
+      "detected_regions": 9,
+      "extracted_layers": [
+        {
+          "id": 0,
+          "name": "곧 있으면 3년차잖아",
+          "filename": "00_곧_있으면_3년차잖아.png",
+          "x": 163,
+          "y": 1004,
+          "width": 589,
+          "height": 324,
+          "detected_text": "곧 있으면",
+          "confidence": 0.9179152645469216,
+          "display_only": false
+        },
+        {
+          "id": 1,
+          "name": "왜 벌써 2년 지나가 있지?",
+          "filename": "01_왜_벌써_2년_지나가_있지_.png",
+          "x": 1111,
+          "y": 452,
+          "width": 652,
+          "height": 450,
+          "detected_text": "2년 지나가 있지?",
+          "confidence": 0.6564850362753112,
+          "display_only": false
+        },
+        {
+          "id": 2,
+          "name": "공시 준비하는 시간도 순식간에 지나가 어느순간 장수생이 되어 있다",
+          "filename": "02_공시_준비하는_시간도_순식간에_지나가_어느순간_장수생이_되어_있다.png",
+          "x": 81,
+          "y": 105,
+          "width": 1405,
+          "height": 276,
+          "detected_text": "공시 준비하는 시간도 순식간에 지나가",
+          "confidence": 0.7824146021119933,
+          "display_only": false
+        }
+      ]
+    },
+    {
+      "panel": "13.3년간 취준생_공시 포기를 못한 이유_008",
+      "width": 1920,
+      "height": 2400,
+      "detected_regions": 6,
+      "extracted_layers": [
+        {
+          "id": 0,
+          "name": "@noon.oji",
+          "filename": "00_@noon.oji.png",
+          "x": 1386,
+          "y": 2253,
+          "width": 436,
+          "height": 95,
+          "detected_text": "@@@@",
+          "confidence": 0.30310311913490295,
+          "display_only": false
+        },
+        {
+          "id": 1,
+          "name": "또 조금만 더 하면 점수가 합격권이기에 시험에 더욱 미련이 남을 수 밖에 없다",
+          "filename": "01_또_조금만_더_하면_점수가_합격권이기에_시험에_더욱_미련이_남을_수_밖에_없다.png",
+          "x": 81,
+          "y": 105,
+          "width": 1546,
+          "height": 273,
+          "detected_text": "또 조금만 더 하면 점수가 합격권이기에",
+          "confidence": 0.8484427480096891,
+          "display_only": false
+        }
+      ]
+    },
+    {
+      "panel": "13.3년간 취준생_공시 포기를 못한 이유_009",
+      "width": 1920,
+      "height": 2400,
+      "detected_regions": 4,
+      "extracted_layers": [
+        {
+          "id": 0,
+          "name": "공시 재도전",
+          "filename": "00_공시_재도전.png",
+          "x": 233,
+          "y": 462,
+          "width": 605,
+          "height": 224,
+          "detected_text": "공시 재도전",
+          "confidence": 0.9257621382758933,
+          "display_only": true
+        },
+        {
+          "id": 1,
+          "name": "공시 포기",
+          "filename": "01_공시_포기.png",
+          "x": 1154,
+          "y": 460,
+          "width": 577,
+          "height": 218,
+          "detected_text": "공시 포기",
+          "confidence": 0.9983887576200224,
+          "display_only": true
+        },
+        {
+          "id": 2,
+          "name": "공시 2년차때 나는 선택해야만 했다",
+          "filename": "02_공시_2년차때_나는_선택해야만_했다.png",
+          "x": 81,
+          "y": 105,
+          "width": 1443,
+          "height": 191,
+          "detected_text": "공시 2년차때 나는 선택해야만 햇다",
+          "confidence": 0.8587896676753891,
+          "display_only": false
+        }
+      ]
+    },
+    {
+      "panel": "13.3년간 취준생_공시 포기를 못한 이유_010",
+      "width": 1920,
+      "height": 2400,
+      "detected_regions": 16,
+      "extracted_layers": [
+        {
+          "id": 0,
+          "name": " 성공하면 워라밸 가능 그리고 정년 보장 하지만 매일 10시간씩 도서관에 가서 같은 책과 문제를 풀고 외워야 하며 실패시 잃는게 많음",
+          "filename": "00__성공하면_워라밸_가능_그리고_정년_보장_하지만_매일_10시간씩_도서관에_가서_같은_책과_문제를_풀고_외워야_하며_실패시_잃는게_많음.png",
+          "x": 310,
+          "y": 1230,
+          "width": 503,
+          "height": 476,
+          "detected_text": "하지만 매일 10시간씩",
+          "confidence": 0.7979641536878733,
+          "display_only": false
+        },
+        {
+          "id": 1,
+          "name": "공시 재도전",
+          "filename": "01_공시_재도전.png",
+          "x": 277,
+          "y": 726,
+          "width": 515,
+          "height": 164,
+          "detected_text": "공시 재도전",
+          "confidence": 0.9998923121934504,
+          "display_only": true
+        },
+        {
+          "id": 2,
+          "name": "공시 포기",
+          "filename": "02_공시_포기.png",
+          "x": 1141,
+          "y": 711,
+          "width": 586,
+          "height": 164,
+          "detected_text": "공시 포기",
+          "confidence": 0.9430126353505699,
+          "display_only": true
+        },
+        {
+          "id": 3,
+          "name": "시험을 포기할 것인지, 혹은 계속 볼 것인지...",
+          "filename": "03_시험을_포기할_것인지,_혹은_계속_볼_것인지....png",
+          "x": 81,
+          "y": 105,
+          "width": 1631,
+          "height": 164,
+          "detected_text": "시험올 포기할 것인지 혹은 계속 볼 것인지:",
+          "confidence": 0.5294429345413983,
+          "display_only": false
+        },
+        {
+          "id": 4,
+          "name": "다음화에 계속",
+          "filename": "04_다음화에_계속.png",
+          "x": 1223,
+          "y": 2055,
+          "width": 624,
+          "height": 164,
+          "detected_text": "다음화에 계속",
+          "confidence": 0.9288870601364803,
+          "display_only": false
+        }
+      ]
+    }
+  ]
+}

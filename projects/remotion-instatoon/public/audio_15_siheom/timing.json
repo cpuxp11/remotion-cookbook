@@ -1,0 +1,264 @@
+{
+  "panels": [
+    {
+      "panel": "001",
+      "bubbles": [
+        {
+          "id": 0,
+          "text": "하... X발",
+          "audio_file": "001_00.mp3",
+          "duration_seconds": 1.0187755102040816,
+          "duration_frames": 30
+        }
+      ]
+    },
+    {
+      "panel": "002",
+      "bubbles": [
+        {
+          "id": 0,
+          "text": "공시 3년차, 공시 결과와 상관 없이 이번 시험을 마지막으로 보기로 결심했다",
+          "audio_file": "002_00.mp3",
+          "duration_seconds": 4.493061224489796,
+          "duration_frames": 134
+        },
+        {
+          "id": 1,
+          "text": "이제부터 문제 푸셔도 됩니다",
+          "audio_file": "002_01.mp3",
+          "duration_seconds": 1.750204081632653,
+          "duration_frames": 52
+        },
+        {
+          "id": 2,
+          "text": "그래서인지 시험을 보는 마음가짐이 다를 수 밖에 없었다",
+          "audio_file": "002_02.mp3",
+          "duration_seconds": 2.690612244897959,
+          "duration_frames": 80
+        }
+      ]
+    },
+    {
+      "panel": "003",
+      "bubbles": [
+        {
+          "id": 0,
+          "text": "시험지를 펼쳤을 때 처음 시험을 봤을 때처럼 몸이 떨렸다",
+          "audio_file": "003_00.mp3",
+          "duration_seconds": 3.186938775510204,
+          "duration_frames": 95
+        },
+        {
+          "id": 1,
+          "text": "여기서 떨어지면 다음 기회는 없기 때문에",
+          "audio_file": "003_01.mp3",
+          "duration_seconds": 2.1681632653061222,
+          "duration_frames": 65
+        }
+      ]
+    },
+    {
+      "panel": "004",
+      "bubbles": [
+        {
+          "id": 0,
+          "text": "그런데 문제가 생겼다",
+          "audio_file": "004_00.mp3",
+          "duration_seconds": 1.28,
+          "duration_frames": 38
+        },
+        {
+          "id": 1,
+          "text": "와...",
+          "audio_file": "004_01.mp3",
+          "duration_seconds": 0.6008163265306122,
+          "duration_frames": 18
+        },
+        {
+          "id": 2,
+          "text": "이걸 풀라고?",
+          "audio_file": "004_02.mp3",
+          "duration_seconds": 1.0187755102040816,
+          "duration_frames": 30
+        },
+        {
+          "id": 3,
+          "text": "시험 문제 난이도가 극악이었다",
+          "audio_file": "004_03.mp3",
+          "duration_seconds": 1.6718367346938776,
+          "duration_frames": 50
+        }
+      ]
+    },
+    {
+      "panel": "005",
+      "bubbles": [
+        {
+          "id": 0,
+          "text": "흔들리던 불안이 잠잠해지자 그 빈자리에 집중이 들어섰다",
+          "audio_file": "005_00.mp3",
+          "duration_seconds": 3.422040816326531,
+          "duration_frames": 102
+        },
+        {
+          "id": 1,
+          "text": "내가 어려우면 다른 사람도 어렵다",
+          "audio_file": "005_01.mp3",
+          "duration_seconds": 1.6979591836734693,
+          "duration_frames": 50
+        },
+        {
+          "id": 2,
+          "text": "그러자 온전히 시험 문제를 푸는게 가능해졌다",
+          "audio_file": "005_02.mp3",
+          "duration_seconds": 2.5861224489795918,
+          "duration_frames": 77
+        }
+      ]
+    },
+    {
+      "panel": "006",
+      "bubbles": [
+        {
+          "id": 0,
+          "text": "그래서 시험 문제를 풀기 전부터 멘탈이 터져버렸다",
+          "audio_file": "006_00.mp3",
+          "duration_seconds": 2.873469387755102,
+          "duration_frames": 86
+        },
+        {
+          "id": 1,
+          "text": "시험 떨어지면 곧 서른인데 무경력인데 다른 곳 취업은 어떻게 해야 하는거지",
+          "audio_file": "006_01.mp3",
+          "duration_seconds": 4.911020408163266,
+          "duration_frames": 147
+        }
+      ]
+    },
+    {
+      "panel": "007",
+      "bubbles": [
+        {
+          "id": 0,
+          "text": "그때 내 귀에 ‘한 단어’가 들렸다",
+          "audio_file": "007_00.mp3",
+          "duration_seconds": 1.906938775510204,
+          "duration_frames": 57
+        },
+        {
+          "id": 1,
+          "text": "하... X발",
+          "audio_file": "007_01.mp3",
+          "duration_seconds": 1.0710204081632653,
+          "duration_frames": 32
+        },
+        {
+          "id": 2,
+          "text": "종이 넘기는 소리마저 잘 들리던 교실이라 저 단어가 또렷하게 귀에 박혔다",
+          "audio_file": "007_02.mp3",
+          "duration_seconds": 4.54530612244898,
+          "duration_frames": 136
+        }
+      ]
+    },
+    {
+      "panel": "008",
+      "bubbles": [
+        {
+          "id": 0,
+          "text": "멘탈이 박살난 수험생이 시험 난이도에 대해 극찬한 것이었다",
+          "audio_file": "008_00.mp3",
+          "duration_seconds": 3.7616326530612243,
+          "duration_frames": 112
+        },
+        {
+          "id": 1,
+          "text": "아니 시험 이거 어떻게 풀라는거야",
+          "audio_file": "008_01.mp3",
+          "duration_seconds": 1.6979591836734693,
+          "duration_frames": 50
+        },
+        {
+          "id": 2,
+          "text": "시험장에서 조용히 합니다",
+          "audio_file": "008_02.mp3",
+          "duration_seconds": 1.6718367346938776,
+          "duration_frames": 50
+        },
+        {
+          "id": 3,
+          "text": "중간에 감독관이 와서 수험생을 제지할 정도였음",
+          "audio_file": "008_03.mp3",
+          "duration_seconds": 2.873469387755102,
+          "duration_frames": 86
+        }
+      ]
+    },
+    {
+      "panel": "009",
+      "bubbles": [
+        {
+          "id": 0,
+          "text": "이때 나는 잠깐 눈을 감고 심호흡을 했다 그리고 이렇게 생각했다",
+          "audio_file": "009_00.mp3",
+          "duration_seconds": 3.657142857142857,
+          "duration_frames": 109
+        },
+        {
+          "id": 1,
+          "text": "내가 어려우면 다른 사람도 어렵다",
+          "audio_file": "009_01.mp3",
+          "duration_seconds": 1.8546938775510204,
+          "duration_frames": 55
+        },
+        {
+          "id": 2,
+          "text": "내가 어려우면 다른 사람도 어렵다",
+          "audio_file": "009_02.mp3",
+          "duration_seconds": 1.8024489795918368,
+          "duration_frames": 54
+        },
+        {
+          "id": 3,
+          "text": "맞출 문제만 맞추면 합격이다",
+          "audio_file": "009_03.mp3",
+          "duration_seconds": 1.619591836734694,
+          "duration_frames": 48
+        },
+        {
+          "id": 4,
+          "text": "맞힐 문제만 맞히면 합격이다",
+          "audio_file": "009_04.mp3",
+          "duration_seconds": 1.933061224489796,
+          "duration_frames": 57
+        },
+        {
+          "id": 5,
+          "text": "그러니 마음이 안정 되었다",
+          "audio_file": "009_05.mp3",
+          "duration_seconds": 1.3844897959183673,
+          "duration_frames": 41
+        }
+      ]
+    },
+    {
+      "panel": "010",
+      "bubbles": [
+        {
+          "id": 0,
+          "text": "그렇게 내 마지막 필기 시험은 모든 것을 불태우고 마무리 되었다",
+          "audio_file": "010_00.mp3",
+          "duration_seconds": 3.422040816326531,
+          "duration_frames": 102
+        },
+        {
+          "id": 1,
+          "text": "이제 필기 결과를 기다리는 일만 남았다(계속)",
+          "audio_file": "010_01.mp3",
+          "duration_seconds": 2.5861224489795918,
+          "duration_frames": 77
+        }
+      ]
+    }
+  ]
+}
